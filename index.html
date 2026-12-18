@@ -95,7 +95,7 @@
             <span class="title-accent" data-i18n="heroTitleAccent">Yapay Zekâ Çekirdeği.</span>
           </h1>
           <p class="hero-lead" data-i18n="heroLead">
-            CRM teklifinden ihracat proformasina, MRP üretimden barkodlu WMS stoklara, gümrükten konsolide finans, KVKK ve AB CBAM raporlamasına kadar tüm operasyon tek veritabanında birleşir.
+            CRM teklifinden ihracat proformasına, MRP üretimden barkodlu WMS stoklara, gümrükten konsolide finans, KVKK ve AB CBAM raporlamasına kadar tüm operasyon tek veritabanında birleşir.
           </p>
 
           <div class="hero-ctas">
@@ -106,7 +106,7 @@
               30 sn Sunumu İzle
             </button>
             <a class="btn btn-ghost-light btn-lg" href="#kapsam" data-i18n="heroCalcCta">
-              Kapsam Hesapla
+              Paketler &amp; Fiyatlar
             </a>
           </div>
 
@@ -567,15 +567,40 @@
       </div>
     </section>
 
-    <!-- INTERACTIVE HOLDING SCOPE & CONSOLIDATION SIMULATOR + PACKAGES -->
+    <!-- INTERACTIVE SMART PRICING CALCULATOR & 4 PACKAGES -->
     <section class="section section-light" id="kapsam" aria-labelledby="scopeHeading">
       <div class="container">
         <div class="section-head section-head-center">
-          <p class="section-kicker" data-i18n="simKicker">Etkileşimli Kapsam &amp; Mimari Planlayıcı</p>
-          <h2 id="scopeHeading" data-i18n="simTitle">Şirket Ölçeğinize Göre Opselix Mimarisini Hesaplayın</h2>
+          <p class="section-kicker" data-i18n="simKicker">Akıllı Fiyatlandırma &amp; 10 Gün Ücretsiz Deneme</p>
+          <h2 id="scopeHeading" data-i18n="simTitle">Şirket Ölçeğinize Göre Paket ve Bütçenizi Hesaplayın</h2>
           <p class="section-desc" data-i18n="simDesc">
-            Şirket sayınızı, ekip büyüklüğünüzü ve ihtiyaç duyduğunuz alanları seçin; sizin için ideal Opselix kurulum kapsamı anında şekillensin.
+            Saf kullanıcı başı sürpriz ücretler yerine cömert koltuk kotalı taban paketlerle öngörülebilir maliyet. İlk 10 gün kredi kartsız ücretsiz deneyin; 11. gün verileriniz silinmez, salt okunur korunur.
           </p>
+        </div>
+
+        <!-- SMART PRICING CONTROLS BAR -->
+        <div class="pricing-toolbar">
+          <div class="seg-group" role="group" aria-label="Ödeme dönemi" data-i18n-attr="aria-label:billCycleAria">
+            <button type="button" class="seg-btn is-active" data-billing="annual" aria-pressed="true" data-i18n="billAnnual">
+              Yıllık · 2 Ay Hediye (-%17)
+            </button>
+            <button type="button" class="seg-btn" data-billing="monthly" aria-pressed="false" data-i18n="billMonthly">
+              Aylık Ödeme
+            </button>
+          </div>
+
+          <label class="founding-switch" for="foundingToggle">
+            <input id="foundingToggle" type="checkbox" switch checked>
+            <span class="founding-switch-text">
+              <strong data-i18n="foundingBadge">İlk 20 Kurucu Müşteri (-%30)</strong>
+              <span data-i18n="foundingNote">12 ay sabit fiyat + ücretsiz kurulum</span>
+            </span>
+          </label>
+
+          <div class="seg-group" role="group" aria-label="Para birimi" data-i18n-attr="aria-label:currencyAria">
+            <button type="button" class="seg-btn is-active" data-currency="try" aria-pressed="true">TRY ₺</button>
+            <button type="button" class="seg-btn" data-currency="usd" aria-pressed="false">USD $</button>
+          </div>
         </div>
 
         <div class="simulator-box">
@@ -591,92 +616,161 @@
             <div class="sim-slider-group">
               <div class="sim-label-row">
                 <label for="simUsers" data-i18n="simUserLabel">Aktif Kullanıcı Sayısı</label>
-                <output id="simUsersOut" for="simUsers" class="sim-output">25</output>
+                <output id="simUsersOut" for="simUsers" class="sim-output">20</output>
               </div>
-              <input type="range" id="simUsers" min="5" max="250" step="5" value="25">
+              <input type="range" id="simUsers" min="5" max="250" step="5" value="20">
             </div>
 
             <div class="sim-caps">
               <span class="sim-caps-label" data-i18n="simCapsLabel">Öncelikli Operasyon Alanları</span>
-              <div class="sim-cap-pills" role="group" aria-label="Operasyon alanları">
-                <button type="button" class="cap-pill is-active" data-cap="crm" data-tools="2" data-mods="4" aria-pressed="true" data-i18n="capCrm">CRM, Satış &amp; Teklif</button>
+              <div class="sim-cap-pills" role="group" aria-label="Operasyon alanları" data-i18n-attr="aria-label:simCapsAria">
+                <button type="button" class="cap-pill is-active" data-cap="crm" data-tools="2" data-mods="4" aria-pressed="true" data-i18n="capCrm">CRM, Satış &amp; İhracat</button>
                 <button type="button" class="cap-pill is-active" data-cap="mrp" data-tools="2" data-mods="5" aria-pressed="true" data-i18n="capMrp">Üretim MRP &amp; Stok WMS</button>
-                <button type="button" class="cap-pill" data-cap="customs" data-tools="1" data-mods="2" aria-pressed="false" data-i18n="capCustoms">Gümrük &amp; İhracat</button>
+                <button type="button" class="cap-pill is-active" data-cap="customs" data-tools="1" data-mods="2" aria-pressed="true" data-i18n="capCustoms">Gümrük GTİP &amp; Portal</button>
                 <button type="button" class="cap-pill is-active" data-cap="finance" data-tools="2" data-mods="4" aria-pressed="true" data-i18n="capFinance">Konsolide Finans &amp; CBAM</button>
                 <button type="button" class="cap-pill is-active" data-cap="ai" data-tools="2" data-mods="4" aria-pressed="true" data-i18n="capAi">Jarvis YZ &amp; 7/24 E-posta</button>
-                <button type="button" class="cap-pill" data-cap="sector" data-tools="2" data-mods="5" aria-pressed="false" data-i18n="capSector">İnşaat / Gayrimenkul / Saha</button>
+                <button type="button" class="cap-pill" data-cap="sector" data-tools="2" data-mods="5" aria-pressed="false" data-i18n="capSector">İnşaat 6306 / Gayrimenkul / İSG</button>
               </div>
             </div>
           </div>
 
-          <div class="sim-result" aria-live="polite">
-            <span class="sim-res-kicker" data-i18n="simResKicker">Önerilen Kurulum Özeti</span>
-            <h3 class="sim-res-tier" id="simTierName">Holding &amp; İhracat</h3>
-            <p class="sim-res-note" id="simTierNote">Çok şirketli izolasyon, konsolide finans, Jarvis YZ ve 7/24 planlı iletişim altyapısı dahil.</p>
+          <div class="sim-result">
+            <div>
+              <span class="sim-res-kicker" data-i18n="simResKicker">Önerilen Paket &amp; Tahmini Bütçe</span>
+              <h3 class="sim-res-tier" id="simTierName">Holding &amp; Tam ERP</h3>
+              <p class="sim-res-note" id="simTierNote">24 modül, çoklu şirket izolasyonu, konsolide finans, Jarvis YZ ve 7/24 planlı iletişim dahil.</p>
+            </div>
+
+            <div class="sim-price-banner">
+              <div class="sim-price-main">
+                <span class="sim-price-strike" id="simEstStrike">₺12.900</span>
+                <strong id="simEstPrice">₺7.525</strong>
+                <span class="sim-price-unit" id="simEstUnit">/ ay</span>
+              </div>
+              <p class="sim-price-sub" id="simEstSub">Yıllık peşin ₺90.300 · İlk 20 Kurucu Müşteri (-%30) uygulandı</p>
+            </div>
 
             <div class="sim-metrics">
               <div class="sim-metric">
-                <strong id="simUnifiedCount">8+</strong>
-                <span data-i18n="simUnifiedLabel">Tek Panelde Birleşen Araç</span>
+                <strong id="simSavingsVal">~₺114.000</strong>
+                <span data-i18n="simSavingsLabel">Ayrı araçlara göre yıllık tasarruf</span>
               </div>
               <div class="sim-metric">
-                <strong id="simModuleCount">18 / 24</strong>
-                <span data-i18n="simModuleLabel">Aktif Opselix Modülü</span>
+                <strong id="simModuleCount">20 / 24</strong>
+                <span data-i18n="simModuleLabel">Aktif Modül · 10 Gün Ücretsiz</span>
               </div>
             </div>
 
             <a href="#iletisim" class="btn btn-primary btn-block" id="simApplyBtn" data-i18n="simApplyBtn">
-              Bu Kapsamla Teklif İste →
+              10 Gün Ücretsiz Denemeyi Başlat →
             </a>
           </div>
         </div>
 
         <div class="pricing-grid" id="paketler">
+          <!-- Package 1: Export & Trade -->
           <article class="pricing-card">
             <div class="pricing-top">
-              <span class="pricing-tier" data-i18n="pkg1Tier">Tek Şirket</span>
-              <h3 data-i18n="pkg1Title">Büyüme (KOBİ)</h3>
-              <p class="pricing-summary" data-i18n="pkg1Summary">Satış, stok, ön muhasebe ve temel operasyonunu tek panelde toplamak isteyen şirketler için.</p>
+              <span class="pricing-tier" data-i18n="pkg1Tier">1 Şirket · 5 Kullanıcı</span>
+              <h3 data-i18n="pkg1Title">İhracat &amp; Dış Ticaret</h3>
+              <div class="pricing-price-block">
+                <div class="pricing-price-row">
+                  <span class="pricing-strike" id="priceStrike-ihracat">₺4.900</span>
+                  <strong class="pricing-amount" id="priceVal-ihracat">₺2.856</strong>
+                  <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
+                </div>
+                <span class="pricing-billing-note" id="priceSub-ihracat">Yıllık · Ek kullanıcı ₺490/ay</span>
+              </div>
+              <p class="pricing-summary" data-i18n="pkg1Summary">Kâr-marjını navlun ve gümrük sonrası anlık görmek ve yurt dışı müşteriye portal sunmak isteyen ihracatçılar.</p>
             </div>
             <ul class="pricing-list">
-              <li data-i18n="pkg1F1">CRM, Satış, Satınalma, Stok WMS &amp; Finans çekirdeği</li>
-              <li data-i18n="pkg1F2">e-Belge hazırlığı &amp; Kurumsal Rapor Tasarımcısı</li>
-              <li data-i18n="pkg1F3">Web + Mobil PWA + iOS App (Face ID) erişimi</li>
-              <li data-i18n="pkg1F4">Rol bazlı yetkilendirme ve denetim izi</li>
+              <li data-i18n="pkg1F1">Pano, CRM, Satış &amp; Net Landed Cost Kârlılık</li>
+              <li data-i18n="pkg1F2">Gümrük GTİP, Beyanname, Konşimento &amp; Müşteri Portalı</li>
+              <li data-i18n="pkg1F3">7/24 Planlı E-posta (Bounce Freni) &amp; Stok WMS</li>
+              <li data-i18n="pkg1F4">300 YZ/OCR işlemi + BYOK + iOS App (Face ID)</li>
             </ul>
-            <a class="btn btn-secondary select-pkg-btn" href="#iletisim" data-package="buyume" data-i18n="pkgCta">Teklif / Demo İste</a>
+            <a class="btn btn-secondary select-pkg-btn" href="#iletisim" data-package="ihracat" data-i18n="pkgCtaTrial">10 Gün Ücretsiz Dene</a>
           </article>
 
+          <!-- Package 2: Construction & Project -->
+          <article class="pricing-card">
+            <div class="pricing-top">
+              <span class="pricing-tier" data-i18n="pkg2Tier">1 Şirket · 10 Kullanıcı · 3 Şantiye</span>
+              <h3 data-i18n="pkg2Title">İnşaat &amp; Proje</h3>
+              <div class="pricing-price-block">
+                <div class="pricing-price-row">
+                  <span class="pricing-strike" id="priceStrike-insaat">₺6.900</span>
+                  <strong class="pricing-amount" id="priceVal-insaat">₺4.025</strong>
+                  <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
+                </div>
+                <span class="pricing-billing-note" id="priceSub-insaat">Yıllık · Ek kullanıcı ₺390/ay</span>
+              </div>
+              <p class="pricing-summary" data-i18n="pkg2Summary">6306 kentsel dönüşüm, kat karşılığı, taşeron hakediş ve barter takibini tek şantiye bütçesinde yöneten müteahhitler.</p>
+            </div>
+            <ul class="pricing-list">
+              <li data-i18n="pkg2F1">6306 Kentsel Dönüşüm, Kat Karşılığı &amp; m² Maliyet Cetveli</li>
+              <li data-i18n="pkg2F2">Taşeron Sözleşmesi, Hakediş, Barter &amp; Vergi/Harç</li>
+              <li data-i18n="pkg2F3">Gayrimenkul Satış Matrisi, Finans &amp; Satınalma</li>
+              <li data-i18n="pkg2F4">Personel/Puantaj, İSG &amp; Çevrimdışı Saha PWA + iOS</li>
+            </ul>
+            <a class="btn btn-secondary select-pkg-btn" href="#iletisim" data-package="insaat" data-i18n="pkgCtaTrial">10 Gün Ücretsiz Dene</a>
+          </article>
+
+          <!-- Package 3: Holding & Full ERP (Featured) -->
           <article class="pricing-card pricing-card-featured">
             <div class="pricing-badge" data-i18n="pkgFeaturedBadge">En Popüler</div>
             <div class="pricing-top">
-              <span class="pricing-tier" data-i18n="pkg2Tier">Çok Şirketli Grup</span>
-              <h3 data-i18n="pkg2Title">Holding &amp; İhracat</h3>
-              <p class="pricing-summary" data-i18n="pkg2Summary">Birden fazla şirketi, markayı, fabrikayı ve dış ticareti tek veri omurgasından yöneten gruplar için.</p>
+              <span class="pricing-tier" data-i18n="pkg3Tier">3 Şirket · 20 Kullanıcı dahil</span>
+              <h3 data-i18n="pkg3Title">Holding &amp; Tam ERP</h3>
+              <div class="pricing-price-block">
+                <div class="pricing-price-row">
+                  <span class="pricing-strike" id="priceStrike-holding">₺12.900</span>
+                  <strong class="pricing-amount" id="priceVal-holding">₺7.525</strong>
+                  <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
+                </div>
+                <span class="pricing-billing-note" id="priceSub-holding">Yıllık · Ek şirket ₺2.900/ay</span>
+              </div>
+              <p class="pricing-summary" data-i18n="pkg3Summary">Birden fazla şirketi, markayı, fabrikayı ve dış ticareti konsolide finans ve Jarvis YZ ile yöneten gruplar.</p>
             </div>
             <ul class="pricing-list">
-              <li data-i18n="pkg2F1">24 entegre modülün tamamı + şirketler arası izolasyon</li>
-              <li data-i18n="pkg2F2">Konsolide Finans, Gümrük GTİP, MRP Üretim &amp; AB CBAM</li>
-              <li data-i18n="pkg2F3">Jarvis YZ Asistanı, OCR Belge Okuma &amp; Sunum Stüdyosu</li>
-              <li data-i18n="pkg2F4">7/24 Planlı YZ E-posta (Bounce Freni) &amp; WhatsApp Business</li>
+              <li data-i18n="pkg3F1">24 Modülün Tamamı + Şirketler Arası Kesin İzolasyon</li>
+              <li data-i18n="pkg3F2">Konsolide Bilanço/Nakit, MRP Üretim, AB CBAM &amp; KVKK</li>
+              <li data-i18n="pkg3F3">Jarvis YZ + 1.500 OCR/YZ + Sunum Stüdyosu (PPTX)</li>
+              <li data-i18n="pkg3F4">7/24 Planlı E-posta, WhatsApp Business &amp; iOS Face ID</li>
             </ul>
-            <a class="btn btn-primary select-pkg-btn" href="#iletisim" data-package="holding" data-i18n="pkgCta">Teklif / Demo İste</a>
+            <a class="btn btn-primary select-pkg-btn" href="#iletisim" data-package="holding" data-i18n="pkgCtaTrial">10 Gün Ücretsiz Dene</a>
           </article>
 
+          <!-- Package 4: Private Cloud / Enterprise Anchor -->
           <article class="pricing-card">
             <div class="pricing-top">
-              <span class="pricing-tier" data-i18n="pkg3Tier">Özel İzolasyon</span>
-              <h3 data-i18n="pkg3Title">Kurumsal Özel Bulut</h3>
-              <p class="pricing-summary" data-i18n="pkg3Summary">Kendi bulut ortamında tam veri hakimiyeti, özel entegrasyon ve BYOK şifreleme isteyen yapılar için.</p>
+              <span class="pricing-tier" data-i18n="pkg4Tier">5+ Şirket · 50+ Kullanıcı</span>
+              <h3 data-i18n="pkg4Title">Kurumsal Özel Bulut</h3>
+              <div class="pricing-price-block">
+                <div class="pricing-price-row">
+                  <span class="pricing-strike" id="priceStrike-kurumsal">₺29.000+</span>
+                  <strong class="pricing-amount" id="priceVal-kurumsal">₺16.915+</strong>
+                  <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
+                </div>
+                <span class="pricing-billing-note" id="priceSub-kurumsal">Özel Sözleşme · Veri Göçü Dahil</span>
+              </div>
+              <p class="pricing-summary" data-i18n="pkg4Summary">Kendi bulut ortamında tam veri hakimiyeti, özel entegrasyon ve BYOK şifreleme isteyen holdingler için.</p>
             </div>
             <ul class="pricing-list">
-              <li data-i18n="pkg3F1">Holding paketindeki tüm 24 modül ve YZ yetenekleri</li>
-              <li data-i18n="pkg3F2">Özel sunucu / izole veritabanı ve BYOK anahtar yönetimi</li>
-              <li data-i18n="pkg3F3">3D Kurucu Villası özelleştirme &amp; mevcut ERP veri göçü</li>
-              <li data-i18n="pkg3F4">Öncelikli teknik destek ve ekip içi onboarding eğitimi</li>
+              <li data-i18n="pkg4F1">Holding paketindeki tüm 24 modül &amp; sınırsız BYOK YZ</li>
+              <li data-i18n="pkg4F2">Dedicated sunucu / izole veritabanı &amp; anahtar yönetimi</li>
+              <li data-i18n="pkg4F3">Mevcut ERP/Excel veri göçü &amp; 3D Kurucu Villası</li>
+              <li data-i18n="pkg4F4">Öncelikli SLA destek ve ekip içi canlı onboarding</li>
             </ul>
-            <a class="btn btn-secondary select-pkg-btn" href="#iletisim" data-package="kurumsal" data-i18n="pkgCta">Teklif / Demo İste</a>
+            <a class="btn btn-secondary select-pkg-btn" href="#iletisim" data-package="kurumsal" data-i18n="pkgCtaEnterprise">Özel Kurulum Planla</a>
           </article>
+        </div>
+
+        <div class="pricing-guarantees" aria-label="Deneme ve ödeme güvenceleri">
+          <span data-i18n="guar1">✓ 10 Gün Kredi Kartsız Deneme</span>
+          <span data-i18n="guar2">✓ 11. Gün Salt-Okunur Veri Koruma (30 Gün Saklama)</span>
+          <span data-i18n="guar3">✓ App Store (iOS · Face ID) Dahil</span>
+          <span data-i18n="guar4">✓ Türkiye: iyzico / PayTR · Global İhracat: Paddle</span>
         </div>
       </div>
     </section>
@@ -686,9 +780,9 @@
       <div class="container demo-banner-inner">
         <div>
           <p class="section-kicker" data-i18n="demoKicker">Şifre Beklemeden Keşfedin</p>
-          <h2 id="demoBannerHeading" data-i18n="demoTitle">Canlı Demoyu 1 Dokunuşla Açın, Kayıt Ekleyip Test Edin</h2>
+          <h2 id="demoBannerHeading" data-i18n="demoTitle">Canlı Demoyu 1 Dokunuşla Açın veya 10 Gün Ücretsiz Başlatın</h2>
           <p data-i18n="demoDesc">
-            Demo ortamı gerçek üretim verilerinden tamamen yalıtılmıştır; CRM müşterisi, satış teklifi, görev ve stok hareketi oluşturup gerçek arayüzü hemen deneyimleyebilirsiniz.
+            Canlı demo gerçek verilerden tamamen yalıtılmıştır; CRM müşterisi, ihracat teklifi veya şantiye hakedişi açıp arayüzü anında test edebilirsiniz. Kendi firmanız için 10 günlük kredi kartsız deneme alanı açmak isterseniz aşağıdaki formdan hemen başlayabilirsiniz.
           </p>
         </div>
         <div class="demo-banner-actions">
@@ -733,7 +827,7 @@
           <details>
             <summary><span data-i18n="faq4Q">iOS uygulaması mevcut mu ve Face ID nasıl çalışıyor?</span></summary>
             <div class="faq-body">
-              <p data-i18n="faq4A">Opselix iOS uygulaması (v1.0) App Store inceleme sürecindedir. Biyometrik kilit tamamen cihaz içi Apple LocalAuthentication API'si ile çalışır; biyometrik veriniz hiçbir zaman sunucuya gönderilmez.</p>
+              <p data-i18n="faq4A">Opselix iOS uygulaması (v1.0) App Store'da yayındadır. Biyometrik kilit tamamen cihaz içi Apple LocalAuthentication API'si ile çalışır; biyometrik veriniz hiçbir zaman sunucuya gönderilmez.</p>
             </div>
           </details>
 
@@ -759,10 +853,10 @@
       <div class="container contact-grid">
         <div class="contact-info">
           <div>
-            <p class="section-kicker" data-i18n="contactKicker">Hemen Başlayın</p>
-            <h2 id="contactHeading" data-i18n="contactTitle">Şirketinize Özel Kurulum veya Demo Görüşmesi Planlayın</h2>
+            <p class="section-kicker" data-i18n="contactKicker">10 Günlük Ücretsiz Deneme</p>
+            <h2 id="contactHeading" data-i18n="contactTitle">Kendi Şirket Alanınızı Açın veya Kurucu Paketinizi Kilitleyin</h2>
             <p class="section-desc" data-i18n="contactDesc">
-              Formu doldurduğunuzda bilgileriniz cihazınızda doğrulanır ve tek tıkla e-posta taslağınız hazırlanır. Dilerseniz hiç beklemeden canlı demoya geçiş yapabilirsiniz.
+              Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve İlk 20 Kurucu Müşteri (-%30) avantajınız için talep özeti hazırlanır.
             </p>
           </div>
 
@@ -841,12 +935,13 @@
 
             <div class="form-row-two">
               <div class="form-field">
-                <label for="packageSelect" data-i18n="fldPkgLabel">İlgilenilen Paket</label>
-                <p class="field-hint" id="hint-packageSelect" data-i18n="fldPkgHint">Ölçeğinize yakın paketi seçebilirsiniz.</p>
+                <label for="packageSelect" data-i18n="fldPkgLabel">Seçilen Paket</label>
+                <p class="field-hint" id="hint-packageSelect" data-i18n="fldPkgHint">Ölçeğinize ve sektörünüze uygun paketi seçin.</p>
                 <select id="packageSelect" name="packageSelect" aria-describedby="hint-packageSelect">
-                  <option value="holding" data-i18n="optHolding">Holding &amp; İhracat (Çok Şirketli)</option>
-                  <option value="buyume" data-i18n="optGrowth">Büyüme (KOBİ - Tek Şirket)</option>
-                  <option value="kurumsal" data-i18n="optEnterprise">Kurumsal Özel Bulut / Yerinde</option>
+                  <option value="holding">Holding &amp; Tam ERP (₺7.525/ay · Kurucu)</option>
+                  <option value="ihracat">İhracat &amp; Dış Ticaret (₺2.856/ay · Kurucu)</option>
+                  <option value="insaat">İnşaat &amp; Proje (₺4.025/ay · Kurucu)</option>
+                  <option value="kurumsal">Kurumsal Özel Bulut (Dedicated)</option>
                 </select>
                 <div class="field-error" id="error-packageSelect"></div>
               </div>
@@ -866,7 +961,7 @@
 
             <div class="form-field">
               <label for="notes" data-i18n="fldNotesLabel">Öncelikli Modüller &amp; Notunuz</label>
-              <p class="field-hint" id="hint-notes" data-i18n="fldNotesHint">İsteğe bağlı: örn. üretim MRP, gümrük, 7/24 YZ takip e-postası veya veri göçü ihtiyacı.</p>
+              <p class="field-hint" id="hint-notes" data-i18n="fldNotesHint">İsteğe bağlı: örn. ihracat landed cost, 6306 kentsel dönüşüm, MRP üretim veya veri göçü.</p>
               <textarea
                 id="notes"
                 name="notes"
@@ -879,7 +974,7 @@
             </div>
 
             <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="fldSubmit">
-              Teklif &amp; Demo Talebini Hazırla
+              10 Günlük Deneme &amp; Kurucu Kaydı Başlat
             </button>
           </form>
 
