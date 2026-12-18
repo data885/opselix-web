@@ -81,7 +81,7 @@
       cmpAfterTitle: "24 Entegre Modül · Tek Gerçeklik Kaynağı",
       cmpA1: "Onaylanan teklif; MRP reçetesini, WMS stok rezervini ve gümrük dosyasını otomatik açar.",
       cmpA2: "Şirket izolasyonu korunurken kurucu ve CFO konsolide nakit ve bilançoyu anlık görür.",
-      cmpA3: "7/24 sunucu e-posta işçisi; DNS denetimi, bounce freni ve insansı aralıkla güvenle gönderir.",
+      cmpA3: "Sunucu zamanlayıcısı, onayladığınız postaları DNS denetimi ve bounce freniyle planlı gönderir.",
       cmpA4: "Jarvis YZ, akıllı OCR, canlı PDF/PPTX Sunum Stüdyosu ve cihaz içi Face ID yerleşik gelir.",
       aiKicker: "Sektörde Fark Yaratan Yetenekler",
       aiTitle: "Sadece Kayıt Tutan Değil, İşinizi Okuyan ve Çalıştıran ERP",
@@ -106,19 +106,19 @@
       b2S3: "3. PDF / PPTX İndir",
       b2ImgAlt: "Opselix Belge Tara ve Görselli OCR ekranı",
       b3Tag: "03 · 7/24 PLANLI YZ E-POSTA & WHATSAPP",
-      b3Title: "Siz Uyurken Doğrulanmış Müşterilere Takip",
+      b3Title: "YZ Taslağı Hazırlar, Siz Onaylarsınız, Sistem Planlı Gönderir",
       b3Desc:
-        "Çok markalı SMTP/IMAP kutuları arka planda insansı aralıklarla gönderim yapar; güvenlik zinciri yerleşiktir.",
+        "Onayladığınız takip postaları çok markalı SMTP/IMAP kutularından planlanan saatte, gönderim hızı sınırıyla çıkar.",
       b3C1: "DNS Kontrolü",
-      b3C2: "60–75 sn Aralık",
+      b3C2: "Gönderim Hızı Sınırı",
       b3C3: "Bounce Freni",
       b3C4: "WhatsApp Business",
       b3L1Html: "DNS Doğrulama: Yalnız geçerli kurumsal alan adları",
-      b3L2Html: "İnsansı Aralık: Ardışık gönderimde 60–75 sn bekleme",
+      b3L2Html: "Gönderim Hızı Sınırı: Ardışık gönderimler arasında bekleme",
       b3L3Html: "Marka Bounce Freni: Eşik aşılırsa otomatik duraklatma",
       b3L4Html: "Yanıt Muafiyeti: Müşteri dönüşü & WhatsApp akışı",
       b4Tag: "04 · MRP, BARKOD WMS & DIŞ TİCARET",
-      b4Title: "Reçeteden Gümrüğe Tam İzlenebilirlik",
+      b4Title: "Reçeteden Gümrüğe İzlenebilirlik",
       b4Desc:
         "Çok seviyeli MRP, QR depo sayımı, çevrimdışı saha modu ve GTİP / konşimento / akreditif tek dosyada.",
       b4C1: "Çok Seviyeli MRP",
@@ -127,9 +127,9 @@
       b4C4: "Çevrimdışı PWA",
       b4ImgAlt: "Opselix Stok ve Barkod WMS operasyon ekranı",
       b5Tag: "05 · FİNANS, AB CBAM, KVKK & FACE ID",
-      b5Title: "Denetime Hazır Uyum ve Biyometri",
+      b5Title: "Uyum Süreçleri ve Cihaz İçi Biyometri",
       b5Desc:
-        "Konsolide bilanço, AB CBAM ihracat karbonu, VERBİS anonimleştirme, cihaz içi Face ID ve izole demo veritabanı.",
+        "Konsolide bilanço, CBAM raporlamasına hazırlık için karbon verisi, KVKK süreç araçları, cihaz içi Face ID ve izole demo veritabanı.",
       b5C1: "AB CBAM",
       b5C2: "KVKK / VERBİS",
       b5C3: "On-Device Face ID",
@@ -155,15 +155,15 @@
       catSector: "Sektörel & Saha",
       catAi: "YZ & Otomasyon",
       moduleCountFmt: "{n} modül gösteriliyor",
-      simKicker: "Akıllı Fiyatlandırma & 10 Gün Ücretsiz Deneme",
+      simKicker: "Kurucu Müşteri Programı & 10 Gün Ücretsiz Deneme",
       simTitle: "Şirket Ölçeğinize Göre Paket ve Bütçenizi Hesaplayın",
       simDesc:
-        "Saf kullanıcı başı sürpriz ücretler yerine cömert koltuk kotalı taban paketlerle öngörülebilir maliyet. İlk 10 gün kredi kartsız ücretsiz deneyin; 11. gün verileriniz silinmez, salt okunur korunur.",
+        "Lansman dönemindeyiz: ilk 20 kurucu müşteriyle paketi ve fiyatı kapsamınıza göre birlikte belirliyoruz. İlk 10 gün kredi kartsız deneyin; deneme sonrası koşulları görüşmede netleştiriyoruz.",
       billCycleAria: "Ödeme dönemi",
       billAnnual: "Yıllık · 2 Ay Hediye (-%17)",
       billMonthly: "Aylık Ödeme",
-      foundingBadge: "İlk 20 Kurucu Müşteri (-%30)",
-      foundingNote: "12 ay sabit fiyat + ücretsiz kurulum",
+      foundingBadge: "İlk 20 Kurucu Müşteri Programı",
+      foundingNote: "Lansman koşulları + ücretsiz kurulum; fiyat teklifte netleşir",
       currencyAria: "Para birimi",
       simCompLabel: "Şirket / Marka Sayısı",
       simUserLabel: "Aktif Kullanıcı Sayısı",
@@ -212,9 +212,9 @@
       pkgCtaTrial: "10 Gün Ücretsiz Dene",
       pkgCtaEnterprise: "Özel Kurulum Planla",
       guar1: "✓ 10 Gün Kredi Kartsız Deneme",
-      guar2: "✓ 11. Gün Salt-Okunur Veri Koruma (30 Gün Saklama)",
+      guar2: "✓ Deneme Sonrası Koşullar Görüşmede Netleşir",
       guar3: "✓ App Store (iOS · Face ID) Dahil",
-      guar4: "✓ Türkiye: iyzico / PayTR · Global İhracat: Paddle",
+      guar4: "✓ Fatura ve Ödeme Koşulları Teklifte",
       demoKicker: "Şifre Beklemeden Keşfedin",
       demoTitle: "Canlı Demoyu 1 Dokunuşla Açın veya 10 Gün Ücretsiz Başlatın",
       demoDesc:
@@ -231,7 +231,7 @@
         "Her şirket kendi cari, stok, kasa, marka e-posta kutusu ve yetki sınırlarıyla çalışır. Kurucu veya yetkili finans yöneticileri konsolide bilançoyu tek ekranda görürken, bir şirketin temsilcisi veya yapay zekâ sorgusu başka bir şirketin verisine erişemez.",
       faq3Q: "7/24 Planlı E-posta gönderimi spam veya alan adı itibarına zarar verir mi?",
       faq3A:
-        "Sistem; marka bazlı SMTP/IMAP kutuları üzerinden DNS doğrulaması yapılmış alıcılara gönderim yapar, ardışık gönderimler arasında insansı bekleme süresi bırakır ve marka bazlı bounce eşiği aşıldığında otomatik olarak gönderimi duraklatıp uyarı verir.",
+        "Sistem; marka bazlı SMTP/IMAP kutuları üzerinden DNS doğrulaması yapılmış alıcılara gönderim yapar, ardışık gönderimler arasında bekleme süresi bırakır ve marka bazlı bounce eşiği aşıldığında otomatik olarak gönderimi duraklatıp uyarı verir.",
       faq4Q: "iOS uygulaması mevcut mu ve Face ID nasıl çalışıyor?",
       faq4A:
         "Opselix iOS uygulaması (v1.0) App Store'da yayındadır. Biyometrik kilit tamamen cihaz içi Apple LocalAuthentication API'si ile çalışır; biyometrik veriniz hiçbir zaman sunucuya gönderilmez.",
@@ -244,7 +244,7 @@
       contactKicker: "10 Günlük Ücretsiz Deneme",
       contactTitle: "Kendi Şirket Alanınızı Açın veya Kurucu Paketinizi Kilitleyin",
       contactDesc:
-        "Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve İlk 20 Kurucu Müşteri (-%30) avantajınız için talep özeti hazırlanır.",
+        "Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve Kurucu Müşteri Programı başvurunuz için talep özeti hazırlanır.",
       infoEmailLabel: "Kurumsal İletişim",
       infoDemoLabel: "Anlık İzole Demo",
       infoDemoValue: "Canlı Demo Ortamını Aç →",
@@ -372,7 +372,7 @@
       cmpAfterTitle: "24 Integrated Modules · Single Source of Truth",
       cmpA1: "Approved quotes automatically trigger MRP BOMs, WMS stock reservations, and customs checklists.",
       cmpA2: "Strict subsidiary isolation holds while founders and CFOs view live consolidated cash & balance sheets.",
-      cmpA3: "24/7 server mail worker sends only to DNS-verified targets with bounce brakes and human pacing.",
+      cmpA3: "A server scheduler sends the emails you approve to DNS-verified recipients, with bounce brakes and rate limits.",
       cmpA4: "Jarvis AI, smart OCR, live PDF/PPTX Presentation Studio, and on-device Face ID come built in.",
       aiKicker: "Built-In Operational Intelligence",
       aiTitle: "An ERP That Reads, Analyzes, and Executes Within Your Guardrails",
@@ -399,13 +399,13 @@
       b3Tag: "03 · 24/7 SCHEDULED AI EMAIL & WHATSAPP",
       b3Title: "Scheduled Follow-Ups While Protecting Domain Health",
       b3Desc:
-        "Brand-scoped SMTP/IMAP mailboxes dispatch queued drafts 24/7 with layered deliverability guardrails.",
+        "Brand-scoped SMTP/IMAP mailboxes send the drafts you approve on schedule, with layered deliverability guardrails.",
       b3C1: "DNS Checks",
-      b3C2: "60–75s Pacing",
+      b3C2: "Send-Rate Limit",
       b3C3: "Bounce Brake",
       b3C4: "WhatsApp Business",
       b3L1Html: "DNS Verification: Valid corporate recipient domains only",
-      b3L2Html: "Human Pacing: 60–75s delay between queued dispatches",
+      b3L2Html: "Send-Rate Limit: A pause between consecutive sends",
       b3L3Html: "Brand Bounce Brake: Automatic pause if threshold trips",
       b3L4Html: "Reply Exemption: Thread-aware WhatsApp & email flow",
       b4Tag: "04 · MRP, BARCODE WMS & FOREIGN TRADE",
@@ -418,9 +418,9 @@
       b4C4: "Offline PWA",
       b4ImgAlt: "Opselix Inventory and Barcode WMS screen",
       b5Tag: "05 · FINANCE, EU CBAM, KVKK & FACE ID",
-      b5Title: "Audit-Ready Compliance & On-Device Biometrics",
+      b5Title: "Compliance Workflows & On-Device Biometrics",
       b5Desc:
-        "Consolidated ledgers, EU CBAM export carbon, KVKK anonymization, Apple Face ID lock, and isolated live demo DB.",
+        "Consolidated ledgers, carbon data to help prepare CBAM reports, data-protection workflow tools, Face ID lock, and an isolated live demo DB.",
       b5C1: "EU CBAM",
       b5C2: "KVKK / GDPR",
       b5C3: "On-Device Face ID",
@@ -446,15 +446,15 @@
       catSector: "Industry & Field",
       catAi: "AI & Automation",
       moduleCountFmt: "Showing {n} modules",
-      simKicker: "Smart Pricing & 10-Day Free Trial",
+      simKicker: "Founding Customer Program & 10-Day Free Trial",
       simTitle: "Estimate Your Opselix Plan & Budget by Scale",
       simDesc:
-        "Predictable base tiers with generous included seats instead of painful per-user surcharges. Start a 10-day free trial with no card; on day 11 your data stays preserved read-only.",
+        "We are in launch: with our first 20 founding customers we set the package and price together, based on your scope. Try it free for 10 days with no card; terms after the trial are agreed on a call.",
       billCycleAria: "Billing cycle",
       billAnnual: "Annual · 2 Months Free (-17%)",
       billMonthly: "Monthly Billing",
-      foundingBadge: "Founding 20 Offer (-30%)",
-      foundingNote: "12-month price lock + free onboarding",
+      foundingBadge: "Founding 20 Program",
+      foundingNote: "Launch terms + free onboarding; price confirmed in your quote",
       currencyAria: "Currency",
       simCompLabel: "Companies / Brands",
       simUserLabel: "Active Users",
@@ -503,9 +503,9 @@
       pkgCtaTrial: "Start 10-Day Free Trial",
       pkgCtaEnterprise: "Plan Custom Deployment",
       guar1: "✓ 10-Day No-Card Trial",
-      guar2: "✓ Day 11 Read-Only Protection (30-Day Retention)",
+      guar2: "✓ Post-Trial Terms Agreed on a Call",
       guar3: "✓ App Store (iOS · Face ID) Included",
-      guar4: "✓ Global Billing: Paddle (USD) · Türkiye: iyzico / PayTR",
+      guar4: "✓ Billing & Payment Terms in Your Quote",
       demoKicker: "Explore Without Waiting",
       demoTitle: "Open Live Demo in 1 Tap or Start a 10-Day Free Trial",
       demoDesc:
@@ -522,7 +522,7 @@
         "Each subsidiary keeps isolated accounts, stock, cashboxes, brand mailboxes, and user permissions. Authorized executives see consolidated financials in one view while staff and AI queries stay scoped to permitted companies.",
       faq3Q: "Does 24/7 Scheduled AI Email protect domain reputation?",
       faq3A:
-        "Yes. Outbound mail sends through brand-scoped SMTP/IMAP accounts only to DNS-validated recipients, enforces human-paced intervals between sends, and pauses automatically if per-brand bounce thresholds are reached.",
+        "Yes. Outbound mail sends through brand-scoped SMTP/IMAP accounts only to DNS-validated recipients, enforces a rate limit between sends, and pauses automatically if per-brand bounce thresholds are reached.",
       faq4Q: "Is there an iOS app and how does Face ID work?",
       faq4A:
         "Opselix for iOS (v1.0) is live on the App Store. Biometric unlock uses Apple's on-device LocalAuthentication API, meaning biometric data never leaves your iPhone.",
@@ -535,7 +535,7 @@
       contactKicker: "10-Day Free Trial",
       contactTitle: "Start Your Isolated Workspace or Lock In Founding 20 Pricing",
       contactDesc:
-        "No credit card required. Submit your details to generate a pre-filled 10-day trial activation & Founding 20 (-30%) request summary, or launch the live demo immediately.",
+        "No credit card required. Submit your details to generate a pre-filled 10-day trial & Founding 20 Program request summary, or launch the live demo immediately.",
       infoEmailLabel: "Corporate Contact",
       infoDemoLabel: "Instant Isolated Demo",
       infoDemoValue: "Launch Live Demo →",
@@ -1020,6 +1020,14 @@
   const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let flowPaused = prefersReducedMotion;
 
+  // Lansman dönemi: fiyatlar kesinleşmedi, sitede rakam gösterilmez; teklifte netleşir.
+  // Fiyatlar kesinleşince true yapın: tablo, hesaplayıcı ve form yeniden rakam gösterir.
+  const PRICES_PUBLIC = false;
+  const quoteLabel = () => (currentLang === "en" ? "Get a quote" : "Teklif alın");
+  const quoteNote = () => (currentLang === "en"
+    ? "Founding Customer Program · price confirmed in your quote"
+    : "Kurucu Müşteri Programı · fiyat teklifte netleşir");
+
   // Single Source of Truth for 4-Tier Smart Pricing
   const PRICING_PLANS = {
     ihracat: {
@@ -1347,6 +1355,7 @@
 
     const foundingChk = document.getElementById("foundingToggle");
     if (foundingChk) foundingChk.checked = currentFounding;
+    if (document.body) document.body.classList.toggle("prices-hidden", !PRICES_PUBLIC);
 
     Object.keys(PRICING_PLANS).forEach((key) => {
       const spec = PRICING_PLANS[key];
@@ -1357,6 +1366,12 @@
       const subEl = document.getElementById(`priceSub-${key}`);
       const suffix = spec.isAnchor ? "+" : "";
 
+      if (!PRICES_PUBLIC) {
+        if (valEl) valEl.textContent = quoteLabel();
+        if (strikeEl) strikeEl.textContent = "";
+        if (subEl) subEl.textContent = quoteNote();
+        return;
+      }
       if (valEl) valEl.textContent = `${formatMoney(p.effectiveMonthly, currentCurrency)}${suffix}`;
       if (strikeEl) {
         const showStrike = p.effectiveMonthly < rates.monthly;
@@ -1390,6 +1405,7 @@
         const unit = currentLang === "en" ? "/mo" : "/ay";
         const tag = currentFounding ? (currentLang === "en" ? " · Founding" : " · Kurucu") : "";
         const anchorPlus = spec.isAnchor ? "+" : "";
+        if (!PRICES_PUBLIC) { opt.textContent = spec[currentLang][0]; return; }
         opt.textContent = `${spec[currentLang][0]} (${formatMoney(p.effectiveMonthly, currentCurrency)}${anchorPlus}${unit}${tag})`;
       });
     }
@@ -1484,6 +1500,14 @@
     if (tierEl) tierEl.textContent = tName;
     if (noteEl) noteEl.textContent = tNote;
 
+    if (!PRICES_PUBLIC) {
+      if (priceEl) priceEl.textContent = currentLang === "en" ? "Quote for your scope" : "Kapsamınıza özel teklif";
+      if (unitEl) unitEl.textContent = "";
+      if (strikeEl) strikeEl.textContent = "";
+      if (subEl) subEl.textContent = quoteNote();
+      if (savingsEl) savingsEl.textContent = "";
+      return;
+    }
     if (priceEl) priceEl.textContent = `${formatMoney(res.pricing.effectiveMonthly, currentCurrency)}${anchorPlus}`;
     if (unitEl) unitEl.textContent = currentLang === "en" ? "/ mo" : "/ ay";
     if (strikeEl) {
@@ -1595,7 +1619,11 @@
           const prefix = currentLang === "en"
             ? `10-Day Trial (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
             : `10 Gün Deneme (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
-          notesEl.value = res.capNames.length ? `${prefix} — ${res.capNames.join(", ")}` : prefix;
+          const scope = currentLang === "en"
+            ? `10-Day Trial · Founding Program: ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
+            : `10 Gün Deneme · Kurucu Programı: ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
+          const head = PRICES_PUBLIC ? prefix : scope;
+          notesEl.value = res.capNames.length ? `${head} — ${res.capNames.join(", ")}` : head;
         }
       });
     }
@@ -1927,8 +1955,12 @@
         `${currentLang === "en" ? "Work Email" : "Kurumsal E-posta"}: ${workEmail}`,
         `${currentLang === "en" ? "Company" : "Şirket / Holding"}: ${companyName}`,
         `${currentLang === "en" ? "Selected Plan" : "Seçilen Paket"}: ${pkgLabel}`,
-        `${currentLang === "en" ? "Billing" : "Ödeme Dönemi"}: ${currentBilling === "annual" ? (currentLang === "en" ? "Annual (2 months free)" : "Yıllık (2 ay hediye)") : (currentLang === "en" ? "Monthly" : "Aylık")} (${currentCurrency.toUpperCase()})`,
-        `${currentLang === "en" ? "Founding 20 (-30%)" : "İlk 20 Kurucu (-%30)"}: ${currentFounding ? (currentLang === "en" ? "Requested" : "Evet (12 ay sabit fiyat)") : (currentLang === "en" ? "No" : "Hayır")}`,
+        ...(PRICES_PUBLIC ? [
+          `${currentLang === "en" ? "Billing" : "Ödeme Dönemi"}: ${currentBilling === "annual" ? (currentLang === "en" ? "Annual (2 months free)" : "Yıllık (2 ay hediye)") : (currentLang === "en" ? "Monthly" : "Aylık")} (${currentCurrency.toUpperCase()})`,
+          `${currentLang === "en" ? "Founding 20 (-30%)" : "İlk 20 Kurucu (-%30)"}: ${currentFounding ? (currentLang === "en" ? "Requested" : "Evet (12 ay sabit fiyat)") : (currentLang === "en" ? "No" : "Hayır")}`
+        ] : [
+          currentLang === "en" ? "Founding Customer Program: requested (price to be confirmed in quote)" : "Kurucu Müşteri Programı: talep edildi (fiyat teklifte netleşecek)"
+        ]),
         `${currentLang === "en" ? "Entities" : "Şirket Sayısı"}: ${countVal}`
       ];
       if (notesVal) {

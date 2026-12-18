@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
-<body>
+<body class="prices-hidden">
   <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main" data-i18n="skipLink">İçeriğe atla</a>
 
@@ -323,7 +323,7 @@
             <ul class="compare-list">
               <li data-i18n="cmpA1">Onaylanan teklif; MRP reçetesini, WMS stok rezervini ve gümrük dosyasını otomatik açar.</li>
               <li data-i18n="cmpA2">Şirket izolasyonu korunurken kurucu ve CFO konsolide nakit ve bilançoyu anlık görür.</li>
-              <li data-i18n="cmpA3">7/24 sunucu e-posta işçisi; DNS denetimi, bounce freni ve insansı aralıkla güvenle gönderir.</li>
+              <li data-i18n="cmpA3">Sunucu zamanlayıcısı, onayladığınız postaları DNS denetimi ve bounce freniyle planlı gönderir.</li>
               <li data-i18n="cmpA4">Jarvis YZ, akıllı OCR, canlı PDF/PPTX Sunum Stüdyosu ve cihaz içi Face ID yerleşik gelir.</li>
             </ul>
           </article>
@@ -395,13 +395,13 @@
           <article class="bento-card bento-span-4 bento-stack-media">
             <div>
               <span class="bento-tag" data-i18n="b3Tag">03 · 7/24 PLANLI YZ E-POSTA &amp; WHATSAPP</span>
-              <h3 data-i18n="b3Title">Siz Uyurken Doğrulanmış Müşterilere Takip</h3>
+              <h3 data-i18n="b3Title">YZ Taslağı Hazırlar, Siz Onaylarsınız, Sistem Planlı Gönderir</h3>
               <p class="bento-desc" data-i18n="b3Desc">
-                Çok markalı SMTP/IMAP kutuları arka planda insansı aralıklarla gönderim yapar; güvenlik zinciri yerleşiktir.
+                Onayladığınız takip postaları çok markalı SMTP/IMAP kutularından planlanan saatte, gönderim hızı sınırıyla çıkar.
               </p>
               <div class="compliance-chips">
                 <span data-i18n="b3C1">DNS Kontrolü</span>
-                <span data-i18n="b3C2">60–75 sn Aralık</span>
+                <span data-i18n="b3C2">Gönderim Hızı Sınırı</span>
                 <span data-i18n="b3C3">Bounce Freni</span>
                 <span data-i18n="b3C4">WhatsApp Business</span>
               </div>
@@ -420,7 +420,7 @@
           <article class="bento-card bento-span-4 bento-stack-media">
             <div>
               <span class="bento-tag" data-i18n="b4Tag">04 · MRP, BARKOD WMS &amp; DIŞ TİCARET</span>
-              <h3 data-i18n="b4Title">Reçeteden Gümrüğe Tam İzlenebilirlik</h3>
+              <h3 data-i18n="b4Title">Reçeteden Gümrüğe İzlenebilirlik</h3>
               <p class="bento-desc" data-i18n="b4Desc">
                 Çok seviyeli MRP, QR depo sayımı, çevrimdışı saha modu ve GTİP / konşimento / akreditif tek dosyada.
               </p>
@@ -440,7 +440,7 @@
           <article class="bento-card bento-span-4 bento-stack-media">
             <div>
               <span class="bento-tag" data-i18n="b5Tag">05 · FİNANS, AB CBAM, KVKK &amp; FACE ID</span>
-              <h3 data-i18n="b5Title">Denetime Hazır Uyum ve Biyometri</h3>
+              <h3 data-i18n="b5Title">Uyum Süreçleri ve Cihaz İçi Biyometri</h3>
               <p class="bento-desc" data-i18n="b5Desc">
                 Konsolide bilanço, AB CBAM ihracat karbonu, VERBİS anonimleştirme, cihaz içi Face ID ve izole demo.
               </p>
@@ -571,10 +571,10 @@
     <section class="section section-light" id="kapsam" aria-labelledby="scopeHeading">
       <div class="container">
         <div class="section-head section-head-center">
-          <p class="section-kicker" data-i18n="simKicker">Akıllı Fiyatlandırma &amp; 10 Gün Ücretsiz Deneme</p>
+          <p class="section-kicker" data-i18n="simKicker">Kurucu Müşteri Programı &amp; 10 Gün Ücretsiz Deneme</p>
           <h2 id="scopeHeading" data-i18n="simTitle">Şirket Ölçeğinize Göre Paket ve Bütçenizi Hesaplayın</h2>
           <p class="section-desc" data-i18n="simDesc">
-            Saf kullanıcı başı sürpriz ücretler yerine cömert koltuk kotalı taban paketlerle öngörülebilir maliyet. İlk 10 gün kredi kartsız ücretsiz deneyin; 11. gün verileriniz silinmez, salt okunur korunur.
+            Lansman dönemindeyiz: ilk 20 kurucu müşteriyle paketi ve fiyatı kapsamınıza göre birlikte belirliyoruz. İlk 10 gün kredi kartsız deneyin; deneme sonrası koşulları görüşmede netleştiriyoruz.
           </p>
         </div>
 
@@ -592,8 +592,8 @@
           <label class="founding-switch" for="foundingToggle">
             <input id="foundingToggle" type="checkbox" switch checked>
             <span class="founding-switch-text">
-              <strong data-i18n="foundingBadge">İlk 20 Kurucu Müşteri (-%30)</strong>
-              <span data-i18n="foundingNote">12 ay sabit fiyat + ücretsiz kurulum</span>
+              <strong data-i18n="foundingBadge">İlk 20 Kurucu Müşteri Programı</strong>
+              <span data-i18n="foundingNote">Lansman koşulları + ücretsiz kurulum; fiyat teklifte netleşir</span>
             </span>
           </label>
 
@@ -643,16 +643,16 @@
 
             <div class="sim-price-banner">
               <div class="sim-price-main">
-                <span class="sim-price-strike" id="simEstStrike">₺12.900</span>
-                <strong id="simEstPrice">₺7.525</strong>
-                <span class="sim-price-unit" id="simEstUnit">/ ay</span>
+                <span class="sim-price-strike" id="simEstStrike"></span>
+                <strong id="simEstPrice">Kapsamınıza özel teklif</strong>
+                <span class="sim-price-unit" id="simEstUnit"></span>
               </div>
-              <p class="sim-price-sub" id="simEstSub">Yıllık peşin ₺90.300 · İlk 20 Kurucu Müşteri (-%30) uygulandı</p>
+              <p class="sim-price-sub" id="simEstSub">Kurucu Müşteri Programı · fiyat teklifte netleşir</p>
             </div>
 
             <div class="sim-metrics">
               <div class="sim-metric">
-                <strong id="simSavingsVal">~₺114.000</strong>
+                <strong id="simSavingsVal"></strong>
                 <span data-i18n="simSavingsLabel">Ayrı araçlara göre yıllık tasarruf</span>
               </div>
               <div class="sim-metric">
@@ -675,11 +675,11 @@
               <h3 data-i18n="pkg1Title">İhracat &amp; Dış Ticaret</h3>
               <div class="pricing-price-block">
                 <div class="pricing-price-row">
-                  <span class="pricing-strike" id="priceStrike-ihracat">₺4.900</span>
-                  <strong class="pricing-amount" id="priceVal-ihracat">₺2.856</strong>
+                  <span class="pricing-strike" id="priceStrike-ihracat"></span>
+                  <strong class="pricing-amount" id="priceVal-ihracat">Teklif alın</strong>
                   <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
                 </div>
-                <span class="pricing-billing-note" id="priceSub-ihracat">Yıllık · Ek kullanıcı ₺490/ay</span>
+                <span class="pricing-billing-note" id="priceSub-ihracat">Kurucu Müşteri Programı · fiyat teklifte netleşir</span>
               </div>
               <p class="pricing-summary" data-i18n="pkg1Summary">Kâr-marjını navlun ve gümrük sonrası anlık görmek ve yurt dışı müşteriye portal sunmak isteyen ihracatçılar.</p>
             </div>
@@ -699,11 +699,11 @@
               <h3 data-i18n="pkg2Title">İnşaat &amp; Proje</h3>
               <div class="pricing-price-block">
                 <div class="pricing-price-row">
-                  <span class="pricing-strike" id="priceStrike-insaat">₺6.900</span>
-                  <strong class="pricing-amount" id="priceVal-insaat">₺4.025</strong>
+                  <span class="pricing-strike" id="priceStrike-insaat"></span>
+                  <strong class="pricing-amount" id="priceVal-insaat">Teklif alın</strong>
                   <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
                 </div>
-                <span class="pricing-billing-note" id="priceSub-insaat">Yıllık · Ek kullanıcı ₺390/ay</span>
+                <span class="pricing-billing-note" id="priceSub-insaat">Kurucu Müşteri Programı · fiyat teklifte netleşir</span>
               </div>
               <p class="pricing-summary" data-i18n="pkg2Summary">6306 kentsel dönüşüm, kat karşılığı, taşeron hakediş ve barter takibini tek şantiye bütçesinde yöneten müteahhitler.</p>
             </div>
@@ -724,11 +724,11 @@
               <h3 data-i18n="pkg3Title">Holding &amp; Tam ERP</h3>
               <div class="pricing-price-block">
                 <div class="pricing-price-row">
-                  <span class="pricing-strike" id="priceStrike-holding">₺12.900</span>
-                  <strong class="pricing-amount" id="priceVal-holding">₺7.525</strong>
+                  <span class="pricing-strike" id="priceStrike-holding"></span>
+                  <strong class="pricing-amount" id="priceVal-holding">Teklif alın</strong>
                   <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
                 </div>
-                <span class="pricing-billing-note" id="priceSub-holding">Yıllık · Ek şirket ₺2.900/ay</span>
+                <span class="pricing-billing-note" id="priceSub-holding">Kurucu Müşteri Programı · fiyat teklifte netleşir</span>
               </div>
               <p class="pricing-summary" data-i18n="pkg3Summary">Birden fazla şirketi, markayı, fabrikayı ve dış ticareti konsolide finans ve Jarvis YZ ile yöneten gruplar.</p>
             </div>
@@ -748,11 +748,11 @@
               <h3 data-i18n="pkg4Title">Kurumsal Özel Bulut</h3>
               <div class="pricing-price-block">
                 <div class="pricing-price-row">
-                  <span class="pricing-strike" id="priceStrike-kurumsal">₺29.000+</span>
-                  <strong class="pricing-amount" id="priceVal-kurumsal">₺16.915+</strong>
+                  <span class="pricing-strike" id="priceStrike-kurumsal"></span>
+                  <strong class="pricing-amount" id="priceVal-kurumsal">Teklif alın</strong>
                   <span class="pricing-unit" data-i18n="pkgPerMonth">/ ay</span>
                 </div>
-                <span class="pricing-billing-note" id="priceSub-kurumsal">Özel Sözleşme · Veri Göçü Dahil</span>
+                <span class="pricing-billing-note" id="priceSub-kurumsal">Kurucu Müşteri Programı · fiyat teklifte netleşir</span>
               </div>
               <p class="pricing-summary" data-i18n="pkg4Summary">Kendi bulut ortamında tam veri hakimiyeti, özel entegrasyon ve BYOK şifreleme isteyen holdingler için.</p>
             </div>
@@ -768,9 +768,9 @@
 
         <div class="pricing-guarantees" aria-label="Deneme ve ödeme güvenceleri">
           <span data-i18n="guar1">✓ 10 Gün Kredi Kartsız Deneme</span>
-          <span data-i18n="guar2">✓ 11. Gün Salt-Okunur Veri Koruma (30 Gün Saklama)</span>
+          <span data-i18n="guar2">✓ Deneme Sonrası Koşullar Görüşmede Netleşir</span>
           <span data-i18n="guar3">✓ App Store (iOS · Face ID) Dahil</span>
-          <span data-i18n="guar4">✓ Türkiye: iyzico / PayTR · Global İhracat: Paddle</span>
+          <span data-i18n="guar4">✓ Fatura ve Ödeme Koşulları Teklifte</span>
         </div>
       </div>
     </section>
@@ -820,7 +820,7 @@
           <details>
             <summary><span data-i18n="faq3Q">7/24 Planlı E-posta gönderimi spam veya alan adı itibarına zarar verir mi?</span></summary>
             <div class="faq-body">
-              <p data-i18n="faq3A">Sistem; marka bazlı SMTP/IMAP kutuları üzerinden DNS doğrulaması yapılmış alıcılara gönderim yapar, ardışık gönderimler arasında insansı bekleme süresi bırakır ve marka bazlı bounce eşiği aşıldığında otomatik olarak gönderimi duraklatıp uyarı verir.</p>
+              <p data-i18n="faq3A">Sistem; marka bazlı SMTP/IMAP kutuları üzerinden DNS doğrulaması yapılmış alıcılara gönderim yapar, ardışık gönderimler arasında bekleme süresi bırakır ve marka bazlı bounce eşiği aşıldığında otomatik olarak gönderimi duraklatıp uyarı verir.</p>
             </div>
           </details>
 
@@ -856,7 +856,7 @@
             <p class="section-kicker" data-i18n="contactKicker">10 Günlük Ücretsiz Deneme</p>
             <h2 id="contactHeading" data-i18n="contactTitle">Kendi Şirket Alanınızı Açın veya Kurucu Paketinizi Kilitleyin</h2>
             <p class="section-desc" data-i18n="contactDesc">
-              Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve İlk 20 Kurucu Müşteri (-%30) avantajınız için talep özeti hazırlanır.
+              Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve Kurucu Müşteri Programı başvurunuz için talep özeti hazırlanır.
             </p>
           </div>
 
@@ -938,10 +938,10 @@
                 <label for="packageSelect" data-i18n="fldPkgLabel">Seçilen Paket</label>
                 <p class="field-hint" id="hint-packageSelect" data-i18n="fldPkgHint">Ölçeğinize ve sektörünüze uygun paketi seçin.</p>
                 <select id="packageSelect" name="packageSelect" aria-describedby="hint-packageSelect">
-                  <option value="holding">Holding &amp; Tam ERP (₺7.525/ay · Kurucu)</option>
-                  <option value="ihracat">İhracat &amp; Dış Ticaret (₺2.856/ay · Kurucu)</option>
-                  <option value="insaat">İnşaat &amp; Proje (₺4.025/ay · Kurucu)</option>
-                  <option value="kurumsal">Kurumsal Özel Bulut (Dedicated)</option>
+                  <option value="holding">Holding &amp; Tam ERP</option>
+                  <option value="ihracat">İhracat &amp; Dış Ticaret</option>
+                  <option value="insaat">İnşaat &amp; Proje</option>
+                  <option value="kurumsal">Kurumsal Özel Bulut</option>
                 </select>
                 <div class="field-error" id="error-packageSelect"></div>
               </div>
