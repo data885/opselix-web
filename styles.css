@@ -2741,3 +2741,20 @@ body.prices-hidden .pricing-amount { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
 .world{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 15px;margin:12px auto 0}
 .world a{display:inline-flex;align-items:center;min-height:44px;color:#c8e4de;font-weight:550;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
 .world a:hover{color:white}
+
+.shorts{max-width:980px;margin:48px auto 0;scroll-margin-top:105px;text-align:center}
+.shorts h3{font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.03em;margin:0}
+.shorts p{margin:10px auto 24px;color:var(--ink-700)}
+.short-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.short-links a{display:flex;align-items:center;text-align:left;gap:18px;padding:15px;background:var(--emerald-950);border-radius:20px;color:white;text-decoration:none}
+.short-links a:hover,.short-links a:focus-visible{background:var(--emerald-800)}
+.short-links img{border-radius:10px;border:1px solid #ffffff29;flex-shrink:0}
+.short-links a>span{display:grid;gap:4px;overflow-wrap:anywhere}
+.short-links strong{font-size:1.12rem}
+.short-links span span{color:var(--ink-on-dark-muted)}
+.short-links b{font-size:.94rem;margin-top:7px;color:var(--mint-400)}
+@media(max-width:850px){
+ .short-links{grid-template-columns:1fr;max-width:420px;margin:auto;gap:10px}
+ .short-links img{height:96px;width:54px}
+ .short-links a{padding:12px 18px}
+}
