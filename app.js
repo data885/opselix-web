@@ -1174,6 +1174,7 @@
     renderModules();
     updatePricingUI();
     updateSimulatorUI();
+    translateAppliedScope();
   }
 
   // 1. Hero Interactive Command Deck
@@ -1568,6 +1569,24 @@
     }
   }
 
+  let appliedScope = null;
+
+  function trialScopeLine(scope) {
+    const head = currentLang === "en"
+      ? `10-Day Trial · ${scope.companies} entities, ~${scope.users} users (${scope.mods}/24 modules)`
+      : `10 Gün Deneme · ${scope.companies} şirket, ~${scope.users} kullanıcı (${scope.mods}/24 modül)`;
+    return [head, scope.labels.map(t).join(", ")].filter(Boolean).join(" — ");
+  }
+
+  function translateAppliedScope() {
+    if (!appliedScope) return;
+    const notes = document.getElementById("notes");
+    if (!notes || notes.value.split("\n", 1)[0] !== appliedScope.line) return;
+    const line = trialScopeLine(appliedScope);
+    notes.value = line + notes.value.slice(appliedScope.line.length);
+    appliedScope.line = line;
+  }
+
   function initScopeSimulator() {
     const compEl = document.getElementById("simCompanies");
     const userEl = document.getElementById("simUsers");
@@ -1617,7 +1636,7 @@
     });
 
     if (applyBtn) {
-      let lastScope = "";
+      let lastPriceLine = "";
       applyBtn.addEventListener("click", () => {
         const res = computeScopeRecommendation();
         if (!res) return;
@@ -1642,16 +1661,21 @@
           const prefix = currentLang === "en"
             ? `10-Day Trial (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
             : `10 Gün Deneme (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
-          const scope = currentLang === "en"
-            ? `10-Day Trial · ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
-            : `10 Gün Deneme · ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
-          const head = PRICES_PUBLIC ? prefix : scope;
-          // Replace only the exact line generated last time. Keep the visitor's own notes.
+          // Preserve the exact selection applied to the form, even if controls later change.
+          const previous = appliedScope?.line || lastPriceLine;
           const lines = notesEl.value.split("\n");
-          if (lastScope && lines[0] === lastScope) lines.shift();
-          lastScope = res.capNames.length ? `${head} — ${res.capNames.join(", ")}` : head;
+          if (previous && lines[0] === previous) lines.shift();
+          if (PRICES_PUBLIC) {
+            lastPriceLine = res.capNames.length ? `${prefix} — ${res.capNames.join(", ")}` : prefix;
+          } else {
+            const labels = Array.from(capBtns)
+              .filter(btn => btn.classList.contains("is-active"))
+              .map(btn => btn.dataset.i18n);
+            appliedScope = { companies: res.companies, users: res.users, mods: res.mods, labels };
+            appliedScope.line = trialScopeLine(appliedScope);
+          }
           const notes = lines.join("\n");
-          notesEl.value = notes ? lastScope + "\n" + notes : lastScope;
+          notesEl.value = (appliedScope?.line || lastPriceLine) + (notes ? "\n" + notes : "");
         }
       });
     }
