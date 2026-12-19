@@ -2344,13 +2344,21 @@ section[id] {
   flex-shrink: 0;
 }
 
-.form-success[hidden] {
-  display: none;
+.contact-form-wrap .btn {
+  white-space: normal;
+  text-align: center;
+  min-height: 44px;
 }
 
 .form-success {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
+}
+
+.lead-form[hidden],
+.form-success[hidden] {
+  display: none;
 }
 
 .success-badge {
@@ -2375,6 +2383,7 @@ section[id] {
 }
 
 .summary-preview {
+  overflow-wrap: anywhere;
   margin: 0;
   padding: 14px 16px;
   border-radius: var(--radius-sm);

@@ -42,8 +42,8 @@
   <meta name="twitter:description" content="Opselix ile teklifleri, müşteri görüşmelerini ve stokları tek yerden takip edin. iPhone uygulamasını indirin veya örnek verilerle web demosunu deneyin.">
   <meta name="twitter:image" content="https://opselix.com/assets/opselix-og.png">
 
-  <link rel="stylesheet" href="styles.css?v=world1">
-  <script src="app.js?v=domains1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=contact2">
+  <script src="app.js?v=contact2" defer></script>
 </head>
 <body class="prices-hidden">
   <div class="scroll-progress" aria-hidden="true"></div>
@@ -868,16 +868,17 @@
         <div class="contact-info">
           <div>
             <p class="section-kicker" data-i18n="contactKicker">10 Günlük Ücretsiz Deneme</p>
-            <h2 id="contactHeading" data-i18n="contactTitle">Kendi Şirket Alanınızı Açın veya Kurucu Paketinizi Kilitleyin</h2>
-            <p class="section-desc" data-i18n="contactDesc">
-              Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve Kurucu Müşteri Programı başvurunuz için talep özeti hazırlanır.
-            </p>
+            <h2 id="contactHeading" data-i18n="contactTitle">Ekibiniz için deneme talebi hazırlayın</h2>
+            <p class="section-desc" data-i18n="contactDesc">Paketinizi seçin ve taslağı kontrol edin. Talebinizi iletmek için e-posta uygulamanızda Gönder’e basın. Kredi kartı gerekmez.</p>
           </div>
 
           <div class="contact-cards">
             <div class="info-card">
               <span class="info-label" data-i18n="infoEmailLabel">Kurumsal İletişim</span>
-              <a href="mailto:info@opselix.com" class="info-value">info@opselix.com</a>
+              <div class="info-links">
+                <a href="mailto:info@opselix.com" class="info-value">info@opselix.com</a>
+                <a href="https://crmalmita.com/#/talep" data-i18n="contactMeeting">Görüşme iste ↗</a>
+              </div>
             </div>
             <div class="info-card">
               <span class="info-label" data-i18n="infoDemoLabel">Anlık İzole Demo</span>
@@ -896,14 +897,14 @@
         <div class="contact-form-wrap">
           <div id="formLiveRegion" class="visually-hidden" aria-live="polite"></div>
 
-          <form class="lead-form" id="leadForm" novalidate>
+          <p id="contactFallback">Deneme talebinizi <a href="mailto:info@opselix.com">info@opselix.com</a> adresine gönderebilirsiniz.</p>
+          <form class="lead-form" id="leadForm" novalidate hidden>
             <div class="form-field">
               <label for="fullName" data-i18n="fldNameLabel">Ad Soyad <span class="req-mark" aria-hidden="true">*</span></label>
               <p class="field-hint" id="hint-fullName" data-i18n="fldNameHint">Görüşmede hitap edeceğimiz ad ve soyadınız (en az 2 karakter).</p>
               <input
                 type="text"
                 id="fullName"
-                name="fullName"
                 required
                 minlength="2"
                 autocomplete="name"
@@ -920,7 +921,6 @@
               <input
                 type="email"
                 id="workEmail"
-                name="workEmail"
                 required
                 autocomplete="email"
                 aria-describedby="hint-workEmail"
@@ -936,7 +936,6 @@
               <input
                 type="text"
                 id="companyName"
-                name="companyName"
                 required
                 minlength="2"
                 autocomplete="organization"
@@ -951,7 +950,7 @@
               <div class="form-field">
                 <label for="packageSelect" data-i18n="fldPkgLabel">Seçilen Paket</label>
                 <p class="field-hint" id="hint-packageSelect" data-i18n="fldPkgHint">Ölçeğinize ve sektörünüze uygun paketi seçin.</p>
-                <select id="packageSelect" name="packageSelect" aria-describedby="hint-packageSelect">
+                <select id="packageSelect" aria-describedby="hint-packageSelect">
                   <option value="holding">Holding &amp; Tam ERP</option>
                   <option value="ihracat">İhracat &amp; Dış Ticaret</option>
                   <option value="insaat">İnşaat &amp; Proje</option>
@@ -963,7 +962,7 @@
               <div class="form-field">
                 <label for="companyCount" data-i18n="fldCountLabel">Aktif Şirket Sayısı</label>
                 <p class="field-hint" id="hint-companyCount" data-i18n="fldCountHint">Aynı panelde toplanacak şirket sayısı.</p>
-                <select id="companyCount" name="companyCount" aria-describedby="hint-companyCount">
+                <select id="companyCount" aria-describedby="hint-companyCount">
                   <option value="1">1</option>
                   <option value="2-5">2–5</option>
                   <option value="6-15">6–15</option>
@@ -978,7 +977,6 @@
               <p class="field-hint" id="hint-notes" data-i18n="fldNotesHint">İsteğe bağlı: örn. ihracat landed cost, 6306 kentsel dönüşüm, MRP üretim veya veri göçü.</p>
               <textarea
                 id="notes"
-                name="notes"
                 rows="3"
                 aria-describedby="hint-notes"
                 placeholder="İhtiyacınızı kısaca paylaşın..."
@@ -987,21 +985,20 @@
               <div class="field-error" id="error-notes"></div>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="fldSubmit">
-              10 Günlük Deneme &amp; Kurucu Kaydı Başlat
-            </button>
+            <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="fldSubmit">E-posta taslağını hazırla</button>
           </form>
 
           <div class="form-success" id="formSuccess" hidden>
-            <div class="success-badge" data-i18n="successBadge">Talep Özeti Hazır</div>
-            <h3 data-i18n="successTitle">Bilgileriniz doğrulandı</h3>
-            <p data-i18n="successDesc">Aşağıdaki düğmeyle e-posta istemcinizde hazır mesajı açabilir, özeti kopyalayabilir veya doğrudan canlı demoya geçebilirsiniz.</p>
+            <div class="success-badge" data-i18n="successBadge">Taslak hazır</div>
+            <h3 data-i18n="successTitle">Talebiniz henüz gönderilmedi</h3>
+            <p data-i18n="successDesc">Taslağı e-posta uygulamanızda açıp Gönder’e basın. Uygulama açılmazsa özeti kopyalayıp info@opselix.com adresine e-posta gönderin.</p>
             <pre class="summary-preview" id="summaryPreview"></pre>
             <div class="success-actions">
-              <a class="btn btn-primary" id="mailtoBtn" href="mailto:info@opselix.com" data-i18n="successMailBtn">E-posta Uygulamasında Aç</a>
-              <button type="button" class="btn btn-secondary" id="copySummaryBtn" data-i18n="successCopyBtn">Özeti Kopyala</button>
+              <a class="btn btn-primary" id="mailtoBtn" href="mailto:info@opselix.com" data-i18n="successMailBtn">E-postayı aç</a>
+              <button type="button" class="btn btn-secondary" id="copySummaryBtn" data-i18n="successCopyBtn">Özeti kopyala</button>
               <a class="btn btn-outline-dark" href="https://demo.opselix.com/" target="_blank" rel="noopener noreferrer" data-i18n="successDemoBtn">Canlı Demoyu Aç</a>
             </div>
+            <p id="copyStatus" role="status" hidden></p>
             <button type="button" class="btn-link" id="resetFormBtn" data-i18n="successResetBtn">Formu düzenle</button>
           </div>
         </div>

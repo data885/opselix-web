@@ -247,10 +247,12 @@
       faq6A:
         "Evet. Aydınlatma metinleri, açık rıza takibi, VERBİS veri envanteri, saklama süresi dolan kayıtların yasal fatura/muhasebe bağlarını bozmadan anonimleştirilmesi ve veri sahibi başvuruları KVKK modülünde yönetilir.",
       contactKicker: "10 Günlük Ücretsiz Deneme",
-      contactTitle: "Kendi Şirket Alanınızı Açın veya Kurucu Paketinizi Kilitleyin",
-      contactDesc:
-        "Kredi kartı sorulmaz. Formu doldurduğunuzda seçtiğiniz sektöre uygun 10 günlük izole deneme alanı ve Kurucu Müşteri Programı başvurunuz için talep özeti hazırlanır.",
+      contactTitle: "Ekibiniz için deneme talebi hazırlayın",
+      contactDesc: "Paketinizi seçin ve taslağı kontrol edin. Talebinizi iletmek için e-posta uygulamanızda Gönder’e basın. Kredi kartı gerekmez.",
       infoEmailLabel: "Kurumsal İletişim",
+      contactMeeting: "Görüşme iste ↗",
+      trialSubject: "Opselix 10 günlük deneme talebi",
+      manualCopy: "Özeti seçtik. Kopyalayıp info@opselix.com adresine e-posta gönderebilirsiniz.",
       infoDemoLabel: "Anlık İzole Demo",
       infoDemoValue: "Canlı Demo Ortamını Aç →",
       infoLegalLabel: "Yasal & Destek",
@@ -270,13 +272,12 @@
       fldNotesLabel: "Öncelikli Modüller & Notunuz",
       fldNotesHint: "İsteğe bağlı: örn. ihracat landed cost, 6306 kentsel dönüşüm, MRP üretim veya veri göçü.",
       fldNotesPh: "İhtiyacınızı kısaca paylaşın...",
-      fldSubmit: "10 Günlük Deneme & Kurucu Kaydı Başlat",
-      successBadge: "Talep Özeti Hazır",
-      successTitle: "Bilgileriniz doğrulandı",
-      successDesc:
-        "Aşağıdaki düğmeyle e-posta istemcinizde hazır mesajı açabilir, özeti kopyalayabilir veya doğrudan canlı demoya geçebilirsiniz.",
-      successMailBtn: "E-posta Uygulamasında Aç",
-      successCopyBtn: "Özeti Kopyala",
+      fldSubmit: "E-posta taslağını hazırla",
+      successBadge: "Taslak hazır",
+      successTitle: "Talebiniz henüz gönderilmedi",
+      successDesc: "Taslağı e-posta uygulamanızda açıp Gönder’e basın. Uygulama açılmazsa özeti kopyalayıp info@opselix.com adresine e-posta gönderin.",
+      successMailBtn: "E-postayı aç",
+      successCopyBtn: "Özeti kopyala",
       successCopiedBtn: "Kopyalandı",
       successDemoBtn: "Canlı Demoyu Aç",
       successResetBtn: "Formu düzenle",
@@ -544,10 +545,12 @@
       faq6A:
         "Yes. Consent records, disclosure texts, VERBIS inventories, retention rules, and irreversible anonymization (preserving legal invoice accounting links) are natively supported.",
       contactKicker: "10-Day Free Trial",
-      contactTitle: "Start Your Isolated Workspace or Lock In Founding 20 Pricing",
-      contactDesc:
-        "No credit card required. Submit your details to generate a pre-filled 10-day trial & Founding 20 Program request summary, or launch the live demo immediately.",
+      contactTitle: "Request a trial for your team",
+      contactDesc: "Choose a plan and review your draft. To submit the request, press Send in your email app. No credit card required.",
       infoEmailLabel: "Corporate Contact",
+      contactMeeting: "Request a meeting (Turkish) ↗",
+      trialSubject: "Opselix 10-day trial request",
+      manualCopy: "Summary selected. Copy it and email it to info@opselix.com.",
       infoDemoLabel: "Instant Isolated Demo",
       infoDemoValue: "Launch Live Demo →",
       infoLegalLabel: "Legal & Support",
@@ -567,13 +570,12 @@
       fldNotesLabel: "Priority Modules & Notes",
       fldNotesHint: "Optional: e.g. export landed cost, construction billing, MRP production, or migration needs.",
       fldNotesPh: "Share your priorities briefly...",
-      fldSubmit: "Prepare 10-Day Trial & Founding Activation",
-      successBadge: "Request Summary Ready",
-      successTitle: "Details validated",
-      successDesc:
-        "Open the pre-filled message in your email app, copy the summary below, or launch the live isolated demo immediately.",
-      successMailBtn: "Open in Email App",
-      successCopyBtn: "Copy Summary",
+      fldSubmit: "Prepare email draft",
+      successBadge: "Draft ready",
+      successTitle: "Your request hasn’t been sent yet",
+      successDesc: "Open the draft in your email app and press Send. If the app doesn’t open, copy the summary and email it to info@opselix.com.",
+      successMailBtn: "Open email draft",
+      successCopyBtn: "Copy summary",
       successCopiedBtn: "Copied",
       successDemoBtn: "Open Live Demo",
       successResetBtn: "Edit form",
@@ -1607,6 +1609,7 @@
     });
 
     if (applyBtn) {
+      let lastScope = "";
       applyBtn.addEventListener("click", () => {
         const res = computeScopeRecommendation();
         if (!res) return;
@@ -1632,10 +1635,15 @@
             ? `10-Day Trial (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
             : `10 Gün Deneme (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
           const scope = currentLang === "en"
-            ? `10-Day Trial · Founding Program: ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
-            : `10 Gün Deneme · Kurucu Programı: ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
+            ? `10-Day Trial · ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
+            : `10 Gün Deneme · ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
           const head = PRICES_PUBLIC ? prefix : scope;
-          notesEl.value = res.capNames.length ? `${head} — ${res.capNames.join(", ")}` : head;
+          // Replace only the exact line generated last time. Keep the visitor's own notes.
+          const lines = notesEl.value.split("\n");
+          if (lastScope && lines[0] === lastScope) lines.shift();
+          lastScope = res.capNames.length ? `${head} — ${res.capNames.join(", ")}` : head;
+          const notes = lines.join("\n");
+          notesEl.value = notes ? lastScope + "\n" + notes : lastScope;
         }
       });
     }
@@ -1826,15 +1834,19 @@
     const summaryPre = document.getElementById("summaryPreview");
     const mailtoBtn = document.getElementById("mailtoBtn");
     const copyBtn = document.getElementById("copySummaryBtn");
+    const copyStatus = document.getElementById("copyStatus");
     const resetBtn = document.getElementById("resetFormBtn");
     const liveRegion = document.getElementById("formLiveRegion");
     if (!form) return;
 
+    if (!successBox || !summaryPre || !mailtoBtn) return;
     const touched = new WeakMap();
     const controls = Array.from(form.querySelectorAll("input, select, textarea"));
 
     function getValidationMessage(el) {
       const v = el.validity;
+      if (el.required && !el.value.trim()) return t("errRequired");
+      if (el.minLength > 0 && el.value.trim().length < el.minLength) return t("errMinLen");
       if (v.valid) return "";
       if (v.valueMissing) return t("errRequired");
       if (v.typeMismatch && el.type === "email") return t("errEmail");
@@ -1909,7 +1921,7 @@
       el.addEventListener("blur", () => {
         touched.set(el, true);
         const msg = syncControl(el, false);
-        const invalid = controls.filter((c) => touched.get(c) && !c.validity.valid);
+        const invalid = controls.filter((c) => touched.get(c) && getValidationMessage(c));
         announceErrors(msg || (invalid[0] ? getValidationMessage(invalid[0]) : ""), invalid.length);
       });
 
@@ -1922,7 +1934,7 @@
       el.addEventListener("change", () => {
         touched.set(el, true);
         const msg = syncControl(el, false);
-        const invalid = controls.filter((c) => touched.get(c) && !c.validity.valid);
+        const invalid = controls.filter((c) => touched.get(c) && getValidationMessage(c));
         announceErrors(msg || (invalid[0] ? getValidationMessage(invalid[0]) : ""), invalid.length);
       });
     });
@@ -1952,6 +1964,15 @@
         return;
       }
 
+      refreshDraft();
+      form.hidden = true;
+      successBox.hidden = false;
+      const heading = successBox.querySelector("h3");
+      heading.setAttribute("tabindex", "-1");
+      heading.focus();
+    });
+
+    function refreshDraft() {
       const fullName = document.getElementById("fullName").value.trim();
       const workEmail = document.getElementById("workEmail").value.trim();
       const companyName = document.getElementById("companyName").value.trim();
@@ -1961,7 +1982,7 @@
       const notesVal = document.getElementById("notes").value.trim();
 
       const lines = [
-        currentLang === "en" ? "Opselix 10-Day Free Trial & Founding Activation Request" : "Opselix 10 Günlük Ücretsiz Deneme & Kurucu Aktivasyon Talebi",
+        t("trialSubject"),
         "----------------------------------------",
         `${currentLang === "en" ? "Full Name" : "Ad Soyad"}: ${fullName}`,
         `${currentLang === "en" ? "Work Email" : "Kurumsal E-posta"}: ${workEmail}`,
@@ -1970,9 +1991,7 @@
         ...(PRICES_PUBLIC ? [
           `${currentLang === "en" ? "Billing" : "Ödeme Dönemi"}: ${currentBilling === "annual" ? (currentLang === "en" ? "Annual (2 months free)" : "Yıllık (2 ay hediye)") : (currentLang === "en" ? "Monthly" : "Aylık")} (${currentCurrency.toUpperCase()})`,
           `${currentLang === "en" ? "Founding 20 (-30%)" : "İlk 20 Kurucu (-%30)"}: ${currentFounding ? (currentLang === "en" ? "Requested" : "Evet (12 ay sabit fiyat)") : (currentLang === "en" ? "No" : "Hayır")}`
-        ] : [
-          currentLang === "en" ? "Founding Customer Program: requested (price to be confirmed in quote)" : "Kurucu Müşteri Programı: talep edildi (fiyat teklifte netleşecek)"
-        ]),
+        ] : []),
         `${currentLang === "en" ? "Entities" : "Şirket Sayısı"}: ${countVal}`
       ];
       if (notesVal) {
@@ -1980,28 +1999,36 @@
       }
       const summaryText = lines.join("\n");
 
-      if (summaryPre) summaryPre.textContent = summaryText;
-      if (mailtoBtn) {
-        const subject = encodeURIComponent(`Opselix 10 Gün Deneme / Kurucu Kaydı — ${companyName}`);
-        const body = encodeURIComponent(summaryText);
-        mailtoBtn.href = `mailto:info@opselix.com?subject=${subject}&body=${body}`;
-      }
+      if (copyStatus) copyStatus.hidden = true;
+      summaryPre.textContent = summaryText;
+      const subject = encodeURIComponent(t("trialSubject") + " — " + companyName);
+      mailtoBtn.href = "mailto:info@opselix.com?subject=" + subject + "&body=" + encodeURIComponent(summaryText);
+    }
 
-      form.hidden = true;
-      if (successBox) {
-        successBox.hidden = false;
-        const heading = successBox.querySelector("h3");
-        if (heading) {
-          heading.setAttribute("tabindex", "-1");
-          heading.focus();
-        }
-      }
+    // Refresh generated text after translated labels and plan options change.
+    document.getElementById("langToggle")?.addEventListener("click", () => {
+      if (!successBox.hidden) refreshDraft();
+      controls.forEach(el => { if (touched.get(el)) syncControl(el, false); });
+      if (liveRegion) liveRegion.textContent = "";
+    });
+
+    function editDraft() {
+      successBox.hidden = true;
+      form.hidden = false;
+      summaryPre.textContent = "";
+      mailtoBtn.href = "mailto:info@opselix.com";
+      if (liveRegion) liveRegion.textContent = "";
+    }
+
+    document.querySelectorAll(".select-pkg-btn, #simApplyBtn").forEach(btn => {
+      btn.addEventListener("click", editDraft);
     });
 
     if (copyBtn && summaryPre) {
       copyBtn.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(summaryPre.textContent || "");
+          if (copyStatus) copyStatus.hidden = true;
           copyBtn.textContent = t("successCopiedBtn");
           window.setTimeout(() => {
             copyBtn.textContent = t("successCopyBtn");
@@ -2013,6 +2040,10 @@
           if (sel) {
             sel.removeAllRanges();
             sel.addRange(range);
+            if (copyStatus) {
+              copyStatus.textContent = t("manualCopy");
+              copyStatus.hidden = false;
+            }
           }
         }
       });
@@ -2020,12 +2051,13 @@
 
     if (resetBtn && successBox) {
       resetBtn.addEventListener("click", () => {
-        successBox.hidden = true;
-        form.hidden = false;
+        editDraft();
         const firstInput = document.getElementById("fullName");
         if (firstInput) firstInput.focus();
       });
     }
+    document.getElementById("contactFallback")?.setAttribute("hidden", "");
+    form.hidden = false;
   }
 
   function initPromoVideoChapters() {
