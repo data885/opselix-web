@@ -22,8 +22,8 @@
 <meta property="og:url" content="https://opselix.com/solutions/ru/">
 <meta property="og:image" content="https://opselix.com/assets/opselix-og.png">
 <link rel="icon" href="/assets/opselix-icon-64.png">
-<link rel="stylesheet" href="../sectors.css">
-<script defer src="../sectors.js"></script>
+<link rel="stylesheet" href="../sectors.css?v=try1">
+<script defer src="../sectors.js?v=try1"></script>
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/assets/opselix-icon-64.png" width="35" height="35" alt="">Opselix</a>
@@ -35,22 +35,26 @@
         <div class="tag"><span>Пример данных</span><bdi>01 / 04</bdi></div>
         <h2>Кому сегодня нужно позвонить?</h2>
         <dl><div><dt>Предложения</dt><dd>14<small></small></dd></div><div><dt>Звонки сегодня</dt><dd>3<small></small></dd></div><div><dt>Ждут образцы</dt><dd>2<small></small></dd></div></dl>
-        <aside><strong>Отдел продаж</strong><p>Отсортируйте предложения по дате следующего контакта. Проверьте, кто отвечает за каждый из трёх звонков и что нужно сделать после разговора.</p></aside>
+        <aside><strong>Отдел продаж</strong><p aria-live="polite" aria-atomic="true">Отсортируйте предложения по дате следующего контакта. Проверьте, кто отвечает за каждый из трёх звонков и что нужно сделать после разговора.</p>
+          <button type="button" hidden class="try" data-result="На сегодня осталось 2 звонка. Предложение останется открытым до получения ответа." data-reset="Сбросить пример">Завершить один звонок</button></aside>
         </article><article id="stock" tabindex="-1">
         <div class="tag"><span>Пример данных</span><bdi>02 / 04</bdi></div>
         <h2>Хватит ли товара для заказа?</h2>
         <dl><div><dt>Заказано</dt><dd>120<small></small></dd></div><div><dt>В наличии</dt><dd>100<small></small></dd></div><div><dt>Не хватает</dt><dd>20<small></small></dd></div></dl>
-        <aside><strong>Склад</strong><p>Не хватает 20 единиц. Прежде чем подтвердить дату поставки, проверьте остатки на других складах и открытые заказы поставщикам.</p></aside>
+        <aside><strong>Склад</strong><p aria-live="polite" aria-atomic="true">Не хватает 20 единиц. Прежде чем подтвердить дату поставки, проверьте остатки на других складах и открытые заказы поставщикам.</p>
+          <button type="button" hidden class="try" data-result="Теперь на складе 120 единиц. Заказ можно выполнить полностью." data-reset="Сбросить пример">Добавить на склад 20 единиц</button></aside>
         </article><article id="waste" tabindex="-1">
         <div class="tag"><span>Пример данных</span><bdi>03 / 04</bdi></div>
         <h2>Какая партия ждёт вывоза?</h2>
         <dl><div><dt>Учтено</dt><dd>1200<small> кг</small></dd></div><div><dt>Вывезено</dt><dd>850<small> кг</small></dd></div><div><dt>На складе</dt><dd>350<small> кг</small></dd></div></dl>
-        <aside><strong>Отдел экологии</strong><p>На временном складе осталось 350 кг отходов одного кода. Сравните вес при отгрузке с весом, который подтвердило принимающее предприятие.</p></aside>
+        <aside><strong>Отдел экологии</strong><p aria-live="polite" aria-atomic="true">На временном складе осталось 350 кг отходов одного кода. Сравните вес при отгрузке с весом, который подтвердило принимающее предприятие.</p>
+          <button type="button" hidden class="try" data-result="Всего вывезено 1 000 кг. На складе осталось 200 кг." data-reset="Сбросить пример">Отгрузить 150 кг</button></aside>
         </article><article id="group" tabindex="-1">
         <div class="tag"><span>Пример данных</span><bdi>04 / 04</bdi></div>
         <h2>У какой компании больше просроченных счетов?</h2>
         <dl><div><dt>Всего счетов</dt><dd>12<small></small></dd></div><div><dt>Компания А</dt><dd>3<small></small></dd></div><div><dt>Компания Б</dt><dd>9<small></small></dd></div></dl>
-        <aside><strong>Финансовый отдел</strong><p>Девять из двенадцати просроченных счетов относятся к компании Б. Откройте её счета и начните с самого раннего срока оплаты.</p></aside>
+        <aside><strong>Финансовый отдел</strong><p aria-live="polite" aria-atomic="true">Девять из двенадцати просроченных счетов относятся к компании Б. Откройте её счета и начните с самого раннего срока оплаты.</p>
+          <button type="button" hidden class="try" data-result="У компании Б осталось 8 просроченных счетов, а по группе — 11." data-reset="Сбросить пример">Отметить один счёт компании Б как оплаченный</button></aside>
         </article></div>
 <div class="actions"><a class="primary" href="https://demo.opselix.com/">Открыть демо ↗</a><a class="store" href="https://apps.apple.com/app/apple-store/id6848342162?pt=129984298&amp;ct=ops_ru&amp;mt=8">Открыть в App Store ↗</a><a class="meeting" href="https://crmalmita.com/#/talep">Запросить встречу ↗</a></div>
 <p class="notice">Демо открывается на турецком. Выберите «Örnek verilerle demoyu aç», затем RU в меню пользователя. Часть экранов, форма заявки и страница в App Store остаются на турецком.</p>

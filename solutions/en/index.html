@@ -22,8 +22,8 @@
 <meta property="og:url" content="https://opselix.com/solutions/en/">
 <meta property="og:image" content="https://opselix.com/assets/opselix-og.png">
 <link rel="icon" href="/assets/opselix-icon-64.png">
-<link rel="stylesheet" href="../sectors.css?v=clips1">
-<script defer src="../sectors.js?v=clips1"></script>
+<link rel="stylesheet" href="../sectors.css?v=try1">
+<script defer src="../sectors.js?v=try1"></script>
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/assets/opselix-icon-64.png" width="35" height="35" alt="">Opselix</a>
@@ -36,22 +36,26 @@
         <div class="tag"><span>Sample data</span><bdi>01 / 04</bdi></div>
         <h2>Which quotes need a call today?</h2>
         <dl><div><dt>Open quotes</dt><dd>14<small></small></dd></div><div><dt>Calls due</dt><dd>3<small></small></dd></div><div><dt>Samples pending</dt><dd>2<small></small></dd></div></dl>
-        <aside><strong>Sales team</strong><p>Sort quotes by follow-up date. Check who owns each of today’s three calls and agree on the next step.</p></aside>
+        <aside><strong>Sales team</strong><p aria-live="polite" aria-atomic="true">Sort quotes by follow-up date. Check who owns each of today’s three calls and agree on the next step.</p>
+          <button type="button" hidden class="try" data-result="Two calls are still due today. The quote stays open while you wait for a reply." data-reset="Reset example">Complete one call</button></aside>
         </article><article id="stock" tabindex="-1">
         <div class="tag"><span>Sample data</span><bdi>02 / 04</bdi></div>
         <h2>Can we fill this order?</h2>
         <dl><div><dt>Ordered</dt><dd>120<small></small></dd></div><div><dt>In stock</dt><dd>100<small></small></dd></div><div><dt>Shortfall</dt><dd>20<small></small></dd></div></dl>
-        <aside><strong>Warehouse team</strong><p>The order is short by 20 units. Check other warehouses and open purchase orders before promising a delivery date.</p></aside>
+        <aside><strong>Warehouse team</strong><p aria-live="polite" aria-atomic="true">The order is short by 20 units. Check other warehouses and open purchase orders before promising a delivery date.</p>
+          <button type="button" hidden class="try" data-result="You now have 120 units in stock. You can fill the entire order." data-reset="Reset example">Add 20 units to stock</button></aside>
         </article><article id="waste" tabindex="-1">
         <div class="tag"><span>Sample data</span><bdi>03 / 04</bdi></div>
         <h2>Which batch is still in storage?</h2>
         <dl><div><dt>Recorded</dt><dd>1200<small> kg</small></dd></div><div><dt>Shipped</dt><dd>850<small> kg</small></dd></div><div><dt>In storage</dt><dd>350<small> kg</small></dd></div></dl>
-        <aside><strong>Environmental team</strong><p>Review the 350 kg left in temporary storage for one waste code. Compare the dispatch record with the weight the facility received.</p></aside>
+        <aside><strong>Environmental team</strong><p aria-live="polite" aria-atomic="true">Review the 350 kg left in temporary storage for one waste code. Compare the dispatch record with the weight the facility received.</p>
+          <button type="button" hidden class="try" data-result="You’ve shipped 1,000 kg in total. There are 200 kg left in storage." data-reset="Reset example">Ship 150 kg</button></aside>
         </article><article id="group" tabindex="-1">
         <div class="tag"><span>Sample data</span><bdi>04 / 04</bdi></div>
         <h2>Which company needs a collections call?</h2>
         <dl><div><dt>Overdue invoices</dt><dd>12<small></small></dd></div><div><dt>Company A</dt><dd>3<small></small></dd></div><div><dt>Company B</dt><dd>9<small></small></dd></div></dl>
-        <aside><strong>Finance team</strong><p>Nine of the group’s 12 overdue invoices belong to company B. Open its accounts and start with the oldest outstanding invoice.</p></aside>
+        <aside><strong>Finance team</strong><p aria-live="polite" aria-atomic="true">Nine of the group’s 12 overdue invoices belong to company B. Open its accounts and start with the oldest outstanding invoice.</p>
+          <button type="button" hidden class="try" data-result="Company B has 8 overdue invoices left. The group has 11 in total." data-reset="Reset example">Mark one B invoice as paid</button></aside>
         </article></div>
 <div class="actions"><a class="primary" href="https://demo.opselix.com/">Open web demo ↗</a><a class="store" href="https://apps.apple.com/app/apple-store/id6848342162?pt=129984298&amp;ct=ops_en&amp;mt=8">View on the App Store ↗</a><a class="meeting" href="https://crmalmita.com/#/talep">Request a meeting ↗</a></div>
 <p class="notice">The demo opens in Turkish. Select “Örnek verilerle demoyu aç”, then EN in the user menu. Some screens and the meeting form remain in Turkish. The iPhone listing is in Turkish.</p>

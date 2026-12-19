@@ -22,8 +22,8 @@
 <meta property="og:url" content="https://opselix.com/solutions/de/">
 <meta property="og:image" content="https://opselix.com/assets/opselix-og.png">
 <link rel="icon" href="/assets/opselix-icon-64.png">
-<link rel="stylesheet" href="../sectors.css">
-<script defer src="../sectors.js"></script>
+<link rel="stylesheet" href="../sectors.css?v=try1">
+<script defer src="../sectors.js?v=try1"></script>
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/assets/opselix-icon-64.png" width="35" height="35" alt="">Opselix</a>
@@ -35,22 +35,26 @@
         <div class="tag"><span>Beispieldaten</span><bdi>01 / 04</bdi></div>
         <h2>Bei welchen Angeboten müssen wir nachfassen?</h2>
         <dl><div><dt>Offene Angebote</dt><dd>14<small></small></dd></div><div><dt>Anrufe heute</dt><dd>3<small></small></dd></div><div><dt>Muster ausstehend</dt><dd>2<small></small></dd></div></dl>
-        <aside><strong>Vertrieb</strong><p>Sortieren Sie die Angebote nach dem nächsten Kontakttermin. Prüfen Sie, wer die drei heutigen Anrufe übernimmt und was danach ansteht.</p></aside>
+        <aside><strong>Vertrieb</strong><p aria-live="polite" aria-atomic="true">Sortieren Sie die Angebote nach dem nächsten Kontakttermin. Prüfen Sie, wer die drei heutigen Anrufe übernimmt und was danach ansteht.</p>
+          <button type="button" hidden class="try" data-result="Für heute bleiben zwei Anrufe. Das Angebot bleibt bis zur Rückmeldung offen." data-reset="Beispiel zurücksetzen">Einen Anruf abschließen</button></aside>
         </article><article id="stock" tabindex="-1">
         <div class="tag"><span>Beispieldaten</span><bdi>02 / 04</bdi></div>
         <h2>Können wir den Auftrag erfüllen?</h2>
         <dl><div><dt>Bestellt</dt><dd>120<small></small></dd></div><div><dt>Auf Lager</dt><dd>100<small></small></dd></div><div><dt>Fehlmenge</dt><dd>20<small></small></dd></div></dl>
-        <aside><strong>Lagerteam</strong><p>Es fehlen 20 Stück. Prüfen Sie die Bestände anderer Lager und offene Bestellungen, bevor Sie einen Liefertermin zusagen.</p></aside>
+        <aside><strong>Lagerteam</strong><p aria-live="polite" aria-atomic="true">Es fehlen 20 Stück. Prüfen Sie die Bestände anderer Lager und offene Bestellungen, bevor Sie einen Liefertermin zusagen.</p>
+          <button type="button" hidden class="try" data-result="Jetzt sind 120 Stück auf Lager. Der Auftrag kann vollständig geliefert werden." data-reset="Beispiel zurücksetzen">20 Stück einlagern</button></aside>
         </article><article id="waste" tabindex="-1">
         <div class="tag"><span>Beispieldaten</span><bdi>03 / 04</bdi></div>
         <h2>Welche Charge wartet auf den Abtransport?</h2>
         <dl><div><dt>Erfasst</dt><dd>1200<small> kg</small></dd></div><div><dt>Abtransportiert</dt><dd>850<small> kg</small></dd></div><div><dt>Im Lager</dt><dd>350<small> kg</small></dd></div></dl>
-        <aside><strong>Umweltteam</strong><p>Für einen Abfallschlüssel liegen noch 350 kg im Zwischenlager. Vergleichen Sie das Versandgewicht mit der von der Anlage bestätigten Menge.</p></aside>
+        <aside><strong>Umweltteam</strong><p aria-live="polite" aria-atomic="true">Für einen Abfallschlüssel liegen noch 350 kg im Zwischenlager. Vergleichen Sie das Versandgewicht mit der von der Anlage bestätigten Menge.</p>
+          <button type="button" hidden class="try" data-result="Insgesamt wurden 1.000 kg abtransportiert. Im Lager bleiben 200 kg." data-reset="Beispiel zurücksetzen">150 kg versenden</button></aside>
         </article><article id="group" tabindex="-1">
         <div class="tag"><span>Beispieldaten</span><bdi>04 / 04</bdi></div>
         <h2>Wo sind die meisten Rechnungen überfällig?</h2>
         <dl><div><dt>Überfällig</dt><dd>12<small></small></dd></div><div><dt>Firma A</dt><dd>3<small></small></dd></div><div><dt>Firma B</dt><dd>9<small></small></dd></div></dl>
-        <aside><strong>Finanzteam</strong><p>Neun der zwölf überfälligen Rechnungen entfallen auf Firma B. Öffnen Sie die Liste dieser Firma und beginnen Sie mit der ältesten Rechnung.</p></aside>
+        <aside><strong>Finanzteam</strong><p aria-live="polite" aria-atomic="true">Neun der zwölf überfälligen Rechnungen entfallen auf Firma B. Öffnen Sie die Liste dieser Firma und beginnen Sie mit der ältesten Rechnung.</p>
+          <button type="button" hidden class="try" data-result="Bei Firma B sind noch 8 Rechnungen überfällig, in der Gruppe insgesamt 11." data-reset="Beispiel zurücksetzen">Eine Rechnung von B als bezahlt markieren</button></aside>
         </article></div>
 <div class="actions"><a class="primary" href="https://demo.opselix.com/">Webdemo öffnen ↗</a><a class="meeting" href="https://crmalmita.com/#/talep">Gespräch anfragen ↗</a></div>
 <p class="notice">Die Demo startet auf Türkisch. Wählen Sie „Örnek verilerle demoyu aç“ und anschließend EN im Benutzermenü. Einzelne Ansichten und das Kontaktformular bleiben auf Türkisch. In der EU ist die Webdemo verfügbar.</p>

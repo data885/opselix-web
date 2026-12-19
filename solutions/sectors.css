@@ -92,3 +92,11 @@ button{font:inherit;cursor:pointer;background:none;color:inherit;border:1px soli
  .short .actions{justify-content:center}
 }
 .short .demo-lang{margin-top:10px;font-size:.9rem;color:#bdd7d0}
+
+.try{margin-top:14px;min-height:46px;max-width:100%;border-radius:14px;padding:10px 17px;background:#086150;color:white;font-size:.98rem;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.try:hover{background:#043e35}
+.try:focus-visible{outline-color:#055248}
+.tried .try{background:transparent;border-color:#24705d;color:#104b3f}
+.tried .try:hover{background:#d1f6e7}
+.changed{border-radius:8px;background:#d9f9ee;box-shadow:0 0 0 5px #d9f9ee}
+.changed dd{color:#024f3f}

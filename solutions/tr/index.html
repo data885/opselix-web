@@ -22,8 +22,8 @@
 <meta property="og:url" content="https://opselix.com/solutions/tr/">
 <meta property="og:image" content="https://opselix.com/assets/opselix-og.png">
 <link rel="icon" href="/assets/opselix-icon-64.png">
-<link rel="stylesheet" href="../sectors.css">
-<script defer src="../sectors.js"></script>
+<link rel="stylesheet" href="../sectors.css?v=try1">
+<script defer src="../sectors.js?v=try1"></script>
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/assets/opselix-icon-64.png" width="35" height="35" alt="">Opselix</a>
@@ -35,22 +35,26 @@
         <div class="tag"><span>Örnek veriler</span><bdi>01 / 04</bdi></div>
         <h2>Hangi teklife dönmeliyiz?</h2>
         <dl><div><dt>Açık teklif</dt><dd>14<small></small></dd></div><div><dt>Bugün aranacak</dt><dd>3<small></small></dd></div><div><dt>Numune bekliyor</dt><dd>2<small></small></dd></div></dl>
-        <aside><strong>Satış ekibi</strong><p>Teklif listesini takip tarihine göre sıralayın. Bugünkü üç görüşmenin sorumlularını ve sonraki adımlarını kontrol edin.</p></aside>
+        <aside><strong>Satış ekibi</strong><p aria-live="polite" aria-atomic="true">Teklif listesini takip tarihine göre sıralayın. Bugünkü üç görüşmenin sorumlularını ve sonraki adımlarını kontrol edin.</p>
+          <button type="button" hidden class="try" data-result="Bugün aranacak 2 müşteri kaldı. Teklif, yanıt gelene kadar açık kalır." data-reset="Örneği sıfırla">Görüşmeyi tamamla</button></aside>
         </article><article id="stock" tabindex="-1">
         <div class="tag"><span>Örnek veriler</span><bdi>02 / 04</bdi></div>
         <h2>Bu siparişi karşılayabilir miyiz?</h2>
         <dl><div><dt>Sipariş</dt><dd>120<small></small></dd></div><div><dt>Depoda</dt><dd>100<small></small></dd></div><div><dt>Eksik</dt><dd>20<small></small></dd></div></dl>
-        <aside><strong>Depo ekibi</strong><p>Sipariş için 20 adet eksik. Sevkiyat tarihi vermeden önce diğer depoları ve açık satın alma siparişlerini kontrol edin.</p></aside>
+        <aside><strong>Depo ekibi</strong><p aria-live="polite" aria-atomic="true">Sipariş için 20 adet eksik. Sevkiyat tarihi vermeden önce diğer depoları ve açık satın alma siparişlerini kontrol edin.</p>
+          <button type="button" hidden class="try" data-result="Depoda artık 120 adet var. Siparişin tamamı karşılanabilir." data-reset="Örneği sıfırla">Stoka 20 adet ekle</button></aside>
         </article><article id="waste" tabindex="-1">
         <div class="tag"><span>Örnek veriler</span><bdi>03 / 04</bdi></div>
         <h2>Hangi parti sevk bekliyor?</h2>
         <dl><div><dt>Kaydedilen</dt><dd>1200<small> kg</small></dd></div><div><dt>Sevk edilen</dt><dd>850<small> kg</small></dd></div><div><dt>Depoda</dt><dd>350<small> kg</small></dd></div></dl>
-        <aside><strong>Çevre ekibi</strong><p>Tek bir atık kodu için geçici depoda kalan 350 kilogramı inceleyin. Sevk kaydıyla tesisin teslim aldığı miktarı karşılaştırın.</p></aside>
+        <aside><strong>Çevre ekibi</strong><p aria-live="polite" aria-atomic="true">Tek bir atık kodu için geçici depoda kalan 350 kilogramı inceleyin. Sevk kaydıyla tesisin teslim aldığı miktarı karşılaştırın.</p>
+          <button type="button" hidden class="try" data-result="Toplam 1.000 kg sevk edildi. Depoda 200 kg kaldı." data-reset="Örneği sıfırla">150 kg sevk et</button></aside>
         </article><article id="group" tabindex="-1">
         <div class="tag"><span>Örnek veriler</span><bdi>04 / 04</bdi></div>
         <h2>Hangi şirkette tahsilat gecikti?</h2>
         <dl><div><dt>Grup toplamı</dt><dd>12<small></small></dd></div><div><dt>A şirketi</dt><dd>3<small></small></dd></div><div><dt>B şirketi</dt><dd>9<small></small></dd></div></dl>
-        <aside><strong>Finans ekibi</strong><p>Geciken 12 faturanın dokuzu B şirketinde. Önce B şirketine geçin ve vadesi en eski faturaların sorumlularını belirleyin.</p></aside>
+        <aside><strong>Finans ekibi</strong><p aria-live="polite" aria-atomic="true">Geciken 12 faturanın dokuzu B şirketinde. Önce B şirketine geçin ve vadesi en eski faturaların sorumlularını belirleyin.</p>
+          <button type="button" hidden class="try" data-result="B şirketinde 8, grup genelinde 11 gecikmiş fatura kaldı." data-reset="Örneği sıfırla">B’de 1 faturayı ödendi olarak işaretle</button></aside>
         </article></div>
 <div class="actions"><a class="primary" href="https://demo.opselix.com/">Web demosunu aç ↗</a><a class="store" href="https://apps.apple.com/app/apple-store/id6848342162?pt=129984298&amp;ct=ops_tr&amp;mt=8">App Store’da görüntüle ↗</a><a class="meeting" href="https://crmalmita.com/#/talep">Görüşme iste ↗</a></div>
 <p class="notice">Girişte “Örnek verilerle demoyu aç” seçeneğine dokunun. iPhone uygulamasının mağaza dili Türkçedir.</p>

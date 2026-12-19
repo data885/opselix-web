@@ -3,6 +3,36 @@ const cards = Array.from(document.querySelectorAll('.cards article'));
 const links = Array.from(document.querySelectorAll('.switch a'));
 const choices = document.querySelector('header details');
 const short = document.querySelector('.short');
+// Simulations only change this page. Keep the original copy and the unit labels for reset.
+const examples = {
+  export: ([quotes, calls, samples]) => [quotes, calls - 1, samples],
+  stock: ([order, stock]) => [order, stock + 20, Math.max(0, order - stock - 20)],
+  waste: ([total, shipped]) => [total, shipped + 150, total - shipped - 150],
+  group: ([total, a, b]) => [total - 1, a, b - 1]
+};
+for (const card of cards) {
+  const control = card.querySelector('.try');
+  const description = card.querySelector('aside p');
+  const figures = Array.from(card.querySelectorAll('dd'));
+  if (!control || !description || figures.length !== 3 || !examples[card.id]) continue;
+  const original = figures.map(item => item.firstChild.textContent);
+  const values = original.map(Number);
+  const result = examples[card.id](values);
+  if (![...values, ...result].every(n => Number.isInteger(n) && n >= 0)) continue;
+  const intro = description.textContent;
+  const action = control.textContent;
+  control.hidden = false;
+  control.addEventListener('click', () => {
+    const done = card.classList.toggle('tried');
+    figures.forEach((item, index) => {
+      item.firstChild.textContent = done ? String(result[index]) : original[index];
+      item.parentElement.classList.toggle('changed', done && result[index] !== values[index]);
+    });
+    description.textContent = done ? control.dataset.result : intro;
+    control.textContent = done ? control.dataset.reset : action;
+  });
+}
+
 function current() {
   const target = location.hash === '#video' && short ? '#' + short.dataset.example : location.hash;
   return cards.find(card => '#' + card.id === target) || cards[0];
@@ -15,7 +45,12 @@ function showSector() {
     if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   });
-  document.querySelectorAll('nav [hreflang]').forEach(link => { link.hash = active.id; });
+  document.querySelectorAll('nav [hreflang]').forEach(link => {
+    const language = link.getAttribute('hreflang');
+    const sameVideo = (active.id === 'stock' && ['ar', 'en'].includes(language)) ||
+      (active.id === 'export' && language === 'az');
+    link.hash = short && location.hash === '#video' && sameVideo ? 'video' : active.id;
+  });
 }
 showSector();
 window.addEventListener('hashchange', showSector);
@@ -53,7 +88,8 @@ const notice = document.querySelector('[role=status]');
 button.hidden = false;
 if (!navigator.share) button.textContent = button.dataset.copy;
 button.addEventListener('click', async () => {
-  const url = document.querySelector('link[rel=canonical]').href + '#' + current().id;
+  const anchor = short && location.hash === '#video' ? 'video' : current().id;
+  const url = document.querySelector('link[rel=canonical]').href + '#' + anchor;
   notice.textContent = '';
   if (navigator.share) {
     try {
