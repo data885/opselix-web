@@ -225,7 +225,7 @@
       demoDesc:
         "Canlı demo gerçek verilerden tamamen yalıtılmıştır; CRM müşterisi, ihracat teklifi veya şantiye hakedişi açıp arayüzü anında test edebilirsiniz. Kendi firmanız için 10 günlük kredi kartsız deneme alanı açmak isterseniz aşağıdaki formdan hemen başlayabilirsiniz.",
       demoBtn: "Canlı Demoyu Hemen Aç",
-      demoHint: "Giriş ekranında \"Demo modunda incele\" düğmesine dokunun.",
+      demoHint: "“Örnek verilerle demoyu aç” düğmesine dokunun.",
       faqKicker: "Sıkça Sorulan Sorular",
       faqTitle: "Mimari, Güvenlik ve Geçiş Hakkında Merak Edilenler",
       faq1Q: "Canlı demoda test kaydı açtığımda gerçek şirket verileri etkilenir mi?",
@@ -283,6 +283,7 @@
       footerTagline: "24 modüllü yapay zekâlı holding ve kurumsal ERP kokpiti · EnsomaTech, Powered by Almita.",
       footerPlatform: "Platform",
       footerAccess: "Erişim & Yasal",
+      footerApp: "Opselix’e giriş",
       footerLiveDemo: "Canlı İzole Demo",
       footerIos: "App Store (iOS)",
       footerPrivacy: "Gizlilik Politikası",
@@ -521,7 +522,7 @@
       demoDesc:
         "The live demo runs on an isolated sample database so you can create leads, export quotes, or site progress records safely. Ready for your own company? Request an isolated 10-day no-card trial below.",
       demoBtn: "Launch Live Demo Now",
-      demoHint: "Tap \"Explore in Demo Mode\" on the login screen.",
+      demoHint: "Select “Örnek verilerle demoyu aç” to start with sample data.",
       faqKicker: "Frequently Asked Questions",
       faqTitle: "Architecture, Security & Onboarding Details",
       faq1Q: "Does creating test records in the live demo affect real company data?",
@@ -579,6 +580,7 @@
       footerTagline: "24-module AI-native holding and enterprise ERP cockpit · EnsomaTech, Powered by Almita.",
       footerPlatform: "Platform",
       footerAccess: "Access & Legal",
+      footerApp: "Sign in to Opselix",
       footerLiveDemo: "Live Isolated Demo",
       footerIos: "App Store (iOS)",
       footerPrivacy: "Privacy Policy",
