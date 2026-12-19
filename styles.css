@@ -2728,3 +2728,7 @@ body.prices-hidden .pricing-amount { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
   .hero .hero-header { margin-bottom: 22px; }
   .hero-header .store-hint { font-size: .82rem; text-wrap:balance; }
 }
+
+.world{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 15px;margin:12px auto 0}
+.world a{display:inline-flex;align-items:center;min-height:44px;color:#c8e4de;font-weight:550;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+.world a:hover{color:white}
