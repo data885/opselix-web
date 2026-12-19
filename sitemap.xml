@@ -12,4 +12,7 @@
     <loc>https://opselix.com/destek.html</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://opselix.com/satis-takibi/</loc>
+  </url>
 </urlset>
