@@ -496,7 +496,7 @@
       demoTitle: "Explore Opselix with sample data",
       demoDesc: "Explore a customer record or quote in the web demo. Request a guided pilot to try your own workflow.",
       demoBtn: "Launch Live Demo Now",
-      demoHint: "Select “Örnek verilerle demoyu aç” to start with sample data.",
+      demoHint: "Select “Open the demo with sample data” to begin.",
       faqKicker: "Frequently Asked Questions",
       faqTitle: "Architecture, Security & Onboarding Details",
       faq1Q: "Does creating test records in the live demo affect real company data?",
