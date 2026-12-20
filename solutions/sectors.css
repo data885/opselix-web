@@ -48,6 +48,8 @@ aside p{margin-top:4px}
 .actions .primary{background:#6df1c8;border-radius:32px;padding:13px 26px;text-decoration:none;color:#072d24}
 .notice{font-size:.92rem;max-width:78ch;margin:-6px auto 0;color:#bdd7d0}
 footer{padding:20px 0;gap:15px;flex-wrap:wrap;font-size:.9rem;color:#d5eee8;border-top:1px solid #ffffff24}
+footer .related{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+footer .related a{min-height:44px;display:inline-flex;align-items:center}
 button{font:inherit;cursor:pointer;background:none;color:inherit;border:1px solid #ffffff50;border-radius:28px;padding:12px 20px}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] .over,[dir=rtl] .brand{letter-spacing:normal;line-height:1.4}
 [dir=rtl] i{transform:scaleX(-1)}
