@@ -6,7 +6,7 @@
   const I18N = {
     tr: {
       metaTitle: "Opselix | iPhone ve Web için CRM, Satış Takibi ve ERP",
-      metaDesc: "Opselix ile teklifleri, müşteri görüşmelerini ve stokları tek yerden takip edin. iPhone uygulamasını indirin veya örnek verilerle web demosunu deneyin.",
+      metaDesc: "iPhone CRM ve satış takibi uygulaması: teklif takibi, müşteri görüşmeleri ve stok. App Store’dan indirin veya web demosunu deneyin.",
       skipLink: "İçeriğe atla",
       brandSub: "Holding & Kurumsal ERP",
       navCockpit: "Kokpit",
@@ -293,6 +293,8 @@
       footerIos: "App Store (iOS)",
       footerPrivacy: "Gizlilik Politikası",
       footerSupport: "Destek Merkezi",
+      footerGuide: "Satış takibi",
+      footerErp: "İşletmeler için ERP örnekleri",
       videoDialogTitle: "Opselix Kısa Kurumsal Sunumu (30 sn)",
       closeLabel: "Kapat",
       errIconLabel: "Hata",
@@ -308,7 +310,7 @@
     },
     en: {
       metaTitle: "Opselix | Sales CRM and ERP for iPhone and Web",
-      metaDesc: "Track quotes, follow-ups and inventory with Opselix. Get the iPhone app or try the web demo with sample data.",
+      metaDesc: "iPhone CRM and sales tracking app: follow quotes, customer calls and inventory. Get the App Store app or try the web demo.",
       skipLink: "Skip to content",
       brandSub: "Holding & Enterprise ERP",
       navCockpit: "Cockpit",
@@ -595,6 +597,8 @@
       footerIos: "App Store (iOS)",
       footerPrivacy: "Privacy Policy",
       footerSupport: "Support Center",
+      footerGuide: "Sales follow-up (Turkish)",
+      footerErp: "ERP examples for businesses",
       videoDialogTitle: "Opselix Short Presentation (30s)",
       closeLabel: "Close",
       errIconLabel: "Error",
