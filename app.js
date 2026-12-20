@@ -496,7 +496,7 @@
       demoTitle: "Explore Opselix with sample data",
       demoDesc: "Explore a customer record or quote in the web demo. Request a guided pilot to try your own workflow.",
       demoBtn: "Launch Live Demo Now",
-      demoHint: "Select “Örnek verilerle demoyu aç” to start with sample data.",
+      demoHint: "Select “Open the demo with sample data” to begin.",
       faqKicker: "Frequently Asked Questions",
       faqTitle: "Architecture, Security & Onboarding Details",
       faq1Q: "Does creating test records in the live demo affect real company data?",
@@ -518,7 +518,7 @@
       contactTitle: "Request a guided pilot for your team",
       contactDesc: "Choose a plan and review the draft. Send the email from your email app to complete the request.",
       infoEmailLabel: "Corporate Contact",
-      contactMeeting: "Request a meeting (Turkish) ↗",
+      contactMeeting: "Request a meeting ↗",
       pilotSubject: "Opselix · 10-Day Guided Pilot request",
       manualCopy: "Summary selected. Copy it and email it to info@opselix.com.",
       infoDemoLabel: "Instant Isolated Demo",
@@ -1022,6 +1022,11 @@
 
   function applyTranslations() {
     document.documentElement.lang = currentLang;
+    document.querySelectorAll('a[href^="https://demo.opselix.com/"], a[data-i18n="contactMeeting"]').forEach((link) => {
+      const url = new URL(link.href);
+      url.searchParams.set("lang", currentLang);
+      link.href = url.href;
+    });
     const toggleLabel = document.getElementById("langLabel");
     if (toggleLabel) toggleLabel.textContent = currentLang === "tr" ? "EN" : "TR";
 
