@@ -26,10 +26,10 @@
       heroLead: "Bekleyen teklifleri, sorumluları ve sıradaki adımı iPhone’da görün. Satış, stok ve üretimi aynı yerden yönetin.",
       heroPrimaryCta: "Web demosunu aç",
       heroVideoCta: "30 saniyelik tanıtımı izle",
-      heroCalcCta: "Paketler & Fiyatlar",
+      heroCalcCta: "Paketler ve pilot",
       tp1: "24 Modül · Tek DB",
       tp2: "Çok Şirket İzolasyonu",
-      tp3: "7/24 Planlı YZ & Bounce Freni",
+      tp3: "Planlı YZ & Bounce Freni",
       tp4: "App Store · iOS & Face ID",
       storeCta: "App Store’dan indir",
       storeHint: "iPhone · iOS 16 ve üzeri · Demo için kayıt gerekmez",
@@ -50,7 +50,7 @@
       scopeIhracat: "İhracat A.Ş.",
       deckTabsAria: "Opselix modül görünümleri",
       dt0Title: "Kurucu Kokpiti",
-      dt0Sub: "Özet, risk & 3D Villa",
+      dt0Sub: "Özet ve takipler",
       dt1Title: "CRM & 24 Modül",
       dt1Sub: "Birleşik navigasyon",
       dt2Title: "Görselli Belge OCR",
@@ -61,12 +61,12 @@
       dt4Sub: "Nakit, yaşlandırma & UDQ",
       deckFeedLabel: "Bağlı Modül Hareketleri",
       deckLaunchBtn: "Gerçek Demo Arayüzünü Aç →",
-      deckNote: "Örnek demo görünümüdür; canlı demoda kendi kayıtlarınızı açabilirsiniz.",
+      deckNote: "Örnek veriler gösteriliyor. Demoya gerçek müşteri bilgisi girmeyin.",
       deckImgAlt: "Opselix canlı kokpit ekran görüntüsü",
       vidKicker: "30 Saniyede Opselix",
       vidTitle: "Kısa Kurumsal Tanıtım Sunumu",
       vidDesc:
-        "24 entegre modülün, Jarvis yapay zekâsının, görselli belge okumanın ve 7/24 güvenli iletişim zincirinin gerçek uygulama arayüzüyle 30 saniyelik özeti.",
+        "24 entegre modülün, Jarvis yapay zekâsının, görselli belge okumanın ve güvenli iletişim zincirinin gerçek uygulama arayüzüyle 30 saniyelik özeti.",
       vidChaptersAria: "Video bölümleri",
       ch0Title: "Tek Veri Omurgası",
       ch0Sub: "CRM'den konsolide bilançoya",
@@ -74,33 +74,30 @@
       ch1Sub: "Tek yetki ve rol izolasyonu",
       ch2Title: "Jarvis YZ & OCR",
       ch2Sub: "Belge tarama ve canlı PPTX",
-      ch3Title: "7/24 E-posta & Finans",
+      ch3Title: "E-posta & Finans",
       ch3Sub: "Bounce freni, MRP ve CBAM",
       cmpKicker: "Neden Tek Veri Omurgası?",
-      cmpTitle: "Birbirinden Kopuk 6+ Araç Yerine Tek Kurumsal Kokpit",
-      cmpDesc:
-        "Holdingler büyüdükçe Excel, ayrı CRM, ayrı depo barkodu ve farklı muhasebe araçları arasında veri kopar. Opselix tüm süreci tek veritabanında birleştirir.",
+      cmpTitle: "Satıştan teslimata kayıtlar nasıl bağlanır?",
+      cmpDesc: "Örnek bir siparişi düşünün. Satış ekibinin verdiği teslim tarihini depo ve finans ekipleri nasıl takip ediyor?",
       cmpBeforeBadge: "Önce · Parçalanmış Araçlar",
-      cmpBeforeTitle: "6+ Ayrı Yazılım & Dağınık Excel Tabloları",
-      cmpB1: "CRM'deki teklif üretim ve stok ekibine manuel e-postayla iletilir; çift veri girişi hata üretir.",
-      cmpB2: "Her şirket ayrı muhasebe ve dosya klasörü tuttuğu için konsolide bilanço günler sürer.",
-      cmpB3: "Doğrulanmamış toplu mailler marka alan adının spam skorunu ve itibarını riske atar.",
+      cmpBeforeTitle: "Ayrı dosyalarla çalışan bir ekip",
+      cmpB1: "Teklif e-postayla paylaşıldığında hangi sürümün geçerli olduğu karışabilir.",
+      cmpB2: "Ayrı tabloları birleştirmek ek kontrol gerektirebilir.",
+      cmpB3: "Teslim edilemeyen e-postaların takibi zorlaşabilir.",
       cmpB4: "Gümrük GTİP, AB CBAM karbonu, kalite DÖF ve saha servisi kopuk klasörlerde kalır.",
       cmpAfterBadge: "Sonra · Opselix Omurgası",
-      cmpAfterTitle: "24 Entegre Modül · Tek Gerçeklik Kaynağı",
-      cmpA1: "Onaylanan teklif; MRP reçetesini, WMS stok rezervini ve gümrük dosyasını otomatik açar.",
-      cmpA2: "Şirket izolasyonu korunurken kurucu ve CFO konsolide nakit ve bilançoyu anlık görür.",
+      cmpAfterTitle: "Birbiriyle bağlantılı kayıtlar",
+      cmpA1: "Satış teklifi, stok ve üretim kayıtlarını birlikte inceleyin.",
+      cmpA2: "Yetkili kullanıcılar şirket bazında ve konsolide finans kayıtlarını inceleyebilir.",
       cmpA3: "Sunucu zamanlayıcısı, onayladığınız postaları DNS denetimi ve bounce freniyle planlı gönderir.",
       cmpA4: "Jarvis YZ, akıllı OCR, canlı PDF/PPTX Sunum Stüdyosu ve cihaz içi Face ID yerleşik gelir.",
       aiKicker: "Sektörde Fark Yaratan Yetenekler",
-      aiTitle: "Sadece Kayıt Tutan Değil, İşinizi Okuyan ve Çalıştıran ERP",
-      aiDesc:
-        "Yapay zekâ ve otomasyon dışarıdan eklenmiş yama değil; rol ve şirket sınırlarını koruyarak Opselix çekirdeğinin içinde çalışır.",
-      b1Tag: "01 · JARVIS YZ & 3D KURUCU VİLLASI",
+      aiTitle: "Tekrarlanan işler için yazılı asistan ve belge okuma",
+      aiDesc: "Bir soru seçin veya örnek belge işleme adımlarını inceleyin.",
+      b1Tag: "01 · YAZILI ASİSTAN",
       b1Pill: "Rol İzolasyonlu",
-      b1Title: "Şirket Verilerinize Doğal Dilde Sorun, 3D Kurucu Villası'ndan Yönetin",
-      b1Desc:
-        "Jarvis sesli ve yazılı asistan, kullanıcının yalnızca yetkili olduğu şirket ve modüllerden canlı yanıt üretir. Aşağıdaki örnek sorulardan birine dokunup etkileşimi deneyin:",
+      b1Title: "Geciken tahsilatları nasıl bulursunuz?",
+      b1Desc: "Örnek bir soru seçin. Satış, stok ve finans kayıtlarının nasıl özetlenebileceğini görün.",
       b1PromptsAria: "Örnek Jarvis komutları",
       jp0: "\"İhracat kârlılık & kur özeti?\"",
       jp1: "\"Vadesi geçen alacaklar?\"",
@@ -108,13 +105,12 @@
       b2Tag: "02 · GÖRSELLİ OCR & SUNUM STÜDYOSU",
       b2Pill: "PDF & PPTX",
       b2Title: "Belgeyi Tara, Canlı PDF / PPTX Sunum Üret",
-      b2Desc:
-        "Fatura, irsaliye veya kartviziti okutun; çoklu kalemler kayda işlensin. Canlı ERP rakamlarıyla beslenen markalı PPTX/PDF sunumlar saniyeler içinde indirilir.",
+      b2Desc: "Fatura, irsaliye veya kartvizitten okunan alanları gözden geçirin. Toplantınız için ERP verileriyle sunum hazırlayın.",
       b2S1: "1. Tara",
       b2S2: "2. Kalemleri İşle",
       b2S3: "3. PDF / PPTX İndir",
       b2ImgAlt: "Opselix Belge Tara ve Görselli OCR ekranı",
-      b3Tag: "03 · 7/24 PLANLI YZ E-POSTA & WHATSAPP",
+      b3Tag: "03 · PLANLI YZ E-POSTA & WHATSAPP",
       b3Title: "YZ Taslağı Hazırlar, Siz Onaylarsınız, Sistem Planlı Gönderir",
       b3Desc:
         "Onayladığınız takip postaları çok markalı SMTP/IMAP kutularından planlanan saatte, gönderim hızı sınırıyla çıkar.",
@@ -145,17 +141,15 @@
       b5C4: "İzole Demo DB",
       b5ImgAlt: "Opselix konsolide finans, nakit ve yaşlandırma ekranı",
       flowKicker: "Modüller Arası Canlı Veri Omurgası",
-      flowTitle: "Bir modüldeki hareket, diğer tüm modülleri kendiliğinden besler.",
-      flowDesc:
-        "Teklif onaylandığında üretim planı, stok rezervi, gümrük evrakı ve finans yevmiyesi yeniden veri girilmeden zincirleme hazırlanır.",
+      flowTitle: "Bir tekliften teslimata kadar kayıtları izleyin",
+      flowDesc: "Örnek akışta satış, stok, üretim ve finans ekiplerinin aynı sipariş üzerinde nasıl çalıştığını görün.",
       flowPause: "Akışı Duraklat",
       flowPlay: "Akışı Oynat",
       flowUpstreamLabel: "Besleyen Kaynak",
       flowDownstreamLabel: "Otomatik Tetiklenen",
-      modulesKicker: "Tek Çatı · Sıfır Eklenti Karmaşası",
+      modulesKicker: "İşinize göre modül seçin",
       modulesTitle: "24 Entegre Modülün Tamamı",
-      modulesDesc:
-        "Ayrı CRM, ayrı depo barkodu, ayrı muhasebe ve ayrı saha uygulaması ödemek yerine aynı yetki ve şirket izolasyonu kurallarıyla çalışan 24 modül.",
+      modulesDesc: "Satış, stok ve üretim gibi alanları inceleyin. Pilot için ekibinizin öncelik verdiği alanları seçin.",
       moduleFilterAria: "Modül kategorileri",
       catAll: "Tümü (24)",
       catSales: "Satış & CRM",
@@ -164,16 +158,9 @@
       catSector: "Sektörel & Saha",
       catAi: "YZ & Otomasyon",
       moduleCountFmt: "{n} modül gösteriliyor",
-      simKicker: "Kurucu Müşteri Programı & 10 Gün Ücretsiz Deneme",
-      simTitle: "Şirket Ölçeğinize Göre Paket ve Bütçenizi Hesaplayın",
-      simDesc:
-        "Lansman dönemindeyiz: ilk 20 kurucu müşteriyle paketi ve fiyatı kapsamınıza göre birlikte belirliyoruz. İlk 10 gün kredi kartsız deneyin; deneme sonrası koşulları görüşmede netleştiriyoruz.",
-      billCycleAria: "Ödeme dönemi",
-      billAnnual: "Yıllık · 2 Ay Hediye (-%17)",
-      billMonthly: "Aylık Ödeme",
-      foundingBadge: "İlk 20 Kurucu Müşteri Programı",
-      foundingNote: "Lansman koşulları + ücretsiz kurulum; fiyat teklifte netleşir",
-      currencyAria: "Para birimi",
+      simKicker: "10 Günlük Rehberli Pilot",
+      simTitle: "Ekibiniz hangi işle başlamak istiyor?",
+      simDesc: "Şirket ve kullanıcı sayınızı belirtin. Denemek istediğiniz alanları seçin. Pilot için tek bir iş akışıyla başlayabilirsiniz.",
       simCompLabel: "Şirket / Marka Sayısı",
       simUserLabel: "Aktif Kullanıcı Sayısı",
       simCapsLabel: "Öncelikli Operasyon Alanları",
@@ -182,65 +169,60 @@
       capMrp: "Üretim MRP & Stok WMS",
       capCustoms: "Gümrük GTİP & Portal",
       capFinance: "Konsolide Finans & CBAM",
-      capAi: "Jarvis YZ & 7/24 E-posta",
+      capAi: "Yapay zekâ ve e-posta",
       capSector: "İnşaat 6306 / Gayrimenkul / İSG",
-      simResKicker: "Önerilen Paket & Tahmini Bütçe",
-      simSavingsLabel: "Ayrı araçlara göre yıllık tasarruf",
-      simModuleLabel: "Aktif Modül · 10 Gün Ücretsiz",
-      simApplyBtn: "10 Gün Ücretsiz Denemeyi Başlat →",
-      pkgPerMonth: "/ ay",
-      pkg1Tier: "1 Şirket · 5 Kullanıcı",
+      simResKicker: "Pilot için başlangıç önerisi",
+      simAreaLabel: "Seçili iş alanı",
+      simApplyBtn: "Seçimlerimi pilot talebine ekle →",
+      pkg1Tier: "Dış ticaret ekipleri",
       pkg1Title: "İhracat & Dış Ticaret",
       pkg1Summary: "Kâr-marjını navlun ve gümrük sonrası anlık görmek ve yurt dışı müşteriye portal sunmak isteyen ihracatçılar.",
       pkg1F1: "Pano, CRM, Satış & Net Landed Cost Kârlılık",
       pkg1F2: "Gümrük GTİP, Beyanname, Konşimento & Müşteri Portalı",
-      pkg1F3: "7/24 Planlı E-posta (Bounce Freni) & Stok WMS",
-      pkg1F4: "300 YZ/OCR işlemi + BYOK + iOS App (Face ID)",
-      pkg2Tier: "1 Şirket · 10 Kullanıcı · 3 Şantiye",
+      pkg1F3: "Planlı E-posta (Bounce Freni) & Stok WMS",
+      pkg1F4: "Belge okuma ve iPhone erişimi",
+      pkg2Tier: "Proje ekipleri",
       pkg2Title: "İnşaat & Proje",
       pkg2Summary: "6306 kentsel dönüşüm, kat karşılığı, taşeron hakediş ve barter takibini tek şantiye bütçesinde yöneten müteahhitler.",
       pkg2F1: "6306 Kentsel Dönüşüm, Kat Karşılığı & m² Maliyet Cetveli",
       pkg2F2: "Taşeron Sözleşmesi, Hakediş, Barter & Vergi/Harç",
       pkg2F3: "Gayrimenkul Satış Matrisi, Finans & Satınalma",
       pkg2F4: "Personel/Puantaj, İSG & Çevrimdışı Saha PWA + iOS",
-      pkgFeaturedBadge: "En Popüler",
-      pkg3Tier: "3 Şirket · 20 Kullanıcı dahil",
+      pkgFeaturedBadge: "Çoklu şirket",
+      pkg3Tier: "Şirket grupları",
       pkg3Title: "Holding & Tam ERP",
       pkg3Summary: "Birden fazla şirketi, markayı, fabrikayı ve dış ticareti konsolide finans ve Jarvis YZ ile yöneten gruplar.",
-      pkg3F1: "24 Modülün Tamamı + Şirketler Arası Kesin İzolasyon",
+      pkg3F1: "Şirket bazında modül ve rol seçimi",
       pkg3F2: "Konsolide Bilanço/Nakit, MRP Üretim, AB CBAM & KVKK",
-      pkg3F3: "Jarvis YZ + 1.500 OCR/YZ + Sunum Stüdyosu (PPTX)",
-      pkg3F4: "7/24 Planlı E-posta, WhatsApp Business & iOS Face ID",
-      pkg4Tier: "5+ Şirket · 50+ Kullanıcı",
+      pkg3F3: "Belge okuma ve sunum hazırlama",
+      pkg3F4: "Planlı e-posta ve iPhone erişimi",
+      pkg4Tier: "Özel kurulum",
       pkg4Title: "Kurumsal Özel Bulut",
-      pkg4Summary: "Kendi bulut ortamında tam veri hakimiyeti, özel entegrasyon ve BYOK şifreleme isteyen holdingler için.",
-      pkg4F1: "Holding paketindeki tüm 24 modül & sınırsız BYOK YZ",
-      pkg4F2: "Dedicated sunucu / izole veritabanı & anahtar yönetimi",
-      pkg4F3: "Mevcut ERP/Excel veri göçü & 3D Kurucu Villası",
-      pkg4F4: "Öncelikli SLA destek ve ekip içi canlı onboarding",
-      pkgCtaTrial: "10 Gün Ücretsiz Dene",
+      pkg4Summary: "Kendi ortamınızda kurulum ve veri aktarımını birlikte değerlendirin.",
+      pkg4F1: "Ekibinize göre modül seçimi",
+      pkg4F2: "Sunucu ve veri erişimi planlaması",
+      pkg4F3: "Mevcut verilerinizi taşıma planı",
+      pkg4F4: "Eğitim ve destek ihtiyacını belirleme",
+      pkgCtaPilot: "Pilot talep et",
       pkgCtaEnterprise: "Özel Kurulum Planla",
-      guar1: "✓ 10 Gün Kredi Kartsız Deneme",
-      guar2: "✓ Deneme Sonrası Koşullar Görüşmede Netleşir",
-      guar3: "✓ App Store (iOS · Face ID) Dahil",
-      guar4: "✓ Fatura ve Ödeme Koşulları Teklifte",
+      guar1: "10 Günlük Rehberli Pilot",
+      guar2: "İhtiyacınız olan modülleri seçin",
+      guar3: "Örnek verilerle çalışın",
+      guar4: "Ekibinizle süreci değerlendirin",
       demoKicker: "Şifre Beklemeden Keşfedin",
-      demoTitle: "Canlı Demoyu 1 Dokunuşla Açın veya 10 Gün Ücretsiz Başlatın",
-      demoDesc:
-        "Canlı demo gerçek verilerden tamamen yalıtılmıştır; CRM müşterisi, ihracat teklifi veya şantiye hakedişi açıp arayüzü anında test edebilirsiniz. Kendi firmanız için 10 günlük kredi kartsız deneme alanı açmak isterseniz aşağıdaki formdan hemen başlayabilirsiniz.",
+      demoTitle: "Örnek verilerle Opselix’i keşfedin",
+      demoDesc: "Web demosunda bir müşteri kaydını veya satış teklifini inceleyin. Kendi sürecinizi birlikte çalışmak için pilot talep edin.",
       demoBtn: "Canlı Demoyu Hemen Aç",
       demoHint: "“Örnek verilerle demoyu aç” düğmesine dokunun.",
       faqKicker: "Sıkça Sorulan Sorular",
       faqTitle: "Mimari, Güvenlik ve Geçiş Hakkında Merak Edilenler",
       faq1Q: "Canlı demoda test kaydı açtığımda gerçek şirket verileri etkilenir mi?",
-      faq1A:
-        "Hayır. Opselix canlı demo ortamı ayrı ve yalıtılmış bir veritabanı üzerinde çalışır. CRM müşterisi, teklif veya görev oluşturduğunuzda yalnızca demo oturumunda görülür; dış e-posta gönderimi ve üretim veritabanı kilitlidir.",
+      faq1A: "Örnek kayıtlar ayrı demo veritabanında tutulur. Demoya kişisel bilgi girmeyin. Görüşme talebi gönderirseniz satış ekibine ulaşır.",
       faq2Q: "Holding yapısında şirketler arası veriler nasıl izole edilir?",
       faq2A:
         "Her şirket kendi cari, stok, kasa, marka e-posta kutusu ve yetki sınırlarıyla çalışır. Kurucu veya yetkili finans yöneticileri konsolide bilançoyu tek ekranda görürken, bir şirketin temsilcisi veya yapay zekâ sorgusu başka bir şirketin verisine erişemez.",
-      faq3Q: "7/24 Planlı E-posta gönderimi spam veya alan adı itibarına zarar verir mi?",
-      faq3A:
-        "Sistem; marka bazlı SMTP/IMAP kutuları üzerinden DNS doğrulaması yapılmış alıcılara gönderim yapar, ardışık gönderimler arasında bekleme süresi bırakır ve marka bazlı bounce eşiği aşıldığında otomatik olarak gönderimi duraklatıp uyarı verir.",
+      faq3Q: "Planlı e-posta sürecini nasıl yönetirim?",
+      faq3A: "Gönderim zamanını belirleyin ve teslim edilemeyen iletileri takip edin.",
       faq4Q: "iOS uygulaması mevcut mu ve Face ID nasıl çalışıyor?",
       faq4A:
         "Opselix iOS uygulaması (v1.0) App Store'da yayındadır. Biyometrik kilit tamamen cihaz içi Apple LocalAuthentication API'si ile çalışır; biyometrik veriniz hiçbir zaman sunucuya gönderilmez.",
@@ -248,14 +230,13 @@
       faq5A:
         "Evet. 24 modül yetki ve şirket ayarlarıyla modüler şekilde görünür kılınır. İhtiyaç duymadığınız sektörel modülleri ekranlarınızdan gizleyip yalnızca kullandığınız modüllerle sade bir kokpit oluşturabilirsiniz.",
       faq6Q: "KVKK, VERBİS ve veri saklama kuralları sistemde yerleşik mi?",
-      faq6A:
-        "Evet. Aydınlatma metinleri, açık rıza takibi, VERBİS veri envanteri, saklama süresi dolan kayıtların yasal fatura/muhasebe bağlarını bozmadan anonimleştirilmesi ve veri sahibi başvuruları KVKK modülünde yönetilir.",
-      contactKicker: "10 Günlük Ücretsiz Deneme",
-      contactTitle: "Ekibiniz için deneme talebi hazırlayın",
-      contactDesc: "Paketinizi seçin ve taslağı kontrol edin. Talebinizi iletmek için e-posta uygulamanızda Gönder’e basın. Kredi kartı gerekmez.",
+      faq6A: "Aydınlatma metinleri, rıza kayıtları ve saklama sürelerini takip edebilirsiniz. Ekibiniz kendi yükümlülüklerini ayrıca değerlendirmelidir.",
+      contactKicker: "10 Günlük Rehberli Pilot",
+      contactTitle: "Ekibiniz için pilot talebi hazırlayın",
+      contactDesc: "Bir paket seçin ve taslağı kontrol edin. E-posta uygulamanızda Gönder’e bastığınızda talebiniz iletilir.",
       infoEmailLabel: "Kurumsal İletişim",
       contactMeeting: "Görüşme iste ↗",
-      trialSubject: "Opselix 10 günlük deneme talebi",
+      pilotSubject: "Opselix · 10 Günlük Rehberli Pilot talebi",
       manualCopy: "Özeti seçtik. Kopyalayıp info@opselix.com adresine e-posta gönderebilirsiniz.",
       infoDemoLabel: "Anlık İzole Demo",
       infoDemoValue: "Canlı Demo Ortamını Aç →",
@@ -328,10 +309,10 @@
       heroLead: "See open quotes, owners and next steps on your iPhone. Manage sales, inventory and production in one place.",
       heroPrimaryCta: "Open web demo",
       heroVideoCta: "Watch the 30-second tour",
-      heroCalcCta: "Plans & Pricing",
+      heroCalcCta: "Plans and pilot",
       tp1: "24 Modules · Single DB",
       tp2: "Multi-Company Isolation",
-      tp3: "24/7 Scheduled AI & Bounce Brake",
+      tp3: "Scheduled AI & Bounce Brake",
       tp4: "App Store · iOS & Face ID",
       storeCta: "Get it on the App Store",
       storeHint: "iPhone · iOS 16 or later · No sign-up for the demo",
@@ -352,7 +333,7 @@
       scopeIhracat: "Export Co.",
       deckTabsAria: "Opselix module views",
       dt0Title: "Founder Cockpit",
-      dt0Sub: "Summary, risk & 3D Villa",
+      dt0Sub: "Overview and follow-ups",
       dt1Title: "CRM & 24 Modules",
       dt1Sub: "Unified navigation",
       dt2Title: "Visual Document OCR",
@@ -363,12 +344,12 @@
       dt4Sub: "Cash, aging & AI close",
       deckFeedLabel: "Connected Module Telemetry",
       deckLaunchBtn: "Launch Real Demo UI →",
-      deckNote: "Sample preview data shown; test freely with your own records in the live demo.",
+      deckNote: "Sample data is shown. Keep real customer information out of the demo.",
       deckImgAlt: "Opselix live cockpit screenshot",
       vidKicker: "Opselix in 30 Seconds",
       vidTitle: "Short Executive Walkthrough",
       vidDesc:
-        "A 30-second tour across 24 integrated modules, Jarvis AI, visual document OCR, and 24/7 safe outreach using real product screens.",
+        "A 30-second tour across 24 integrated modules, Jarvis AI, visual document OCR, and safe outreach using real product screens.",
       vidChaptersAria: "Video chapters",
       ch0Title: "Unified Backbone",
       ch0Sub: "CRM to consolidated ledger",
@@ -376,33 +357,30 @@
       ch1Sub: "Role & entity isolation",
       ch2Title: "Jarvis AI & OCR",
       ch2Sub: "Doc scan and live PPTX",
-      ch3Title: "24/7 Mail & Finance",
+      ch3Title: "Mail & Finance",
       ch3Sub: "Bounce brake, MRP & CBAM",
       cmpKicker: "Why One Data Backbone?",
-      cmpTitle: "Replace 6+ Disconnected Tools with One Executive Cockpit",
-      cmpDesc:
-        "As holdings scale, data breaks between spreadsheets, separate CRMs, warehouse scanners, and entity ledgers. Opselix unifies everything in one schema.",
+      cmpTitle: "How do records connect from quote to delivery?",
+      cmpDesc: "Take a sample order. How do warehouse and finance teams track the delivery date promised by sales?",
       cmpBeforeBadge: "Before · Fragmented Stack",
-      cmpBeforeTitle: "6+ Separate Tools & Disconnected Spreadsheets",
-      cmpB1: "CRM quotes are manually emailed to production and warehouse teams, causing duplicate entry errors.",
-      cmpB2: "Every subsidiary maintains separate accounting files, delaying group consolidation by days.",
-      cmpB3: "Unverified bulk outreach puts brand domain reputation and deliverability at risk.",
+      cmpBeforeTitle: "A team working from separate files",
+      cmpB1: "Emailed quotes can leave teams unsure which version is current.",
+      cmpB2: "Combining separate spreadsheets may require extra checks.",
+      cmpB3: "It can be harder to track undelivered email.",
       cmpB4: "Customs HS/GTIP files, EU CBAM carbon logs, quality CAPA, and field tickets live in silos.",
       cmpAfterBadge: "After · Opselix Backbone",
-      cmpAfterTitle: "24 Integrated Modules · Single Source of Truth",
-      cmpA1: "Approved quotes automatically trigger MRP BOMs, WMS stock reservations, and customs checklists.",
-      cmpA2: "Strict subsidiary isolation holds while founders and CFOs view live consolidated cash & balance sheets.",
+      cmpAfterTitle: "Connected records",
+      cmpA1: "Review quotes alongside stock and production records.",
+      cmpA2: "Authorized users can review company and group financial records.",
       cmpA3: "A server scheduler sends the emails you approve to DNS-verified recipients, with bounce brakes and rate limits.",
       cmpA4: "Jarvis AI, smart OCR, live PDF/PPTX Presentation Studio, and on-device Face ID come built in.",
       aiKicker: "Built-In Operational Intelligence",
-      aiTitle: "An ERP That Reads, Analyzes, and Executes Within Your Guardrails",
-      aiDesc:
-        "AI and automation aren't bolted on — they execute inside Opselix's core permission and company-isolation rules.",
-      b1Tag: "01 · JARVIS AI & 3D FOUNDER VILLA",
+      aiTitle: "Text assistance and document capture for recurring tasks",
+      aiDesc: "Choose a sample question or explore the document capture workflow.",
+      b1Tag: "01 · TEXT ASSISTANT",
       b1Pill: "Role-Scoped",
-      b1Title: "Ask Your Data in Natural Language, Command From the 3D Founder Villa",
-      b1Desc:
-        "Jarvis voice and text AI answers strictly from the companies and modules your role allows. Tap a sample query below to test:",
+      b1Title: "Which payments are overdue?",
+      b1Desc: "Choose a sample question to see how sales, inventory and finance records can be summarized.",
       b1PromptsAria: "Sample Jarvis prompts",
       jp0: "\"Export margin & FX summary?\"",
       jp1: "\"Overdue receivables?\"",
@@ -410,13 +388,12 @@
       b2Tag: "02 · VISUAL OCR & PRESENTATION STUDIO",
       b2Pill: "PDF & PPTX",
       b2Title: "Scan Documents, Export Live PDF / PPTX Decks",
-      b2Desc:
-        "Scan invoices, waybills, or cards into structured ERP rows. Export branded board PPTX/PDF presentations fed by live ERP metrics in seconds.",
+      b2Desc: "Check fields extracted from invoices, delivery notes or business cards. Prepare a presentation using ERP data.",
       b2S1: "1. Scan",
       b2S2: "2. Extract Lines",
       b2S3: "3. Export PDF / PPTX",
       b2ImgAlt: "Opselix Document Scan and Visual OCR screen",
-      b3Tag: "03 · 24/7 SCHEDULED AI EMAIL & WHATSAPP",
+      b3Tag: "03 · SCHEDULED AI EMAIL & WHATSAPP",
       b3Title: "Scheduled Follow-Ups While Protecting Domain Health",
       b3Desc:
         "Brand-scoped SMTP/IMAP mailboxes send the drafts you approve on schedule, with layered deliverability guardrails.",
@@ -447,17 +424,15 @@
       b5C4: "Isolated Demo DB",
       b5ImgAlt: "Opselix consolidated finance, cash and aging ledger screen",
       flowKicker: "Live Cross-Module Data Backbone",
-      flowTitle: "One action updates every downstream department automatically.",
-      flowDesc:
-        "When a quote is approved, production orders, inventory reservations, customs checklists, and finance entries cascade without duplicate data entry.",
+      flowTitle: "Follow an order from quote to delivery",
+      flowDesc: "See how sales, inventory, production and finance teams work on the same order.",
       flowPause: "Pause Flow",
       flowPlay: "Play Flow",
       flowUpstreamLabel: "Fed By",
       flowDownstreamLabel: "Triggers Next",
-      modulesKicker: "One Platform · Zero Plugin Sprawl",
+      modulesKicker: "Choose modules for your workflow",
       modulesTitle: "All 24 Integrated Modules",
-      modulesDesc:
-        "Instead of paying for separate CRM, warehouse scanner, accounting, and field tools, deploy 24 native modules governed by one permission model.",
+      modulesDesc: "Explore areas such as sales, inventory and production. Choose the areas that matter to your team for the pilot.",
       moduleFilterAria: "Module categories",
       catAll: "All (24)",
       catSales: "Sales & CRM",
@@ -466,16 +441,9 @@
       catSector: "Industry & Field",
       catAi: "AI & Automation",
       moduleCountFmt: "Showing {n} modules",
-      simKicker: "Founding Customer Program & 10-Day Free Trial",
-      simTitle: "Estimate Your Opselix Plan & Budget by Scale",
-      simDesc:
-        "We are in launch: with our first 20 founding customers we set the package and price together, based on your scope. Try it free for 10 days with no card; terms after the trial are agreed on a call.",
-      billCycleAria: "Billing cycle",
-      billAnnual: "Annual · 2 Months Free (-17%)",
-      billMonthly: "Monthly Billing",
-      foundingBadge: "Founding 20 Program",
-      foundingNote: "Launch terms + free onboarding; price confirmed in your quote",
-      currencyAria: "Currency",
+      simKicker: "10-Day Guided Pilot",
+      simTitle: "Which workflow should we explore together?",
+      simDesc: "Set your team size and choose the areas to explore. You can start the pilot with a single workflow.",
       simCompLabel: "Companies / Brands",
       simUserLabel: "Active Users",
       simCapsLabel: "Priority Operational Areas",
@@ -484,65 +452,60 @@
       capMrp: "Production MRP & WMS",
       capCustoms: "Customs HS & Portal",
       capFinance: "Consolidated Finance & CBAM",
-      capAi: "Jarvis AI & 24/7 Email",
+      capAi: "AI and email",
       capSector: "Construction / Real Estate / Field",
-      simResKicker: "Recommended Tier & Estimate",
-      simSavingsLabel: "Annual savings vs separate tools",
-      simModuleLabel: "Active Modules · 10-Day Free Trial",
-      simApplyBtn: "Start 10-Day Free Trial →",
-      pkgPerMonth: "/ mo",
-      pkg1Tier: "1 Entity · 5 Users included",
+      simResKicker: "Suggested starting point",
+      simAreaLabel: "Selected areas",
+      simApplyBtn: "Add my choices to the pilot request →",
+      pkg1Tier: "Export teams",
       pkg1Title: "Export & Global Trade",
       pkg1Summary: "For exporters tracking real net margin after freight & customs and sharing a live portal with international buyers.",
       pkg1F1: "Cockpit, CRM, Sales & Net Landed Cost Margin",
       pkg1F2: "Customs HS/GTIP, B/L, Certificates & Buyer Portal",
-      pkg1F3: "24/7 Scheduled AI Email (Bounce Brake) & WMS",
-      pkg1F4: "300 AI/OCR ops/mo + BYOK + iOS App (Face ID)",
-      pkg2Tier: "1 Entity · 10 Users · 3 Sites",
+      pkg1F3: "Scheduled AI Email (Bounce Brake) & WMS",
+      pkg1F4: "Document capture and iPhone access",
+      pkg2Tier: "Project teams",
       pkg2Title: "Construction & Project",
       pkg2Summary: "Built-in urban renewal (6306), land-share projects, subcontractor progress billings, barter, and site budgets.",
       pkg2F1: "Urban Renewal, Land-Share & m² Cost Matrix",
       pkg2F2: "Subcontractor Contracts, Progress Billing & Barter",
       pkg2F3: "Real Estate Sales Matrix, Core Finance & Purchasing",
       pkg2F4: "Timesheets, HSE Safety & Offline Field PWA + iOS",
-      pkgFeaturedBadge: "Most Popular",
-      pkg3Tier: "3 Entities · 20 Users included",
+      pkgFeaturedBadge: "Multi-company",
+      pkg3Tier: "Company groups",
       pkg3Title: "Holding & Full ERP",
       pkg3Summary: "For multi-company holdings unifying subsidiaries, plants, finance consolidation, and Jarvis AI in one DB.",
-      pkg3F1: "All 24 Integrated Modules + Strict Entity Isolation",
+      pkg3F1: "Module and role selection by company",
       pkg3F2: "Consolidated Ledgers, MRP Production, CBAM & GDPR",
-      pkg3F3: "Jarvis AI + 1,500 OCR/AI ops + PPTX Studio",
-      pkg3F4: "24/7 AI Outreach, WhatsApp Business & iOS Face ID",
-      pkg4Tier: "5+ Entities · 50+ Users",
+      pkg3F3: "Document capture and presentations",
+      pkg3F4: "Scheduled email and iPhone access",
+      pkg4Tier: "Custom deployment",
       pkg4Title: "Private Cloud / Dedicated",
-      pkg4Summary: "For enterprises requiring dedicated infrastructure, assisted data migration, custom SLA, and BYOK encryption.",
-      pkg4F1: "All 24 Modules + Unlimited BYOK AI Keys",
-      pkg4F2: "Dedicated Server / Isolated DB & Key Ownership",
-      pkg4F3: "Legacy ERP/Excel Migration & Custom 3D Villa",
-      pkg4F4: "Priority SLA Support & Live Team Onboarding",
-      pkgCtaTrial: "Start 10-Day Free Trial",
+      pkg4Summary: "Review your hosting and data migration needs with us.",
+      pkg4F1: "Modules selected for your team",
+      pkg4F2: "Hosting and data access planning",
+      pkg4F3: "A plan for migrating existing records",
+      pkg4F4: "Training and support requirements",
+      pkgCtaPilot: "Request a pilot",
       pkgCtaEnterprise: "Plan Custom Deployment",
-      guar1: "✓ 10-Day No-Card Trial",
-      guar2: "✓ Post-Trial Terms Agreed on a Call",
-      guar3: "✓ App Store (iOS · Face ID) Included",
-      guar4: "✓ Billing & Payment Terms in Your Quote",
+      guar1: "10-Day Guided Pilot",
+      guar2: "Select the modules you need",
+      guar3: "Use sample data",
+      guar4: "Review the workflow with your team",
       demoKicker: "Explore Without Waiting",
-      demoTitle: "Open Live Demo in 1 Tap or Start a 10-Day Free Trial",
-      demoDesc:
-        "The live demo runs on an isolated sample database so you can create leads, export quotes, or site progress records safely. Ready for your own company? Request an isolated 10-day no-card trial below.",
+      demoTitle: "Explore Opselix with sample data",
+      demoDesc: "Explore a customer record or quote in the web demo. Request a guided pilot to try your own workflow.",
       demoBtn: "Launch Live Demo Now",
       demoHint: "Select “Örnek verilerle demoyu aç” to start with sample data.",
       faqKicker: "Frequently Asked Questions",
       faqTitle: "Architecture, Security & Onboarding Details",
       faq1Q: "Does creating test records in the live demo affect real company data?",
-      faq1A:
-        "No. Opselix Live Demo runs on a separate, isolated database. Any CRM customer, quote, or task you create stays strictly inside the demo environment, while outbound email and paid APIs remain locked.",
+      faq1A: "Sample records are kept in a separate demo database. Avoid entering personal data. Meeting requests go to the sales team.",
       faq2Q: "How are companies isolated inside a multi-company holding setup?",
       faq2A:
         "Each subsidiary keeps isolated accounts, stock, cashboxes, brand mailboxes, and user permissions. Authorized executives see consolidated financials in one view while staff and AI queries stay scoped to permitted companies.",
-      faq3Q: "Does 24/7 Scheduled AI Email protect domain reputation?",
-      faq3A:
-        "Yes. Outbound mail sends through brand-scoped SMTP/IMAP accounts only to DNS-validated recipients, enforces a rate limit between sends, and pauses automatically if per-brand bounce thresholds are reached.",
+      faq3Q: "How do I manage scheduled email?",
+      faq3A: "Choose when to send emails and check delivery failures.",
       faq4Q: "Is there an iOS app and how does Face ID work?",
       faq4A:
         "Opselix for iOS (v1.0) is live on the App Store. Biometric unlock uses Apple's on-device LocalAuthentication API, meaning biometric data never leaves your iPhone.",
@@ -550,14 +513,13 @@
       faq5A:
         "Yes. All 24 modules are controlled by role and company settings so you can hide specialized modules and keep your cockpit focused.",
       faq6Q: "Are KVKK/GDPR retention and anonymization built in?",
-      faq6A:
-        "Yes. Consent records, disclosure texts, VERBIS inventories, retention rules, and irreversible anonymization (preserving legal invoice accounting links) are natively supported.",
-      contactKicker: "10-Day Free Trial",
-      contactTitle: "Request a trial for your team",
-      contactDesc: "Choose a plan and review your draft. To submit the request, press Send in your email app. No credit card required.",
+      faq6A: "You can track notices, consent and retention periods. Your team should assess its own obligations.",
+      contactKicker: "10-Day Guided Pilot",
+      contactTitle: "Request a guided pilot for your team",
+      contactDesc: "Choose a plan and review the draft. Send the email from your email app to complete the request.",
       infoEmailLabel: "Corporate Contact",
       contactMeeting: "Request a meeting (Turkish) ↗",
-      trialSubject: "Opselix 10-day trial request",
+      pilotSubject: "Opselix · 10-Day Guided Pilot request",
       manualCopy: "Summary selected. Copy it and email it to info@opselix.com.",
       infoDemoLabel: "Instant Isolated Demo",
       infoDemoValue: "Launch Live Demo →",
@@ -566,7 +528,7 @@
       fldNameHint: "Your name for our consultation follow-up (min. 2 characters).",
       fldNamePh: "e.g. Alex Morgan",
       fldEmailLabel: "Work Email",
-      fldEmailHint: "Valid corporate email address for your trial/quote (e.g. name@company.com).",
+      fldEmailHint: "Valid corporate email address for your pilot (e.g. name@company.com).",
       fldEmailPh: "name@company.com",
       fldCompanyLabel: "Company / Holding Name",
       fldCompanyHint: "Short legal or brand name of your organization.",
@@ -634,22 +596,22 @@
             uretim: "Üretim A.Ş. günlük hat ve görev radarı",
             ihracat: "İhracat A.Ş. teklif ve sevkiyat özeti"
           },
-          desc: "Gecikmiş görevler, vadesi gelen alacak sinyalleri, 3D Kurucu Villası ve hızlı fırsat/teklif aksiyonları rol yetkisine göre süzülür.",
+          desc: "Gecikmiş görevler, vadesi gelen alacak sinyalleri, hızlı fırsat/teklif aksiyonları rol yetkisine göre süzülür.",
           kpis: {
-            holding: [["Aktif Kapsam", "Tüm Şirketler"], ["Risk Radarı", "3 Aktif Sinyal"], ["Onay Akışı", "7/24 İzole"]],
+            holding: [["Aktif Kapsam", "Tüm Şirketler"], ["Risk Radarı", "3 Aktif Sinyal"], ["Onay Akışı", "İzole"]],
             uretim: [["Kapsam", "Üretim A.Ş."], ["Açık İş Emri", "MRP Bağlı"], ["Kalite DÖF", "Güncel"]],
             ihracat: [["Kapsam", "İhracat A.Ş."], ["Proforma", "Çoklu Döviz"], ["Gümrük", "GTİP Eşleşti"]]
           },
           feed: [
             ["Pano → Finans:", "Vadesi geçen alacak sinyali yaşlandırma kartından beslendi."],
-            ["CRM → Satış:", "Doğrulanmış B2B fırsatları tek tıkla proformaya hazır."],
-            ["Kurucu Villası:", "Çoklu şirket görünümü tek dokunuşla açılıyor."]
+            ["CRM → Satış:", "Doğrulanmış B2B fırsatları proformaya hazır."],
+            ["Şirket seçimi:", "Çoklu şirket görünümü menüden açılıyor."]
           ]
         },
         {
           kicker: "02 · CRM & 24 MODÜL GEZİNTİSİ",
           title: {
-            holding: "24 entegre modüle sıfır eklenti karmaşasıyla erişim",
+            holding: "Modülleri tek menüden açın",
             uretim: "Üretim, stok, bakım ve kalite tek menüde",
             ihracat: "CRM, proforma, gümrük ve e-posta otomasyonu yan yana"
           },
@@ -660,8 +622,8 @@
             ihracat: [["CRM & Fuar", "DNS Doğrulu"], ["Dış Ticaret", "GTİP + L/C"], ["AB CBAM", "Karbon Hazır"]]
           },
           feed: [
-            ["Yetki Motoru:", "Şirketler arası veri sızıntısına karşı kesin izolasyon."],
-            ["Arama (Ctrl+K):", "Tüm modül ve kayıtlara milisaniyede atlama."],
+            ["Yetki Motoru:", "Şirketler arası veri sızıntısına karşı şirket bazlı yetkilendirme."],
+            ["Arama (Ctrl+K):", "Tüm modül ve kayıtlara erişim."],
             ["Özel Rapor:", "Kod yazmadan tablo ve grafik tasarımı."]
           ]
         },
@@ -689,9 +651,9 @@
           title: {
             holding: "Yönetim kurulu ve müşteriye canlı verili PDF/PPTX sunum",
             uretim: "Üretim ve kalite KPI'larını markalı rapora dönüştür",
-            ihracat: "Müşteri sektörüne özel teklif dosyasını saniyede üret"
+            ihracat: "Müşteri sektörüne özel teklif dosyasını hazırla"
           },
-          desc: "Müşteri veya toplantı konusunu seçin; canlı ERP modül doneleriyle hazırlanan indirilebilir PPTX/PDF sunumlar tek tıkla oluşur.",
+          desc: "Müşteri veya toplantı konusunu seçin; canlı ERP modül doneleriyle hazırlanan indirilebilir PPTX/PDF sunumlar oluşur.",
           kpis: {
             holding: [["Çıktı Formatı", "PDF & PPTX"], ["Veri Kaynağı", "Canlı ERP"], ["İhracat", "iOS Share Sheet"]],
             uretim: [["Modül Seti", "MRP + Kalite"], ["Güncellik", "Anlık Çekim"], ["Paylaşım", "Tek Tık"]],
@@ -700,7 +662,7 @@
           feed: [
             ["Sunum Stüdyosu:", "20+ modül anlatım kartı ve konuşmacı notu dahil."],
             ["Canlı Sahne:", "İhracat müşterilerine anlık sunum ve PPTX indirme."],
-            ["iOS Paylaşım:", "İndirilen sunum tek dokunuşla WhatsApp veya mailde."]
+            ["iOS Paylaşım:", "İndirilen sunum paylaşım menüsünde."]
           ]
         },
         {
@@ -738,16 +700,16 @@
             uretim: "Manufacturing Inc. plant & task radar",
             ihracat: "Export Co. quote & shipment overview"
           },
-          desc: "Overdue tasks, aging receivables alerts, the 3D Founder Villa, and quick deal/quote triggers filtered cleanly by user role.",
+          desc: "Overdue tasks, aging receivables alerts, and quick deal/quote triggers filtered cleanly by user role.",
           kpis: {
-            holding: [["Active Scope", "All Entities"], ["Risk Radar", "3 Active Signals"], ["Approvals", "24/7 Isolated"]],
+            holding: [["Active Scope", "All Entities"], ["Risk Radar", "3 Active Signals"], ["Approvals", "Isolated"]],
             uretim: [["Scope", "Manufacturing"], ["Work Orders", "MRP Linked"], ["Quality CAPA", "Current"]],
             ihracat: [["Scope", "Export Co."], ["Proformas", "Multi-Currency"], ["Customs", "HS Matched"]]
           },
           feed: [
             ["Cockpit → Finance:", "Overdue receivable signal fed directly from aging ledger."],
-            ["CRM → Sales:", "DNS-verified B2B deals convert to proformas in one tap."],
-            ["Founder Villa:", "Multi-company navigation opens from the top bar."]
+            ["CRM → Sales:", "DNS-verified B2B deals convert to proformas."],
+            ["Company selector:", "Multi-company navigation opens from the top bar."]
           ]
         },
         {
@@ -755,7 +717,7 @@
           title: {
             holding: "Zero plugin sprawl across all 24 integrated modules",
             uretim: "Production, WMS inventory, maintenance & quality unified",
-            ihracat: "CRM, export proformas, customs & 24/7 outreach side by side"
+            ihracat: "CRM, export proformas, customs & outreach side by side"
           },
           desc: "Role-scoped navigation unifies sales, manufacturing, construction, KVKK compliance, and AI workspaces under one security model.",
           kpis: {
@@ -765,7 +727,7 @@
           },
           feed: [
             ["Isolation Engine:", "Strict cross-subsidiary boundaries enforced in queries."],
-            ["Global Search:", "Jump to any record or module in milliseconds."],
+            ["Global Search:", "Jump to any record or module."],
             ["Report Designer:", "Build custom tables and charts without code."]
           ]
         },
@@ -791,9 +753,9 @@
         {
           kicker: "04 · GUIDE & PRESENTATION STUDIO",
           title: {
-            holding: "Export live-data PDF & PPTX board decks in seconds",
+            holding: "Export live-data PDF & PPTX board decks",
             uretim: "Turn live plant & quality KPIs into branded reports",
-            ihracat: "Build tailored multi-language export pitches instantly"
+            ihracat: "Build tailored multi-language export pitches"
           },
           desc: "Choose client industry and scope to generate downloadable PPTX/PDF decks populated with live ERP metrics and speaker notes.",
           kpis: {
@@ -869,13 +831,13 @@
         title: "Fuar kartvizitinden doğrulanmış B2B fırsat hunisine",
         text: "Web formu, fuar analizi veya YZ OCR ile gelen müşteri adayı otomatik veri sağlığı ve DNS doğrulamasından geçer; marka temsilcisine ve ilgili şirkete yönlendirilir.",
         upstream: "Web Formları · Belge OCR · Marka E-posta",
-        downstream: "Satış Teklifi · 7/24 Takip Planı · İş Akışı"
+        downstream: "Satış Teklifi · Takip Planı · İş Akışı"
       },
       {
         badge: "02 · Satış, Proforma & İhracat",
         name: "Teklif & İhracat",
         title: "Çoklu döviz tekliften ihracat kârlılığına",
-        text: "Onaylanan CRM fırsatı tek tıkla proforma ve satış siparişine dönüşür. İhracat kârlılık hesabı, POS hızlı satış ve iskonto kuralları aynı kartta tutulur.",
+        text: "Onaylanan CRM fırsatı proforma ve satış siparişine dönüşür. İhracat kârlılığını ve POS satışlarını takip edebilirsiniz.",
         upstream: "CRM Fırsatları · Ürün Katalogları · Kur Tablosu",
         downstream: "MRP Üretim Planı · Stok Rezervi · e-Belge"
       },
@@ -915,9 +877,9 @@
         badge: "07 · Konsolide Kokpit & Jarvis YZ",
         name: "Konsolide & Jarvis YZ",
         title: "Kurucu Ofisi, Özel Raporlar ve Canlı Sunum Stüdyosu",
-        text: "Yönetim kurulu; çok şirketli konsolide verileri 3D Kurucu Villası'nda veya Jarvis sesli asistanında sorgular, canlı verili PDF/PPTX sunuma dönüştürür.",
+        text: "Şirketlere göre finansal göstergeleri inceleyin ve toplantı için sunum hazırlayın.",
         upstream: "24 Modülün Canlı Verisi · Rol & Şirket Yetkileri",
-        downstream: "Yönetim Kararları · 7/24 Planlı YZ İletişim"
+        downstream: "Yönetim Kararları · Planlı YZ İletişim"
       }
     ],
     en: [
@@ -927,13 +889,13 @@
         title: "From trade-show scan to DNS-verified B2B pipeline",
         text: "Leads arriving from web forms, exhibitions, or AI OCR pass automatic data-hygiene and DNS checks before routing to the right brand owner and company.",
         upstream: "Web Forms · Document OCR · Brand Mailboxes",
-        downstream: "Sales Quote · 24/7 Follow-Up Plan · Workflows"
+        downstream: "Sales Quote · Follow-Up Plan · Workflows"
       },
       {
         badge: "02 · Sales, Proforma & Export",
         name: "Quotes & Export",
         title: "Multi-currency proformas and export profitability in one card",
-        text: "Approved CRM opportunities convert into proformas and sales orders in one tap, tracking export margins, POS retail shifts, and discount approvals.",
+        text: "Turn approved CRM opportunities into pro forma invoices and sales orders. Track export margins and point-of-sale transactions.",
         upstream: "CRM Opportunities · Product Catalogs · FX Rates",
         downstream: "MRP Plan · Stock Reservation · e-Documents"
       },
@@ -941,7 +903,7 @@
         badge: "03 · Production & MRP",
         name: "MRP & Plants",
         title: "BOM explosion and work-center capacity planning",
-        text: "Orders explode multi-level recipes against live warehouse balances, automatically raising purchase requests for shortages and scheduling work orders.",
+        text: "Orders explode multi-level recipes against live warehouse balances, highlighting purchase requests for shortages and scheduling work orders.",
         upstream: "Sales Orders · BOM Recipes · Work Center Capacity",
         downstream: "Purchase Requests · Quality Checks · Maintenance"
       },
@@ -973,9 +935,9 @@
         badge: "07 · Consolidated Cockpit & Jarvis AI",
         name: "Group & Jarvis AI",
         title: "Founder Office, Custom Reports & Live Presentation Studio",
-        text: "Executives query live group KPIs through Jarvis voice/text AI or the 3D Founder Villa and export live-data PDF/PPTX board decks in seconds.",
+        text: "Review financial indicators by company and prepare slides for a meeting.",
         upstream: "Live Data Across 24 Modules · Role & Entity Scopes",
-        downstream: "Executive Decisions · 24/7 Scheduled AI Outreach"
+        downstream: "Executive Decisions · Scheduled AI Outreach"
       }
     ]
   };
@@ -1003,8 +965,8 @@
     { id: 20, cat: "sales", tr: ["Sosyal Medya Planı", "Çok kanallı kurumsal içerik takvimi ve marka yayın planlaması."], en: ["Social Media Planner", "Multi-channel corporate content calendar and brand campaign scheduling."] },
     { id: 21, cat: "ai", tr: ["Belgeler & Akıllı OCR", "Klasör arşivi, kameradan belge tarama ve görsel YZ ile kalem okuma."], en: ["Documents & Smart OCR", "Structured folders, mobile scanning, and vision AI line-item extraction."] },
     { id: 22, cat: "ai", tr: ["Kılavuz & Sunum Stüdyosu", "Canlı ERP verileriyle beslenen markalı PDF ve PPTX sunum üretimi."], en: ["Guide & Presentation Studio", "Branded PDF and PPTX board decks populated from live ERP records."] },
-    { id: 23, cat: "ai", tr: ["İş Akışı, 7/24 E-posta & WA", "Kural motoru, e-Belge, 7/24 planlı marka e-postası ve WhatsApp."], en: ["Workflows, 24/7 Email & WA", "Rule automation, e-Docs, 24/7 scheduled brand email & WhatsApp."] },
-    { id: 24, cat: "ai", tr: ["Jarvis YZ & 3D Villa", "Sesli/yazılı ERP asistanı, rol izolasyonlu yanıtlar ve 3D yönetici villası."], en: ["Jarvis AI & 3D Villa", "Voice/text ERP assistant, role-scoped answers, and 3D executive villa."] }
+    { id: 23, cat: "ai", tr: ["İş Akışı, E-posta & WA", "Kural motoru, e-Belge, planlı marka e-postası ve WhatsApp."], en: ["Workflows, Email & WA", "Rule automation, e-Docs, scheduled brand email & WhatsApp."] },
+    { id: 24, cat: "ai", tr: ["Yazılı asistan", "Satış ve finans kayıtları hakkında soru sorun."], en: ["Text assistant", "Ask about sales and finance records."] }
   ];
 
   const CAT_LABELS = {
@@ -1035,82 +997,8 @@
   let currentDeckScope = "holding";
   let currentJarvisPrompt = 0;
   let flowTimer = null;
-  let currentBilling = "annual";
-  let currentCurrency = currentLang === "en" ? "usd" : "try";
-  let currencyManuallySet = false;
-  let currentFounding = true;
   const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let flowPaused = prefersReducedMotion;
-
-  // Lansman dönemi: fiyatlar kesinleşmedi, sitede rakam gösterilmez; teklifte netleşir.
-  // Fiyatlar kesinleşince true yapın: tablo, hesaplayıcı ve form yeniden rakam gösterir.
-  const PRICES_PUBLIC = false;
-  const quoteLabel = () => (currentLang === "en" ? "Get a quote" : "Teklif alın");
-  const quoteNote = () => (currentLang === "en"
-    ? "Founding Customer Program · price confirmed in your quote"
-    : "Kurucu Müşteri Programı · fiyat teklifte netleşir");
-
-  // Single Source of Truth for 4-Tier Smart Pricing
-  const PRICING_PLANS = {
-    ihracat: {
-      includedCompanies: 1,
-      includedUsers: 5,
-      try: { monthly: 4900, annualEq: 4080, extraUser: 490, extraCompany: 1900 },
-      usd: { monthly: 149, annualEq: 124, extraUser: 15, extraCompany: 59 },
-      tr: ["İhracat & Dış Ticaret", "1 Şirket · 5 Kullanıcı dahil; navlun sonrası net kâr marjı, GTİP ve müşteri portalı."],
-      en: ["Export & Global Trade", "1 Entity · 5 Users included; freight-adjusted net margin, HS/GTIP, and buyer portal."]
-    },
-    insaat: {
-      includedCompanies: 1,
-      includedUsers: 10,
-      try: { monthly: 6900, annualEq: 5750, extraUser: 390, extraCompany: 2400 },
-      usd: { monthly: 199, annualEq: 165, extraUser: 12, extraCompany: 69 },
-      tr: ["İnşaat & Proje", "1 Şirket · 10 Kullanıcı dahil; 6306 kentsel dönüşüm, kat karşılığı, hakediş ve barter."],
-      en: ["Construction & Project", "1 Entity · 10 Users included; urban renewal (6306), land-share, progress billing & barter."]
-    },
-    holding: {
-      includedCompanies: 3,
-      includedUsers: 20,
-      try: { monthly: 12900, annualEq: 10750, extraUser: 390, extraCompany: 2900 },
-      usd: { monthly: 349, annualEq: 290, extraUser: 12, extraCompany: 79 },
-      tr: ["Holding & Tam ERP", "24 modül, 3 şirket · 20 kullanıcı dahil; konsolide finans, Jarvis YZ ve 7/24 e-posta."],
-      en: ["Holding & Full ERP", "All 24 modules, 3 entities · 20 users; consolidated finance, Jarvis AI, and 24/7 email."]
-    },
-    kurumsal: {
-      includedCompanies: 5,
-      includedUsers: 50,
-      isAnchor: true,
-      try: { monthly: 29000, annualEq: 24167, extraUser: 290, extraCompany: 2500 },
-      usd: { monthly: 990, annualEq: 825, extraUser: 9, extraCompany: 69 },
-      tr: ["Kurumsal Özel Bulut", "Dedicated sunucu/veritabanı izolasyonu, BYOK şifreleme, veri göçü ve öncelikli SLA."],
-      en: ["Private Cloud / Dedicated", "Dedicated isolated infrastructure, BYOK encryption, ERP data migration, and SLA."]
-    }
-  };
-
-  function formatMoney(amount, currency) {
-    const rounded = Math.round(amount);
-    if (currency === "usd") {
-      return `$${rounded.toLocaleString("en-US")}`;
-    }
-    return `₺${rounded.toLocaleString("tr-TR")}`;
-  }
-
-  function computePlanUnitPrice(planKey, extraCompanies, extraUsers) {
-    const spec = PRICING_PLANS[planKey];
-    const rates = spec[currentCurrency];
-    const baseStd = currentBilling === "annual" ? rates.annualEq : rates.monthly;
-    const baseFinal = currentFounding ? Math.round(baseStd * 0.7) : baseStd;
-    const overage =
-      Math.max(0, extraCompanies || 0) * rates.extraCompany +
-      Math.max(0, extraUsers || 0) * rates.extraUser;
-    return {
-      standardMonthly: rates.monthly + overage,
-      effectiveMonthly: baseFinal + overage,
-      overage,
-      extraUserRate: rates.extraUser,
-      extraCompanyRate: rates.extraCompany
-    };
-  }
 
   function t(key) {
     return (I18N[currentLang] && I18N[currentLang][key]) || I18N.tr[key] || "";
@@ -1172,7 +1060,6 @@
     updateFlowUI();
     updateFlowButtonLabel();
     renderModules();
-    updatePricingUI();
     updateSimulatorUI();
     translateAppliedScope();
   }
@@ -1362,78 +1249,6 @@
     });
   }
 
-  // 4. Smart Pricing Cards & Interactive Scope Simulator
-  function updatePricingUI() {
-    document.querySelectorAll("[data-billing]").forEach((btn) => {
-      const active = btn.getAttribute("data-billing") === currentBilling;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-pressed", active ? "true" : "false");
-    });
-
-    document.querySelectorAll("[data-currency]").forEach((btn) => {
-      const active = btn.getAttribute("data-currency") === currentCurrency;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-pressed", active ? "true" : "false");
-    });
-
-    const foundingChk = document.getElementById("foundingToggle");
-    if (foundingChk) foundingChk.checked = currentFounding;
-    if (document.body) document.body.classList.toggle("prices-hidden", !PRICES_PUBLIC);
-
-    Object.keys(PRICING_PLANS).forEach((key) => {
-      const spec = PRICING_PLANS[key];
-      const rates = spec[currentCurrency];
-      const p = computePlanUnitPrice(key, 0, 0);
-      const strikeEl = document.getElementById(`priceStrike-${key}`);
-      const valEl = document.getElementById(`priceVal-${key}`);
-      const subEl = document.getElementById(`priceSub-${key}`);
-      const suffix = spec.isAnchor ? "+" : "";
-
-      if (!PRICES_PUBLIC) {
-        if (valEl) valEl.textContent = quoteLabel();
-        if (strikeEl) strikeEl.textContent = "";
-        if (subEl) subEl.textContent = quoteNote();
-        return;
-      }
-      if (valEl) valEl.textContent = `${formatMoney(p.effectiveMonthly, currentCurrency)}${suffix}`;
-      if (strikeEl) {
-        const showStrike = p.effectiveMonthly < rates.monthly;
-        strikeEl.textContent = showStrike ? `${formatMoney(rates.monthly, currentCurrency)}${suffix}` : "";
-      }
-      if (subEl) {
-        if (spec.isAnchor) {
-          subEl.textContent = currentLang === "en"
-            ? "Custom Annual Agreement · Migration Included"
-            : "Yıllık Özel Sözleşme · Veri Göçü Dahil";
-        } else if (key === "holding") {
-          const extraTxt = `${formatMoney(rates.extraCompany, currentCurrency)}${currentLang === "en" ? "/mo" : "/ay"}`;
-          subEl.textContent = currentBilling === "annual"
-            ? (currentLang === "en" ? `Annual · Extra entity ${extraTxt}` : `Yıllık · Ek şirket ${extraTxt}`)
-            : (currentLang === "en" ? `Monthly · Extra entity ${extraTxt}` : `Aylık · Ek şirket ${extraTxt}`);
-        } else {
-          const extraTxt = `${formatMoney(rates.extraUser, currentCurrency)}${currentLang === "en" ? "/mo" : "/ay"}`;
-          subEl.textContent = currentBilling === "annual"
-            ? (currentLang === "en" ? `Annual · Extra user ${extraTxt}` : `Yıllık · Ek kullanıcı ${extraTxt}`)
-            : (currentLang === "en" ? `Monthly · Extra user ${extraTxt}` : `Aylık · Ek kullanıcı ${extraTxt}`);
-        }
-      }
-    });
-
-    const selectEl = document.getElementById("packageSelect");
-    if (selectEl) {
-      Array.from(selectEl.options).forEach((opt) => {
-        const spec = PRICING_PLANS[opt.value];
-        if (!spec) return;
-        const p = computePlanUnitPrice(opt.value, 0, 0);
-        const unit = currentLang === "en" ? "/mo" : "/ay";
-        const tag = currentFounding ? (currentLang === "en" ? " · Founding" : " · Kurucu") : "";
-        const anchorPlus = spec.isAnchor ? "+" : "";
-        if (!PRICES_PUBLIC) { opt.textContent = spec[currentLang][0]; return; }
-        opt.textContent = `${spec[currentLang][0]} (${formatMoney(p.effectiveMonthly, currentCurrency)}${anchorPlus}${unit}${tag})`;
-      });
-    }
-  }
-
   function computeScopeRecommendation() {
     const compEl = document.getElementById("simCompanies");
     const userEl = document.getElementById("simUsers");
@@ -1444,58 +1259,14 @@
     const users = Number(userEl.value) || 5;
     const activeCaps = capBtns.filter((b) => b.classList.contains("is-active"));
 
-    let tools = companies > 1 ? 1 : 0;
-    let mods = 1; // Pano base
-    const capNames = [];
-    const capKeys = [];
-
-    activeCaps.forEach((b) => {
-      tools += Number(b.getAttribute("data-tools")) || 1;
-      mods += Number(b.getAttribute("data-mods")) || 2;
-      capNames.push(b.textContent.trim());
-      capKeys.push(b.getAttribute("data-cap") || "");
-    });
-
-    tools = Math.min(12, Math.max(2, tools));
-    mods = Math.min(24, Math.max(4, mods));
-
-    let pkgKey = "ihracat";
-    if (companies >= 6 || users >= 50) {
-      pkgKey = "kurumsal";
-    } else if (companies >= 2 || users > 10 || (capKeys.includes("mrp") && capKeys.includes("customs") && capKeys.includes("sector"))) {
-      pkgKey = "holding";
-    } else if (capKeys.includes("sector") && !capKeys.includes("customs")) {
-      pkgKey = "insaat";
-    } else if (users > 5 && !capKeys.includes("customs")) {
-      pkgKey = "insaat";
-    }
-
-    const spec = PRICING_PLANS[pkgKey];
-    const extraCompanies = Math.max(0, companies - spec.includedCompanies);
-    const extraUsers = Math.max(0, users - spec.includedUsers);
-    const pricing = computePlanUnitPrice(pkgKey, extraCompanies, extraUsers);
-
-    // Annual savings estimate vs separate SaaS tools ($90/user or ~9.5k+ TRY stack equivalent)
-    const separateToolCostPerMonth = currentCurrency === "usd"
-      ? (tools * 120 + users * 22 + companies * 80)
-      : (tools * 3200 + users * 650 + companies * 2200);
-    const annualSavings = Math.max(
-      currentCurrency === "usd" ? 1800 : 48000,
-      Math.round((separateToolCostPerMonth - pricing.effectiveMonthly) * 12)
-    );
-
-    return {
-      companies,
-      users,
-      tools,
-      mods,
-      pkgKey,
-      capNames,
-      extraCompanies,
-      extraUsers,
-      pricing,
-      annualSavings
-    };
+    const caps = activeCaps.map(btn => btn.dataset.cap);
+    // The selection is a starting point for a pilot, not a commercial entitlement.
+    let packageId = 3;
+    if (companies >= 6 || users >= 50) packageId = 4;
+    else if (companies === 1 && caps.includes("sector") && !caps.includes("customs")) packageId = 2;
+    else if (companies === 1 && caps.includes("customs") && !caps.includes("sector")) packageId = 1;
+    const pkgKey = [null, "ihracat", "insaat", "holding", "kurumsal"][packageId];
+    return { companies, users, packageId, pkgKey, areas: caps.length };
   }
 
   function updateSimulatorUI() {
@@ -1506,75 +1277,24 @@
     const userOut = document.getElementById("simUsersOut");
     const tierEl = document.getElementById("simTierName");
     const noteEl = document.getElementById("simTierNote");
-    const strikeEl = document.getElementById("simEstStrike");
-    const priceEl = document.getElementById("simEstPrice");
-    const unitEl = document.getElementById("simEstUnit");
-    const subEl = document.getElementById("simEstSub");
-    const savingsEl = document.getElementById("simSavingsVal");
-    const modEl = document.getElementById("simModuleCount");
-    const spec = PRICING_PLANS[res.pkgKey];
-    const anchorPlus = spec.isAnchor ? "+" : "";
+    const areaEl = document.getElementById("simAreaCount");
 
     if (compOut) compOut.textContent = String(res.companies);
     if (userOut) userOut.textContent = String(res.users);
-    if (modEl) modEl.textContent = `${res.mods} / 24`;
+    if (areaEl) areaEl.textContent = `${res.areas}`;
 
-    const [tName, tNote] = spec[currentLang];
+    const tName = t("pkg" + res.packageId + "Title");
+    const tNote = t("pkg" + res.packageId + "Summary");
     if (tierEl) tierEl.textContent = tName;
     if (noteEl) noteEl.textContent = tNote;
-
-    if (!PRICES_PUBLIC) {
-      if (priceEl) priceEl.textContent = currentLang === "en" ? "Quote for your scope" : "Kapsamınıza özel teklif";
-      if (unitEl) unitEl.textContent = "";
-      if (strikeEl) strikeEl.textContent = "";
-      if (subEl) subEl.textContent = quoteNote();
-      if (savingsEl) savingsEl.textContent = "";
-      return;
-    }
-    if (priceEl) priceEl.textContent = `${formatMoney(res.pricing.effectiveMonthly, currentCurrency)}${anchorPlus}`;
-    if (unitEl) unitEl.textContent = currentLang === "en" ? "/ mo" : "/ ay";
-    if (strikeEl) {
-      strikeEl.textContent = res.pricing.effectiveMonthly < res.pricing.standardMonthly
-        ? `${formatMoney(res.pricing.standardMonthly, currentCurrency)}${anchorPlus}`
-        : "";
-    }
-
-    if (subEl) {
-      const parts = [];
-      if (currentBilling === "annual") {
-        const annualTotal = res.pricing.effectiveMonthly * 12;
-        parts.push(
-          currentLang === "en"
-            ? `${formatMoney(annualTotal, currentCurrency)}${anchorPlus}/yr billed upfront`
-            : `Yıllık peşin ${formatMoney(annualTotal, currentCurrency)}${anchorPlus}`
-        );
-      } else {
-        parts.push(currentLang === "en" ? "Monthly billing" : "Aylık ödeme");
-      }
-      if (currentFounding) {
-        parts.push(currentLang === "en" ? "Founding 20 (-30%) applied" : "İlk 20 Kurucu (-%30) uygulandı");
-      }
-      if (res.extraCompanies > 0 || res.extraUsers > 0) {
-        parts.push(
-          currentLang === "en"
-            ? `incl. +${res.extraCompanies} entity / +${res.extraUsers} user overage`
-            : `+${res.extraCompanies} ek şirket / +${res.extraUsers} ek kullanıcı dahil`
-        );
-      }
-      subEl.textContent = parts.join(" · ");
-    }
-
-    if (savingsEl) {
-      savingsEl.textContent = `~${formatMoney(res.annualSavings, currentCurrency)}`;
-    }
   }
 
   let appliedScope = null;
 
-  function trialScopeLine(scope) {
+  function pilotScopeLine(scope) {
     const head = currentLang === "en"
-      ? `10-Day Trial · ${scope.companies} entities, ~${scope.users} users (${scope.mods}/24 modules)`
-      : `10 Gün Deneme · ${scope.companies} şirket, ~${scope.users} kullanıcı (${scope.mods}/24 modül)`;
+      ? `10-Day Guided Pilot · ${scope.companies} entities, ~${scope.users} users`
+      : `10 Günlük Rehberli Pilot · ${scope.companies} şirket, ~${scope.users} kullanıcı`;
     return [head, scope.labels.map(t).join(", ")].filter(Boolean).join(" — ");
   }
 
@@ -1582,7 +1302,7 @@
     if (!appliedScope) return;
     const notes = document.getElementById("notes");
     if (!notes || notes.value.split("\n", 1)[0] !== appliedScope.line) return;
-    const line = trialScopeLine(appliedScope);
+    const line = pilotScopeLine(appliedScope);
     notes.value = line + notes.value.slice(appliedScope.line.length);
     appliedScope.line = line;
   }
@@ -1592,34 +1312,6 @@
     const userEl = document.getElementById("simUsers");
     const capBtns = document.querySelectorAll(".cap-pill");
     const applyBtn = document.getElementById("simApplyBtn");
-    const billBtns = document.querySelectorAll("[data-billing]");
-    const curBtns = document.querySelectorAll("[data-currency]");
-    const foundingChk = document.getElementById("foundingToggle");
-
-    billBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        currentBilling = btn.getAttribute("data-billing") === "monthly" ? "monthly" : "annual";
-        updatePricingUI();
-        updateSimulatorUI();
-      });
-    });
-
-    curBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        currentCurrency = btn.getAttribute("data-currency") === "usd" ? "usd" : "try";
-        currencyManuallySet = true;
-        updatePricingUI();
-        updateSimulatorUI();
-      });
-    });
-
-    if (foundingChk) {
-      foundingChk.addEventListener("change", () => {
-        currentFounding = foundingChk.checked;
-        updatePricingUI();
-        updateSimulatorUI();
-      });
-    }
 
     if (!compEl || !userEl) return;
 
@@ -1636,15 +1328,12 @@
     });
 
     if (applyBtn) {
-      let lastPriceLine = "";
       applyBtn.addEventListener("click", () => {
         const res = computeScopeRecommendation();
         if (!res) return;
         const pkgSelect = document.getElementById("packageSelect");
         const countSelect = document.getElementById("companyCount");
         const notesEl = document.getElementById("notes");
-        const anchorPlus = PRICING_PLANS[res.pkgKey].isAnchor ? "+" : "";
-        const priceStr = `${formatMoney(res.pricing.effectiveMonthly, currentCurrency)}${anchorPlus}/${currentLang === "en" ? "mo" : "ay"}`;
 
         if (pkgSelect) pkgSelect.value = res.pkgKey;
         if (countSelect) {
@@ -1654,33 +1343,21 @@
           else countSelect.value = "15+";
         }
         if (notesEl) {
-          const cycleLbl = currentBilling === "annual"
-            ? (currentLang === "en" ? "Annual (2 months free)" : "Yıllık (2 ay hediye)")
-            : (currentLang === "en" ? "Monthly" : "Aylık");
-          const foundingLbl = currentFounding ? (currentLang === "en" ? " · Founding 20 (-30%)" : " · Kurucu 20 (-%30)") : "";
-          const prefix = currentLang === "en"
-            ? `10-Day Trial (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} entities, ~${res.users} users (${res.mods}/24 modules)`
-            : `10 Gün Deneme (${priceStr} · ${cycleLbl}${foundingLbl}): ${res.companies} şirket, ~${res.users} kullanıcı (${res.mods}/24 modül)`;
           // Preserve the exact selection applied to the form, even if controls later change.
-          const previous = appliedScope?.line || lastPriceLine;
+          const previous = appliedScope?.line;
           const lines = notesEl.value.split("\n");
           if (previous && lines[0] === previous) lines.shift();
-          if (PRICES_PUBLIC) {
-            lastPriceLine = res.capNames.length ? `${prefix} — ${res.capNames.join(", ")}` : prefix;
-          } else {
-            const labels = Array.from(capBtns)
-              .filter(btn => btn.classList.contains("is-active"))
-              .map(btn => btn.dataset.i18n);
-            appliedScope = { companies: res.companies, users: res.users, mods: res.mods, labels };
-            appliedScope.line = trialScopeLine(appliedScope);
-          }
+          const labels = Array.from(capBtns)
+            .filter(btn => btn.classList.contains("is-active"))
+            .map(btn => btn.dataset.i18n);
+          appliedScope = { companies: res.companies, users: res.users, labels };
+          appliedScope.line = pilotScopeLine(appliedScope);
           const notes = lines.join("\n");
-          notesEl.value = (appliedScope?.line || lastPriceLine) + (notes ? "\n" + notes : "");
+          notesEl.value = appliedScope.line + (notes ? "\n" + notes : "");
         }
       });
     }
 
-    updatePricingUI();
     updateSimulatorUI();
   }
 
@@ -1859,9 +1536,6 @@
     if (langBtn) {
       langBtn.addEventListener("click", () => {
         currentLang = currentLang === "tr" ? "en" : "tr";
-        if (!currencyManuallySet) {
-          currentCurrency = currentLang === "en" ? "usd" : "try";
-        }
         try {
           localStorage.setItem(STORAGE_KEY, currentLang);
         } catch {
@@ -2027,16 +1701,12 @@
       const notesVal = document.getElementById("notes").value.trim();
 
       const lines = [
-        t("trialSubject"),
+        t("pilotSubject"),
         "----------------------------------------",
         `${currentLang === "en" ? "Full Name" : "Ad Soyad"}: ${fullName}`,
         `${currentLang === "en" ? "Work Email" : "Kurumsal E-posta"}: ${workEmail}`,
         `${currentLang === "en" ? "Company" : "Şirket / Holding"}: ${companyName}`,
         `${currentLang === "en" ? "Selected Plan" : "Seçilen Paket"}: ${pkgLabel}`,
-        ...(PRICES_PUBLIC ? [
-          `${currentLang === "en" ? "Billing" : "Ödeme Dönemi"}: ${currentBilling === "annual" ? (currentLang === "en" ? "Annual (2 months free)" : "Yıllık (2 ay hediye)") : (currentLang === "en" ? "Monthly" : "Aylık")} (${currentCurrency.toUpperCase()})`,
-          `${currentLang === "en" ? "Founding 20 (-30%)" : "İlk 20 Kurucu (-%30)"}: ${currentFounding ? (currentLang === "en" ? "Requested" : "Evet (12 ay sabit fiyat)") : (currentLang === "en" ? "No" : "Hayır")}`
-        ] : []),
         `${currentLang === "en" ? "Entities" : "Şirket Sayısı"}: ${countVal}`
       ];
       if (notesVal) {
@@ -2046,7 +1716,7 @@
 
       if (copyStatus) copyStatus.hidden = true;
       summaryPre.textContent = summaryText;
-      const subject = encodeURIComponent(t("trialSubject") + " — " + companyName);
+      const subject = encodeURIComponent(t("pilotSubject") + " — " + companyName);
       mailtoBtn.href = "mailto:info@opselix.com?subject=" + subject + "&body=" + encodeURIComponent(summaryText);
     }
 

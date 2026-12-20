@@ -1865,7 +1865,7 @@ section[id] {
 
 .sim-metrics {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
 }
 
@@ -2708,17 +2708,6 @@ section[id] {
     height: auto;
   }
 }
-
-/* Lansman: fiyatlar gizli (app.js PRICES_PUBLIC=false) */
-body.prices-hidden .seg-group:has([data-billing]),
-body.prices-hidden .seg-group:has([data-currency]),
-body.prices-hidden .founding-switch input,
-body.prices-hidden .pricing-strike,
-body.prices-hidden .pricing-unit,
-body.prices-hidden .sim-price-strike,
-body.prices-hidden .sim-price-unit,
-body.prices-hidden .sim-metric:has(#simSavingsVal) { display: none !important; }
-body.prices-hidden .pricing-amount { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
 
 /* App Store and CRM walkthrough */
 .hero-header .hero-ctas { margin-bottom: 10px; }
