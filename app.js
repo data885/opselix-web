@@ -1032,6 +1032,20 @@
   } catch {
     // Ignore storage restriction
   }
+  // Short addresses (/en/, /tr/) and ad links carry the language as ?lang=; it wins over the saved choice.
+  try {
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    if (urlLang === "en" || urlLang === "tr") {
+      currentLang = urlLang;
+      try {
+        localStorage.setItem(STORAGE_KEY, urlLang);
+      } catch {
+        // Ignore storage restriction
+      }
+    }
+  } catch {
+    // Ignore unsupported URL API
+  }
 
   let currentCategory = "all";
   let currentFlowStep = 0;
@@ -2014,12 +2028,167 @@
       }
 
       refreshDraft();
+      if (LEAD_FORM_KEY) {
+        sendLead();
+        return;
+      }
+      showDraft();
+    });
+
+    function showDraft() {
       form.hidden = true;
       successBox.hidden = false;
       const heading = successBox.querySelector("h3");
       heading.setAttribute("tabindex", "-1");
       heading.focus();
-    });
+    }
+
+    // Server delivery through the ERP's keyed web-form endpoint (origin-bound public key).
+    // While LEAD_FORM_KEY is empty the form keeps the e-mail draft flow unchanged.
+    // Before setting the key, update the form sentence in gizlilik.html: data then leaves the device.
+    const LEAD_ENDPOINT = "https://crmalmita.com/api/acik/lead";
+    const LEAD_FORM_KEY = "";
+    const SENT_TEXT = {
+      tr: {
+        submit: "Talebi gönder",
+        sending: "Talebiniz gönderiliyor…",
+        title: "Talebiniz bize ulaştı",
+        body: "Yazdığınız e-posta adresinden size döneceğiz. Beklerken web demosunu açabilirsiniz.",
+        demo: "Web demosunu aç",
+        again: "Yeni talep yaz",
+        notice: "Gönder’e bastığınızda bu bilgiler talebinizi yanıtlamak için Opselix’e iletilir.",
+        privacy: "Gizlilik",
+        failed: "Talep gönderilemedi. Aşağıdaki e-posta taslağıyla iletebilirsiniz."
+      },
+      en: {
+        submit: "Send request",
+        sending: "Sending your request…",
+        title: "We received your request",
+        body: "We will reply to the email address you entered. Meanwhile you can open the web demo.",
+        demo: "Open the web demo",
+        again: "Write a new request",
+        notice: "When you press Send, these details are sent to Opselix so we can answer your request.",
+        privacy: "Privacy",
+        failed: "The request could not be sent. You can send it with the email draft below."
+      }
+    };
+    const sentText = (key) => (SENT_TEXT[currentLang] || SENT_TEXT.tr)[key];
+    const submitBtn = form.querySelector('button[type="submit"]');
+    let sentBox = null;
+    let honeypot = null;
+    let noticeEl = null;
+
+    function renderSentTexts() {
+      if (!LEAD_FORM_KEY) return;
+      if (submitBtn && !submitBtn.disabled) submitBtn.textContent = sentText("submit");
+      if (noticeEl) {
+        noticeEl.textContent = sentText("notice") + " ";
+        const link = document.createElement("a");
+        link.href = "/gizlilik.html";
+        link.textContent = sentText("privacy");
+        noticeEl.appendChild(link);
+      }
+      if (sentBox) {
+        sentBox.querySelector("h3").textContent = sentText("title");
+        sentBox.querySelector("p").textContent = sentText("body");
+        sentBox.querySelector("a").textContent = sentText("demo");
+        sentBox.querySelector("button").textContent = sentText("again");
+      }
+    }
+
+    if (LEAD_FORM_KEY && submitBtn) {
+      // The shared translator would put the draft label back; this button is rendered here instead.
+      submitBtn.removeAttribute("data-i18n");
+      honeypot = document.createElement("input");
+      honeypot.type = "text";
+      honeypot.name = "website_hp";
+      honeypot.tabIndex = -1;
+      honeypot.autocomplete = "off";
+      honeypot.setAttribute("aria-hidden", "true");
+      honeypot.style.cssText = "position:absolute;left:-9999px;width:1px;height:1px;opacity:0";
+      form.appendChild(honeypot);
+      noticeEl = document.createElement("p");
+      noticeEl.className = "field-hint";
+      submitBtn.insertAdjacentElement("afterend", noticeEl);
+      sentBox = document.createElement("div");
+      sentBox.className = "form-success";
+      sentBox.hidden = true;
+      sentBox.setAttribute("role", "status");
+      const sentTitle = document.createElement("h3");
+      sentTitle.setAttribute("tabindex", "-1");
+      const sentBody = document.createElement("p");
+      const sentDemo = document.createElement("a");
+      sentDemo.className = "btn btn-primary";
+      sentDemo.href = "https://demo.opselix.com/";
+      sentDemo.target = "_blank";
+      sentDemo.rel = "noopener noreferrer";
+      const sentAgain = document.createElement("button");
+      sentAgain.type = "button";
+      sentAgain.className = "btn-link";
+      sentAgain.addEventListener("click", () => {
+        sentBox.hidden = true;
+        form.reset();
+        form.hidden = false;
+        document.getElementById("fullName")?.focus();
+      });
+      sentBox.append(sentTitle, sentBody, sentDemo, sentAgain);
+      successBox.insertAdjacentElement("afterend", sentBox);
+      renderSentTexts();
+    }
+
+    async function sendLead() {
+      if (submitBtn.disabled) return;
+      submitBtn.disabled = true;
+      submitBtn.setAttribute("aria-busy", "true");
+      submitBtn.textContent = sentText("sending");
+      if (liveRegion) liveRegion.textContent = sentText("sending");
+      let delivered = false;
+      const abort = typeof AbortController === "function" ? new AbortController() : null;
+      const timer = abort ? window.setTimeout(() => abort.abort(), 12000) : 0;
+      try {
+        const res = await fetch(LEAD_ENDPOINT, {
+          method: "POST",
+          mode: "cors",
+          credentials: "omit",
+          headers: { "Content-Type": "application/json", "X-Form-Anahtar": LEAD_FORM_KEY },
+          body: JSON.stringify({
+            yetkili: document.getElementById("fullName").value.trim(),
+            firma: document.getElementById("companyName").value.trim(),
+            eposta: document.getElementById("workEmail").value.trim(),
+            mesaj: summaryPre.textContent || "",
+            modul: "opselix.com",
+            kaynak_sayfa: window.location.href.slice(0, 300),
+            website_hp: honeypot ? honeypot.value : ""
+          }),
+          signal: abort ? abort.signal : undefined
+        });
+        delivered = res.ok && (await res.json()).ok === true;
+      } catch {
+        delivered = false;
+      }
+      if (timer) window.clearTimeout(timer);
+      submitBtn.disabled = false;
+      submitBtn.removeAttribute("aria-busy");
+      submitBtn.textContent = sentText("submit");
+      if (!delivered) {
+        // Nothing reached the server: keep the request with the visitor as an e-mail draft.
+        showDraft();
+        if (liveRegion) liveRegion.textContent = sentText("failed");
+        return;
+      }
+      if (liveRegion) liveRegion.textContent = sentText("title");
+      form.hidden = true;
+      sentBox.hidden = false;
+      sentBox.querySelector("h3").focus();
+      // Hook for conversion tags added later; carries no personal data.
+      try {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "generate_lead", form: "opselix_trial" });
+        window.dispatchEvent(new CustomEvent("opselix:lead"));
+      } catch {
+        // Ignore analytics errors
+      }
+    }
 
     function refreshDraft() {
       const fullName = document.getElementById("fullName").value.trim();
@@ -2057,6 +2226,7 @@
     // Refresh generated text after translated labels and plan options change.
     document.getElementById("langToggle")?.addEventListener("click", () => {
       if (!successBox.hidden) refreshDraft();
+      renderSentTexts();
       controls.forEach(el => { if (touched.get(el)) syncControl(el, false); });
       if (liveRegion) liveRegion.textContent = "";
     });
@@ -2066,6 +2236,7 @@
       form.hidden = false;
       summaryPre.textContent = "";
       mailtoBtn.href = "mailto:info@opselix.com";
+      if (sentBox) sentBox.hidden = true;
       if (liveRegion) liveRegion.textContent = "";
     }
 
