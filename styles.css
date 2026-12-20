@@ -298,6 +298,9 @@ a {
 .menu-bars::after { top: 6px; }
 
 .mobile-drawer {
+  max-height: calc(100vh - var(--header-h) - 1px);
+  max-height: calc(100dvh - var(--header-h) - 1px);
+  overflow-y: auto;
   background: var(--emerald-980);
   border-top: 1px solid rgba(94, 242, 200, 0.14);
   padding-block: 16px 24px;
