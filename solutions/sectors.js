@@ -34,7 +34,7 @@ for (const card of cards) {
 }
 
 function current() {
-  const target = location.hash === '#video' && short ? '#' + short.dataset.example : location.hash;
+  const target = (!location.hash || location.hash === '#video') && short ? '#' + short.dataset.example : location.hash;
   return cards.find(card => '#' + card.id === target) || cards[0];
 }
 function showSector() {
