@@ -100,3 +100,4 @@ button{font:inherit;cursor:pointer;background:none;color:inherit;border:1px soli
 .tried .try:hover{background:#d1f6e7}
 .changed{border-radius:8px;background:#d9f9ee;box-shadow:0 0 0 5px #d9f9ee}
 .changed dd{color:#024f3f}
+.pilot { margin: 2rem 0 .6rem; font-size: clamp(1.25rem, 4vw, 1.75rem); line-height: 1.25; overflow-wrap: anywhere; }
