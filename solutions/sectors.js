@@ -45,7 +45,7 @@ function showSector() {
     if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   });
-  document.querySelectorAll('nav [hreflang]').forEach(link => {
+  document.querySelectorAll('header nav [hreflang]').forEach(link => {
     const language = link.getAttribute('hreflang');
     const sameVideo = (active.id === 'stock' && ['ar', 'en'].includes(language)) ||
       (active.id === 'export' && language === 'az');
