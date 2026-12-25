@@ -50,7 +50,7 @@
       scopeIhracat: "İhracat A.Ş.",
       deckTabsAria: "Opselix modül görünümleri",
       dt0Title: "Kurucu Kokpiti",
-      dt0Sub: "Özet, risk & 3D Villa",
+      dt0Sub: "Özet, risk & YZ",
       dt1Title: "CRM & 24 Modül",
       dt1Sub: "Birleşik navigasyon",
       dt2Title: "Görselli Belge OCR",
@@ -98,7 +98,7 @@
         "Yapay zekâ ve otomasyon dışarıdan eklenmiş yama değil; rol ve şirket sınırlarını koruyarak Opselix çekirdeğinin içinde çalışır.",
       b1Tag: "01 · JARVIS YZ & 3D KURUCU VİLLASI",
       b1Pill: "Rol İzolasyonlu",
-      b1Title: "Şirket Verilerinize Doğal Dilde Sorun, 3D Kurucu Villası'ndan Yönetin",
+      b1Title: "Her Ekranda Hazır YZ: Sorun, Söyleyin veya Fotoğraf Çekin",
       b1Desc:
         "Jarvis sesli ve yazılı asistan, kullanıcının yalnızca yetkili olduğu şirket ve modüllerden canlı yanıt üretir. Aşağıdaki örnek sorulardan birine dokunup etkileşimi deneyin:",
       b1PromptsAria: "Örnek Jarvis komutları",
@@ -216,7 +216,7 @@
       pkg4Summary: "Kendi bulut ortamında tam veri hakimiyeti, özel entegrasyon ve BYOK şifreleme isteyen holdingler için.",
       pkg4F1: "Holding paketindeki tüm 24 modül & sınırsız BYOK YZ",
       pkg4F2: "Dedicated sunucu / izole veritabanı & anahtar yönetimi",
-      pkg4F3: "Mevcut ERP/Excel veri göçü & 3D Kurucu Villası",
+      pkg4F3: "Mevcut ERP/Excel veri göçü & VIP 3D Yönetici Odası (Opsiyonel Eklenti)",
       pkg4F4: "Öncelikli SLA destek ve ekip içi canlı onboarding",
       pkgCtaTrial: "10 Gün Ücretsiz Dene",
       pkgCtaEnterprise: "Özel Kurulum Planla",
@@ -354,7 +354,7 @@
       scopeIhracat: "Export Co.",
       deckTabsAria: "Opselix module views",
       dt0Title: "Founder Cockpit",
-      dt0Sub: "Summary, risk & 3D Villa",
+      dt0Sub: "Summary, risk & AI",
       dt1Title: "CRM & 24 Modules",
       dt1Sub: "Unified navigation",
       dt2Title: "Visual Document OCR",
@@ -402,7 +402,7 @@
         "AI and automation aren't bolted on — they execute inside Opselix's core permission and company-isolation rules.",
       b1Tag: "01 · JARVIS AI & 3D FOUNDER VILLA",
       b1Pill: "Role-Scoped",
-      b1Title: "Ask Your Data in Natural Language, Command From the 3D Founder Villa",
+      b1Title: "Always-On AI: Ask, Speak, or Snap a Photo on Any Screen",
       b1Desc:
         "Jarvis voice and text AI answers strictly from the companies and modules your role allows. Tap a sample query below to test:",
       b1PromptsAria: "Sample Jarvis prompts",
@@ -520,7 +520,7 @@
       pkg4Summary: "For enterprises requiring dedicated infrastructure, assisted data migration, custom SLA, and BYOK encryption.",
       pkg4F1: "All 24 Modules + Unlimited BYOK AI Keys",
       pkg4F2: "Dedicated Server / Isolated DB & Key Ownership",
-      pkg4F3: "Legacy ERP/Excel Migration & Custom 3D Villa",
+      pkg4F3: "Legacy ERP/Excel Migration & VIP 3D Executive Suite (Optional Add-on)",
       pkg4F4: "Priority SLA Support & Live Team Onboarding",
       pkgCtaTrial: "Start 10-Day Free Trial",
       pkgCtaEnterprise: "Plan Custom Deployment",
@@ -1008,7 +1008,7 @@
     { id: 21, cat: "ai", video: "assets/moduller/opselix-belgeler.mp4", dur: 30, tr: ["Belgeler & Akıllı OCR", "Klasör arşivi, kameradan belge tarama ve görsel YZ ile kalem okuma."], en: ["Documents & Smart OCR", "Structured folders, mobile scanning, and vision AI line-item extraction."] },
     { id: 22, cat: "ai", video: "assets/moduller/opselix-kilavuz.mp4", dur: 29, tr: ["Kılavuz & Sunum Stüdyosu", "Canlı ERP verileriyle beslenen markalı PDF ve PPTX sunum üretimi."], en: ["Guide & Presentation Studio", "Branded PDF and PPTX board decks populated from live ERP records."] },
     { id: 23, cat: "ai", video: "assets/moduller/opselix-ayarlar.mp4", dur: 28, tr: ["İş Akışı, 7/24 E-posta & WA", "Kural motoru, e-Belge, 7/24 planlı marka e-postası ve WhatsApp."], en: ["Workflows, 24/7 Email & WA", "Rule automation, e-Docs, 24/7 scheduled brand email & WhatsApp."] },
-    { id: 24, cat: "ai", tr: ["Jarvis YZ & 3D Villa", "Sesli/yazılı ERP asistanı, rol izolasyonlu yanıtlar ve 3D yönetici villası."], en: ["Jarvis AI & 3D Villa", "Voice/text ERP assistant, role-scoped answers, and 3D executive villa."] }
+    { id: 24, cat: "ai", tr: ["Opselix YZ Asistan · Ses & Foto", "Her ekrandan sesle veya fotoğraf çekerek fatura, fiş, teklif ve cari taslağı oluşturma."], en: ["Opselix AI Assistant · Voice & Photo", "Always-on assistant to draft invoices, receipts, quotes, and contacts by voice or photo."] }
   ];
 
   const CAT_LABELS = {
