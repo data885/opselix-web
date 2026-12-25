@@ -985,29 +985,29 @@
   };
 
   const MODULES = [
-    { id: 1, cat: "ai", tr: ["Pano & Rapor Tasarımcısı", "Kurucu Ofisi, canlı KPI kartları, takvim ve kodsuz özel rapor oluşturucu."], en: ["Cockpit & Report Designer", "Founder Office, live KPI tiles, calendar, and no-code custom report builder."] },
-    { id: 2, cat: "sales", tr: ["CRM & Fuar Analizi", "Fırsat hunisi, fuar ROI analizi, veri sağlığı skoru ve web formları."], en: ["CRM & Exhibition Analytics", "Deal pipeline, trade-show ROI, contact hygiene scoring, and web forms."] },
-    { id: 3, cat: "sales", tr: ["Satış, İhracat & POS", "Teklif, proforma, ihracat kârlılık analizi ve vardiya tabanlı POS."], en: ["Sales, Export & POS", "Quotes, proformas, export margin modeling, and shift-based POS."] },
-    { id: 4, cat: "ops", tr: ["Satınalma", "Sipariş onayları, tedarikçi fiyat geçmişi ve teslimat takibi."], en: ["Purchasing", "Purchase order approvals, vendor price history, and receipt tracking."] },
-    { id: 5, cat: "ops", tr: ["Stok & Barkod WMS", "QR/barkod okuma, depo raf transferi ve çoklu fiyat katalogları."], en: ["Inventory & Barcode WMS", "QR/barcode scanning, warehouse bin transfers, and multi-tier catalogs."] },
-    { id: 6, cat: "ops", tr: ["Üretim & MRP", "Çok seviyeli reçeteler, malzeme ihtiyaç planı ve iş merkezi kapasitesi."], en: ["Production & MRP", "Multi-level BOMs, material requirements planning, and work-center capacity."] },
-    { id: 7, cat: "finance", tr: ["Konsolide Finans & CBAM", "Grup bilançosu, nakit akışı, çek/senet, banka mutabakatı ve AB CBAM."], en: ["Consolidated Finance & CBAM", "Group balance sheet, cashflow, checks/notes, bank recon, and EU CBAM."] },
-    { id: 8, cat: "sector", tr: ["İnşaat & Hakediş", "Şantiye projeleri, taşeron hakedişleri, maliyet ve parsel renderları."], en: ["Construction & Progress Billing", "Site projects, subcontractor progress billing, cost tracking, and renders."] },
-    { id: 9, cat: "sector", tr: ["Gayrimenkul & Değerleme", "Ünite portföyü, satış matrisi, piyasa emsal analizi ve değerleme."], en: ["Real Estate & Valuation", "Unit inventory, interactive sales matrix, market comps, and appraisals."] },
-    { id: 10, cat: "finance", tr: ["Personel & Öz-Servis", "Çalışan kartları, puantaj, izin/bordro öz-servis portalı."], en: ["HR & Employee Self-Service", "Staff records, timesheets, leave requests, and payroll self-service."] },
-    { id: 11, cat: "sector", tr: ["Filo & Yakıt/KKEG", "Araç rota, yakıt tüketimi, bakım maliyeti ve vergi KKEG ayrımı."], en: ["Fleet & Fuel/KKEG", "Vehicle routes, fuel logs, operating costs, and tax disallowance tracking."] },
-    { id: 12, cat: "sector", tr: ["Atık Yönetimi & Karbon", "Akıllı konteyner haritası, toplama rotası ve karbon kokpiti."], en: ["Waste & Carbon Cockpit", "Smart container map, collection routes, and corporate emissions tracking."] },
-    { id: 13, cat: "ops", tr: ["Gümrük & Dış Ticaret", "GTİP, beyanname, konşimento, menşe belgesi ve akreditif takibi."], en: ["Customs & Foreign Trade", "HS/GTIP codes, customs entries, bills of lading, origin certs, and LCs."] },
-    { id: 14, cat: "ops", tr: ["Kalite & DÖF", "Uygunsuzluk kayıtları, DÖF aksiyonları, denetim ve kalibrasyon."], en: ["Quality & CAPA", "Non-conformance logs, corrective actions, audits, and device calibration."] },
-    { id: 15, cat: "finance", tr: ["İSG (İş Sağlığı)", "Risk değerlendirme, eğitim kayıtları, kaza/ramak kala ve KKD zimmeti."], en: ["HSE (Health & Safety)", "Risk assessments, safety training, incident/near-miss logs, and PPE."] },
-    { id: 16, cat: "ops", tr: ["Bakım & İş Emri", "Varlık sicili, periyodik bakım planı, iş emirleri ve yedek parça."], en: ["Maintenance & Work Orders", "Asset registry, preventive schedules, work orders, and spare parts."] },
-    { id: 17, cat: "sales", tr: ["Tedarik & Portal", "Satınalma talepleri, çoklu teklif toplama ve tedarikçi portalı."], en: ["Sourcing & Supplier Portal", "Requisitions, competitive RFQs, and external vendor response portal."] },
-    { id: 18, cat: "sector", tr: ["Çevrimdışı Saha (PWA)", "Bağlantısız ortamda servis formu, imza ve otomatik senkronizasyon."], en: ["Offline Field Service (PWA)", "Field tickets, digital signatures, and background sync without signal."] },
-    { id: 19, cat: "finance", tr: ["KVKK & VERBİS Uyumu", "Aydınlatma, açık rıza, VERBİS envanteri ve güvenli anonimleştirme."], en: ["KVKK / GDPR Compliance", "Consents, disclosure texts, VERBIS inventory, and safe anonymization."] },
-    { id: 20, cat: "sales", tr: ["Sosyal Medya Planı", "Çok kanallı kurumsal içerik takvimi ve marka yayın planlaması."], en: ["Social Media Planner", "Multi-channel corporate content calendar and brand campaign scheduling."] },
-    { id: 21, cat: "ai", tr: ["Belgeler & Akıllı OCR", "Klasör arşivi, kameradan belge tarama ve görsel YZ ile kalem okuma."], en: ["Documents & Smart OCR", "Structured folders, mobile scanning, and vision AI line-item extraction."] },
-    { id: 22, cat: "ai", tr: ["Kılavuz & Sunum Stüdyosu", "Canlı ERP verileriyle beslenen markalı PDF ve PPTX sunum üretimi."], en: ["Guide & Presentation Studio", "Branded PDF and PPTX board decks populated from live ERP records."] },
-    { id: 23, cat: "ai", tr: ["İş Akışı, 7/24 E-posta & WA", "Kural motoru, e-Belge, 7/24 planlı marka e-postası ve WhatsApp."], en: ["Workflows, 24/7 Email & WA", "Rule automation, e-Docs, 24/7 scheduled brand email & WhatsApp."] },
+    { id: 1, cat: "ai", video: "assets/moduller/opselix-pano.mp4", dur: 38, tr: ["Pano & Rapor Tasarımcısı", "Kurucu Ofisi, canlı KPI kartları, takvim ve kodsuz özel rapor oluşturucu."], en: ["Cockpit & Report Designer", "Founder Office, live KPI tiles, calendar, and no-code custom report builder."] },
+    { id: 2, cat: "sales", video: "assets/moduller/opselix-crm.mp4", dur: 39, tr: ["CRM & Fuar Analizi", "Fırsat hunisi, fuar ROI analizi, veri sağlığı skoru ve web formları."], en: ["CRM & Exhibition Analytics", "Deal pipeline, trade-show ROI, contact hygiene scoring, and web forms."] },
+    { id: 3, cat: "sales", video: "assets/moduller/opselix-satis.mp4", dur: 37, tr: ["Satış, İhracat & POS", "Teklif, proforma, ihracat kârlılık analizi ve vardiya tabanlı POS."], en: ["Sales, Export & POS", "Quotes, proformas, export margin modeling, and shift-based POS."] },
+    { id: 4, cat: "ops", video: "assets/moduller/opselix-satinalma.mp4", dur: 31, tr: ["Satınalma", "Sipariş onayları, tedarikçi fiyat geçmişi ve teslimat takibi."], en: ["Purchasing", "Purchase order approvals, vendor price history, and receipt tracking."] },
+    { id: 5, cat: "ops", video: "assets/moduller/opselix-stok.mp4", dur: 30, tr: ["Stok & Barkod WMS", "QR/barkod okuma, depo raf transferi ve çoklu fiyat katalogları."], en: ["Inventory & Barcode WMS", "QR/barcode scanning, warehouse bin transfers, and multi-tier catalogs."] },
+    { id: 6, cat: "ops", video: "assets/moduller/opselix-uretim.mp4", dur: 31, tr: ["Üretim & MRP", "Çok seviyeli reçeteler, malzeme ihtiyaç planı ve iş merkezi kapasitesi."], en: ["Production & MRP", "Multi-level BOMs, material requirements planning, and work-center capacity."] },
+    { id: 7, cat: "finance", video: "assets/moduller/opselix-finans.mp4", dur: 35, tr: ["Konsolide Finans & CBAM", "Grup bilançosu, nakit akışı, çek/senet, banka mutabakatı ve AB CBAM."], en: ["Consolidated Finance & CBAM", "Group balance sheet, cashflow, checks/notes, bank recon, and EU CBAM."] },
+    { id: 8, cat: "sector", video: "assets/moduller/opselix-insaat.mp4", dur: 37, tr: ["İnşaat & Hakediş", "Şantiye projeleri, taşeron hakedişleri, maliyet ve parsel renderları."], en: ["Construction & Progress Billing", "Site projects, subcontractor progress billing, cost tracking, and renders."] },
+    { id: 9, cat: "sector", video: "assets/moduller/opselix-gayrimenkul.mp4", dur: 34, tr: ["Gayrimenkul & Değerleme", "Ünite portföyü, satış matrisi, piyasa emsal analizi ve değerleme."], en: ["Real Estate & Valuation", "Unit inventory, interactive sales matrix, market comps, and appraisals."] },
+    { id: 10, cat: "finance", video: "assets/moduller/opselix-personel.mp4", dur: 35, tr: ["Personel & Öz-Servis", "Çalışan kartları, puantaj, izin/bordro öz-servis portalı."], en: ["HR & Employee Self-Service", "Staff records, timesheets, leave requests, and payroll self-service."] },
+    { id: 11, cat: "sector", video: "assets/moduller/opselix-filo.mp4", dur: 30, tr: ["Filo & Yakıt/KKEG", "Araç rota, yakıt tüketimi, bakım maliyeti ve vergi KKEG ayrımı."], en: ["Fleet & Fuel/KKEG", "Vehicle routes, fuel logs, operating costs, and tax disallowance tracking."] },
+    { id: 12, cat: "sector", video: "assets/moduller/opselix-atik.mp4", dur: 29, tr: ["Atık Yönetimi & Karbon", "Akıllı konteyner haritası, toplama rotası ve karbon kokpiti."], en: ["Waste & Carbon Cockpit", "Smart container map, collection routes, and corporate emissions tracking."] },
+    { id: 13, cat: "ops", video: "assets/moduller/opselix-gumruk.mp4", dur: 31, tr: ["Gümrük & Dış Ticaret", "GTİP, beyanname, konşimento, menşe belgesi ve akreditif takibi."], en: ["Customs & Foreign Trade", "HS/GTIP codes, customs entries, bills of lading, origin certs, and LCs."] },
+    { id: 14, cat: "ops", video: "assets/moduller/opselix-kalite.mp4", dur: 29, tr: ["Kalite & DÖF", "Uygunsuzluk kayıtları, DÖF aksiyonları, denetim ve kalibrasyon."], en: ["Quality & CAPA", "Non-conformance logs, corrective actions, audits, and device calibration."] },
+    { id: 15, cat: "finance", video: "assets/moduller/opselix-isg.mp4", dur: 29, tr: ["İSG (İş Sağlığı)", "Risk değerlendirme, eğitim kayıtları, kaza/ramak kala ve KKD zimmeti."], en: ["HSE (Health & Safety)", "Risk assessments, safety training, incident/near-miss logs, and PPE."] },
+    { id: 16, cat: "ops", video: "assets/moduller/opselix-bakim.mp4", dur: 27, tr: ["Bakım & İş Emri", "Varlık sicili, periyodik bakım planı, iş emirleri ve yedek parça."], en: ["Maintenance & Work Orders", "Asset registry, preventive schedules, work orders, and spare parts."] },
+    { id: 17, cat: "sales", video: "assets/moduller/opselix-tedarik.mp4", dur: 29, tr: ["Tedarik & Portal", "Satınalma talepleri, çoklu teklif toplama ve tedarikçi portalı."], en: ["Sourcing & Supplier Portal", "Requisitions, competitive RFQs, and external vendor response portal."] },
+    { id: 18, cat: "sector", video: "assets/moduller/opselix-saha.mp4", dur: 29, tr: ["Çevrimdışı Saha (PWA)", "Bağlantısız ortamda servis formu, imza ve otomatik senkronizasyon."], en: ["Offline Field Service (PWA)", "Field tickets, digital signatures, and background sync without signal."] },
+    { id: 19, cat: "finance", video: "assets/moduller/opselix-kvkk.mp4", dur: 29, tr: ["KVKK & VERBİS Uyumu", "Aydınlatma, açık rıza, VERBİS envanteri ve güvenli anonimleştirme."], en: ["KVKK / GDPR Compliance", "Consents, disclosure texts, VERBIS inventory, and safe anonymization."] },
+    { id: 20, cat: "sales", video: "assets/moduller/opselix-sosyal.mp4", dur: 27, tr: ["Sosyal Medya Planı", "Çok kanallı kurumsal içerik takvimi ve marka yayın planlaması."], en: ["Social Media Planner", "Multi-channel corporate content calendar and brand campaign scheduling."] },
+    { id: 21, cat: "ai", video: "assets/moduller/opselix-belgeler.mp4", dur: 30, tr: ["Belgeler & Akıllı OCR", "Klasör arşivi, kameradan belge tarama ve görsel YZ ile kalem okuma."], en: ["Documents & Smart OCR", "Structured folders, mobile scanning, and vision AI line-item extraction."] },
+    { id: 22, cat: "ai", video: "assets/moduller/opselix-kilavuz.mp4", dur: 29, tr: ["Kılavuz & Sunum Stüdyosu", "Canlı ERP verileriyle beslenen markalı PDF ve PPTX sunum üretimi."], en: ["Guide & Presentation Studio", "Branded PDF and PPTX board decks populated from live ERP records."] },
+    { id: 23, cat: "ai", video: "assets/moduller/opselix-ayarlar.mp4", dur: 28, tr: ["İş Akışı, 7/24 E-posta & WA", "Kural motoru, e-Belge, 7/24 planlı marka e-postası ve WhatsApp."], en: ["Workflows, 24/7 Email & WA", "Rule automation, e-Docs, 24/7 scheduled brand email & WhatsApp."] },
     { id: 24, cat: "ai", tr: ["Jarvis YZ & 3D Villa", "Sesli/yazılı ERP asistanı, rol izolasyonlu yanıtlar ve 3D yönetici villası."], en: ["Jarvis AI & 3D Villa", "Voice/text ERP assistant, role-scoped answers, and 3D executive villa."] }
   ];
 
@@ -1293,6 +1293,37 @@
     });
   }
 
+  function openVideoModal(src, title, poster) {
+    const videoDialog = document.getElementById("videoDialog");
+    const previewVideo = document.getElementById("previewVideo");
+    const videoDialogTitle = document.getElementById("videoDialogTitle");
+    if (!videoDialog || !previewVideo) return;
+    if (videoDialogTitle && title) videoDialogTitle.textContent = title;
+    previewVideo.poster = poster || "";
+    if (previewVideo.getAttribute("src") !== src) {
+      previewVideo.src = src;
+      previewVideo.load();
+    }
+    if (typeof videoDialog.showModal === "function") {
+      if (!videoDialog.open) videoDialog.showModal();
+    }
+    previewVideo.play().catch(() => {});
+  }
+
+  function buildPlayIcon() {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 16 16");
+    svg.setAttribute("width", "12");
+    svg.setAttribute("height", "12");
+    svg.setAttribute("aria-hidden", "true");
+    const path = document.createElementNS(ns, "path");
+    path.setAttribute("d", "M4 2.8v10.4L13 8 4 2.8z");
+    path.setAttribute("fill", "currentColor");
+    svg.appendChild(path);
+    return svg;
+  }
+
   // 3. Modules Renderer (Compact Odoo-style icon tiles)
   function renderModules() {
     const grid = document.getElementById("modulesGrid");
@@ -1340,6 +1371,30 @@
       p.textContent = desc;
 
       card.append(head, h3, p);
+
+      if (mod.video) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "module-video-btn";
+        btn.appendChild(buildPlayIcon());
+
+        const label = document.createElement("span");
+        label.textContent = currentLang === "en" ? "Watch video" : "Tanıtımı izle";
+        btn.appendChild(label);
+
+        if (mod.dur) {
+          const dur = document.createElement("span");
+          dur.className = "module-video-dur";
+          dur.textContent = currentLang === "en" ? `${mod.dur}s` : `${mod.dur} sn`;
+          btn.appendChild(dur);
+        }
+
+        btn.addEventListener("click", () => {
+          openVideoModal(mod.video, `${title} — Opselix`, "");
+        });
+        card.appendChild(btn);
+      }
+
       frag.appendChild(card);
     });
 
@@ -1822,9 +1877,7 @@
 
     if (openVideoBtn && videoDialog) {
       openVideoBtn.addEventListener("click", () => {
-        if (typeof videoDialog.showModal === "function") {
-          videoDialog.showModal();
-        }
+        openVideoModal("assets/opselix-sunum.mp4", t("videoDialogTitle"), "assets/opselix-sunum-poster.webp");
       });
     }
     if (closeVideoBtn && videoDialog) {

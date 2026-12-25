@@ -1602,6 +1602,36 @@ section[id] {
   line-height: 1.45;
 }
 
+.module-video-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light);
+  background: var(--surface-alt, #f4faf7);
+  color: var(--emerald-900);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.module-video-btn:hover {
+  background: var(--emerald-950);
+  border-color: var(--emerald-950);
+  color: var(--mint-400);
+}
+
+.module-video-dur {
+  font-size: 0.74rem;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
 /* PRICING CONTROLS TOOLBAR (BILLING, FOUNDING-20 SWITCH, CURRENCY) */
 .pricing-toolbar {
   display: flex;
